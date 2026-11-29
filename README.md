@@ -14,7 +14,7 @@ shorthand with Slavic grammar and Latin technical vocabulary.
 | [Folio reader and exports](zfd_decoder/README.md) | Yale scans, inherited EVA, ZFD forms, proposed Croatian readings and English glosses, with token-level evidence |
 | [Recipe corpus](translations/recipes/) and [current index](translations/RECIPE_CORPUS_INDEX.md) | All 244 generated recipe files, including explicitly retained whole-page/panel overlaps |
 | [Character mapping](mapping/FINAL_CHARACTER_MAP_v1.md) | The proposed operator, stem and suffix rules |
-| [Research overview](RESEARCH_OVERVIEW.md) | Full inherited-transcription argument, historical comparisons, methodology, paper links and publication history |
+| [Research overview](RESEARCH_OVERVIEW.md) | Scientific methodology, statistical validation, geometric palaeography, detailed commodity and customs comparisons, and historical provenance |
 | [Audited measurements](validation/compiler_audit/INTEGRATION_2026-11-23.md) | Corrected compiler, recipe and control results with separate denominators |
 | [Image-native guide](docs/IMAGE_NATIVE_OCR.md) | Pixel registration, segmentation, visual review, source authorities and unresolved translation gates |
 | [Palaeographic transcription](transcription/PROGRESS.md) | Hand readings, compiler outputs and remaining source-text gaps |
@@ -78,6 +78,37 @@ The machine authority for publication language is
 [`data/image_native/claim_ledger.json`](data/image_native/claim_ledger.json).
 The detailed status is in
 [`docs/PROVENANCE_STATUS.md`](docs/PROVENANCE_STATUS.md).
+
+## Scientific methodology and comparative trade evidence
+
+The research evaluates position-sensitive glyph construction, morphological structure,
+competing language and genre models, and reproducible token-level readings. The
+documentary comparison uses the 1359-1364 Ragusan V27 chancery and trade records,
+the *Liber Statutorum*, and separately dated pharmacy sources. The full analysis,
+including methods, negative controls and the historical reconstruction, is in the
+[scientific research overview](RESEARCH_OVERVIEW.md).
+
+### The Ingredient Match
+
+| Commodity | V27 term mentions | Preferred-LSI emitted candidate form(s) |
+|---|---:|---|
+| Salt | 523 | sal: 9 |
+| Water | 67 | ar: 997; aq: 0 |
+| Honey | 72 | mel: 0 |
+| Wine | 63 | vin: 0 |
+| Wax | 20 | cer/cera: 0 |
+| Oil | 11 | ol: 2,726 |
+| Pepper | 2 | pip/piper: 0 |
+| Iron | 22 | fer: 0 |
+| Silver | 28 | arg: 2 |
+| Rose | 2 | ros: 4 |
+| Aloe | 1 | aloe: 3; aloin: 0 |
+
+These are term-search counts and emitted-stem counts, not import volumes or
+independently established translations. Zero emissions are retained as adverse
+comparisons. The [complete concordance](RESEARCH_OVERVIEW.md#direct-commodity-concordance)
+includes the statutory comparison, [supply routes and regulatory vocabulary](RESEARCH_OVERVIEW.md#supply-routes-professional-infrastructure-and-regulation),
+and the [pharmacy product register](RESEARCH_OVERVIEW.md#the-ingredient-match).
 
 ## Current executable receipts
 

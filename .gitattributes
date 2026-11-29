@@ -10,3 +10,8 @@
 *.yaml text eol=lf
 *.ps1 text eol=lf
 *.sh text eol=lf
+
+# Preserve the exact archived and shipping lexicon bytes on every platform.
+zfd_decoder/data/lexicon.csv -text
+zfd_decoder/data/lexicon_v2.csv -text
+zfd_decoder/data/candidates/lexicon_v2_folio_branch_2026-02-04.csv -text
