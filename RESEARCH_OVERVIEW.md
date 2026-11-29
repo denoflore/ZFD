@@ -37,6 +37,12 @@ includes the Zadar/Venice illustrated herbal and northern-Adriatic medical
 witnesses. Exact dates, source access, conflicting published counts and missing
 connections to MS 408 are retained in the [evidence ledger](validation/ragusan_context/EVIDENCE.json).
 
+The [applied Deep Research follow-up](validation/deep_research_followup/REPORT.md)
+checks the completed 18-question report against original publications, adds
+specific contract and manuscript details, corrects witness/date errors, and
+records prior processing of every available text ID before a new independent
+reading evaluation.
+
 The research distinguishes transcription, morphological coverage, linguistic identity, semantic interpretation, material availability and geographical attribution. Each requires its own evidence. The present results establish a reproducible research programme and motivate further testing of the proposed interpretation.
 
 [Historical research paper, with superseded claims](papers/ZFD_COMPLETE_PAPER.pdf) · [Methodology](METHODOLOGY.md) · [Integrated audit](validation/compiler_audit/INTEGRATION_2026-11-23.md) · [Machine-readable results](validation/compiler_audit/RESULTS_2026-11-23.json) · [Current evidence audit](validation/evidence_audit/REPORT.md) · [Source-checked historical records](validation/evidence_audit/V27_SOURCE_AUDIT.md)

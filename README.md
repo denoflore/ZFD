@@ -17,6 +17,7 @@ shorthand with Slavic grammar and Latin technical vocabulary.
 | [Research overview](RESEARCH_OVERVIEW.md) | Scientific methods, current controls, palaeographic questions and source-checked historical comparisons |
 | [Evidence audit, 29 November](validation/evidence_audit/REPORT.md) | Corrected language comparison, Unicode repairs, historical-source errata and the evidence that survives |
 | [Ragusan materials and botanical context](docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md) | Source-checked ink, pigment supply, flora, pharmacy and manuscript networks, with dated comparison objects |
+| [Applied Deep Research follow-up](validation/deep_research_followup/REPORT.md) | Checked additions, source corrections, all 18 question statuses and executed reading-readiness audit |
 | [Audited measurements](validation/compiler_audit/INTEGRATION_2026-11-23.md) | Corrected compiler, recipe and control results with separate denominators |
 | [Image-native guide](docs/IMAGE_NATIVE_OCR.md) | Pixel registration, segmentation, visual review, source authorities and unresolved translation gates |
 | [Palaeographic transcription](transcription/PROGRESS.md) | Hand readings, compiler outputs and remaining source-text gaps |

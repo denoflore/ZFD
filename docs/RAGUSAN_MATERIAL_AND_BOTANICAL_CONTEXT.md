@@ -55,11 +55,11 @@ McCrone's **1 April 2009** report lists **20 samples**. Its current Yale URL con
 | Binder | Gum in principal writing/drawing inks and green paint; added-alphabet binder undetermined; blue/red-brown binders untested |
 | Clear material | Proteinaceous material and calcium carbonate; egg white suggested |
 
-The report also discusses copper/zinc traces and possible contamination or inkwell sources. It does not identify the gum's tree, a mine, a recipe's exact proportions or a city. These are sample-level observations.
+The report also discusses copper/zinc traces and possible contamination or inkwell sources. It does not identify the gum's tree, a mine, a recipe's exact proportions or a city. These are sample-level observations. Printed p. 3 also reports one example of paint over writing, referring to Figure 7A. This is a local layering observation, not a date for every feature or evidence that every layer belongs to one production campaign.
 
 **Research implication:** a useful comparison needs measured concentrations, compounds, preparation and layering at registered locations. Lists such as “iron, copper, gum” discard precisely the information that might distinguish different batches or workshops. Nearby blank parchment and the opposite side of a leaf also matter when interpreting an elemental signal.
 
-Yale's account of later examinations reports calfskin identification and quartz in red pigment. A conservator proposed possible drying sand and further provenance analysis. No Dubrovnik sand match was reported. This review did not acquire the full 2016 conservation essay or its underlying measurements. [Yale, 31 October 2016](https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition).
+Yale's account of later examinations reports calfskin identification and quartz in red pigment. Scientific researcher Anikó Bezur proposed possible drying sand and further provenance analysis. No Dubrovnik sand match was reported. This review did not acquire the full 2016 conservation essay or its underlying measurements. [Yale, 31 October 2016](https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition).
 
 A quartz provenance test would first have to distinguish pigment inclusions, intentional drying material and later dust. Parchment species likewise becomes geographical evidence only with an appropriate reference population and a model of animal/skin trade.
 
@@ -83,7 +83,9 @@ These studies make a comparative investigation practical. A Ragusan test should 
 
 The National and University Library's catalogue identifies **HR-DADU-14.1, Leges et instructiones, vol. 9a**, a fifteenth-century parchment copy of Dubrovnik's statute, decorated by **Ivan Ugrinović**. The law's 1272 date is not the date of this copy. [*Book Art in Croatia*, 2018, printed p. 26](https://www.nsk.hr/wp-content/uploads/2023/10/Book-Art-in-Croatia.pdf).
 
-This is an identifiable Ragusan object for a future comparison of parchment, writing ink and pigments. No chemical analysis of it was located here. A reference object with a place and workshop is more informative than a manuscript whose only Dubrovnik connection is its present storage location.
+Prijatelj identifies the St Blaise miniature in initial S on **f. 5** and publishes its signature as **IOANES PINXIT**. His discussion reviews dating the statute copy to **1430–1440**, including the narrower earlier proposal 1430–1437. The printed article and French résumé agree on IOANES; the online abstract drops its A. The attribution combines the signature with art-historical comparison. [Printed pp. 56–57 and 60](https://hrcak.srce.hr/file/219766).
+
+This provides a more precisely located Ragusan object for comparing parchment, writing ink and pigments. No chemical analysis of it was acquired. The copy's historical dating is not a laboratory date for each layer.
 
 ## 4. Ragusa's pigment supply: actual dates and transactions
 
@@ -96,6 +98,8 @@ The 1423 decision is authorization/funding, rather than a surviving shipment rec
 ### Ragusan and Bosnian azure
 
 Deanović cites **azure available in Ragusa in 1427**, **“azuro raguseo” in 1460**, and **“azuro fino de Bosna” in 1479**. Her material study also examined Dubrovnik paintings. Its detailed table qualifies the results: the fifteenth-century Danče sample contains rare azurite grains with predominantly malachite, and another sample was too small. [1961 study, p. 252 notes 11–12; pp. 255–256; table p. 263](https://hrcak.srce.hr/file/244358).
+
+A further contract cited by Deanović is dated **2 May 1440**: Ugrinović and carver Radoslav Vukčić undertook a gilded wooden garland for Dubrovnik's Dominican church, specifying the best available **azuro de Alemagna**. Her **p. 258 n. 42** points to **Tadić document 244**. This quotation and date were checked on the scanned page; the underlying contract was not inspected. [Source](https://hrcak.srce.hr/file/244358).
 
 These are trade labels and measured materials from different observations. “Ragusan azure” need not mean a Ragusan mine. No analytical join establishes that the paintings, documentary purchases and Voynich blue share a geological source.
 
@@ -185,6 +189,8 @@ A primary archaeobotanical study also reports coriander from medieval continenta
 
 The existing dossier identifies **HAZU IV d 56** and **IV d 55**, fourteenth- and fifteenth-century Glagolitic medical witnesses associated with the Novi Vinodolski area. IV d 56 **f. 10r–v** explicitly distinguishes Latin *cilidonie* and Croatian *rosopastь*, within a recipe also involving rue and fennel. [Dürrigl and Fatović-Ferenčić, 2024, pp. 22–23 and p. 27 note 29](https://hrcak.srce.hr/file/470862); [existing witness register](CROATIAN_MEDICAL_COMPARANDA.md).
 
+The study's **pp. 22–23 n. 15** also discusses three urinary-stone recipes in the same order. Its comparison is between the Vinodol collection and a **younger Latin-script Karlobag collection**, not an established IV d 55/IV d 56 pair. Exact folios for the trio remain unlocated. An accessible edition of the **1603 Karlobag collection** supplies a separate, concrete paired recipe at printed **p. 135 and p. 148 n. 5**. This gives the comparison method a published positive control. [Medical comparison details](CROATIAN_MEDICAL_COMPARANDA.md#an-ordered-sequence-and-a-known-recipe-parallel).
+
 That supplies a testable relation between language, plants and procedures. It is also a reason to include northern-Adriatic Croatian medicine as a serious alternative. Compare whole constructions and operations, preserving uncertainties, rather than selecting whichever short nouns happen to match the proposed output.
 
 ### A date-relevant Zadar/Venice herbal
@@ -215,7 +221,11 @@ A study of Dubrovnik's medieval chancery specifically examines Latin/Cyrillic in
 
 Pešorda Vardić reconstructs the Salimbene family's movement from Venice into Ragusan commercial life. The family begins with the pharmacist Piero; his granddaughter **Catherine, daughter of Gianino/Zanino Salimbene, married Chancellor Iacopo de Ugodonicis of Bologna**. This is a specific connection between a pharmaceutical trading family and a professional writing office. The marriage date and original record were not inspected here, and the relationship does not itself document a manuscript transfer. [2020 study, p. 245, note 57](https://www.academia.edu/44882602/For_the_Benefit_of_the_Family_and_the_City_Marital_Networking_of_the_New_Citizens_in_Late_Medieval_Dubrovnik).
 
-Three stock-and-training leads can sharpen that connection: a reported **1403 dispute over two pharmacy chests**, a **1430 pharmacy apprenticeship**, and a **1435 lease involving stock and equipment valuation**. Pekić cites recoverable upstream records, retained in the source register. The first case's ingredient word **борач** remains untranslated, and its departure port is unverified. These are targets for document retrieval, not an accepted list of imported Voynich ingredients. [Pekić, pp. 301–302 and archival notes](https://www.academia.edu/29309289/).
+Three documentary leads sharpen that connection: a **1403 chest dispute**, a **1430 apprenticeship**, and a **1435 pharmacy lease**. Pekić's account of the last names **Stoldo Gori de Rabata**, operators **Marsilio de Colle and Giuliano di Jacopo**, and a **1,680-perperi** valuation. The intended term was four years, with half the returns to Stoldo and half to the operators collectively; credit sales needed Stoldo's consent. The cited register is **DAD, Diversa Notariae XX, ff. 22–22v, 25, 23 June 1435**, p. 306 n. 32. This is checked published scholarship, not newly inspected archival pages or an itemized inventory. [Pekić](https://www.academia.edu/29309289/).
+
+For 1403, the uncertain commodity **борач** remains untranslated. The upstream reference is **Ruža Ćuk, p. 31**; neither that passage nor the original litigation record was acquired. The departure port also remains unverified.
+
+The actual outcome of the **1367 recruitment** remains open. A 2017 review places Bonaventura after that search, but a museum account associates him with 1318, and a separate scholarly correction disputes the accompanying claim about the first republic-employed pharmacist. Those conflicts prevent treating Bonaventura as the established successful recruit. [Source comparison and corrections](../validation/deep_research_followup/REPORT.md#corrections-to-the-research-report).
 
 ### Books moved with people
 
@@ -307,6 +317,8 @@ The current geographical conclusion remains **a Ragusan research hypothesis with
 - [Modern botanical comparison](../validation/ragusan_context/MODERN_PLANT_REPORTS.csv): a small source-labelled extraction, explicitly modern.
 - [Interview-count audit](../validation/ragusan_context/INTERVIEW_COUNT_AUDIT.json): the modern source's conflicting totals, preserved without silent correction.
 - [1367 council page](../validation/ragusan_context/1367_apothecary_p83.png): inspected public-domain edition image.
-- [Verification receipt](../validation/ragusan_context/VERIFICATION.json): scope and consistency checks for this documentation update.
+- [Original verification receipt](../validation/ragusan_context/VERIFICATION.json): historical snapshot before the applied Deep Research follow-up.
+- [Applied research and question statuses](../validation/deep_research_followup/REPORT.md): checked additions, corrections and executed reading-readiness audit.
+- [Follow-up verification](../validation/deep_research_followup/VERIFICATION.json): preservation and consistency checks for the current additions.
 
 Full copyrighted article PDFs remain research copies outside the repository. The packet links to the original publications and preserves factual extracts and the public-domain archival-edition image.

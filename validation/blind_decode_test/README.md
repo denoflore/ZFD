@@ -1,105 +1,38 @@
-# ZFD Blind Decode Falsification Test
+# ZFD fixed-parser controls
 
-## Current Status: v2 PASSED
+## Current interpretation
 
-Test v2 demonstrates that the ZFD decoder's vocabulary mappings are **specific to Voynich manuscript morphology**. Real Voynich text produces significantly higher coherence than three non-Voynich baselines (synthetic EVA, character-shuffled, random Latin) through the same frozen pipeline.
+Use the [29 November evidence audit](../evidence_audit/REPORT.md#3-what-the-old-coherence-score-measures) for the current interpretation. Historical v1/v2/v3 outputs remain linked below.
 
-The "degrees of freedom" criticism is empirically refuted.
+The score called coherence measures assigned stem matches, operator and gloss-category diversity, and model-assigned confidence. It contains no independent judgement of sentence grammar, procedural order or meaning. Word-order permutation leaves it unchanged. The results therefore cannot settle the degrees-of-freedom criticism or establish a successful decipherment.
 
----
+The clean-input v3 controls retain **5/5 folios for the frozen CSV lexicon** and **4/5 for the shipping CSV lexicon** under their original per-comparison rules. These are historical within-experiment labels. The later audit records that none survives its post hoc Holm multiplicity diagnostic, and that 30 null draws per comparison limit the smallest plus-one empirical p-value to 1/31. Non-rejection does not establish equivalence. The separate noise test remains NON-DISCRIMINATING.
 
-## Quick Start
+The tests compare decoder behaviour under specified perturbations. They do not establish Croatian language, pharmaceutical meaning, geographic origin, or general specificity against all alternative inputs. Freezing the code at execution does not establish an independently held-out evaluation.
 
-```bash
-# Run v2 vocabulary specificity test (full: 1500 baseline decodes)
-python run_test_v2.py
+## Reproduce and inspect
 
-# Quick mode (150 baseline decodes)
-python run_test_v2.py --quick
+Run from the repository root:
 
-# Run v1.1 position-independence test
-python run_test.py --quick
-```
+    python validation/blind_decode_test/run_test_v3.py --help
+    python validation/deep_research_followup/audit_reading_readiness.py --output /tmp/zfd-reading-readiness.json
 
----
+The historical v3 command writes to its fixed results_v3 directory and has no output-path option. Reproduce it in a disposable checkout, then compare the outputs with the committed historical receipts.
 
-## Test v2 Results: Vocabulary Specificity (2026-02-04)
+The [readiness audit](../deep_research_followup/REPORT.md#executed-readiness-audit) inventories 244 current source IDs with prior processing records and records both active parser families separately. It does not run a new semantic experiment or certify an unseen split.
 
-| Folio | Real Coherence | Synthetic EVA | Char-Shuffled | Random Latin | Verdict |
-|-------|----------------|---------------|---------------|--------------|---------|
-| f10r  | 0.704          | 0.43 ± 0.10   | 0.53 ± 0.06   | 0.35 ± 0.03  | DISCRIMINATING |
-| f23v  | 0.765          | 0.42 ± 0.10   | 0.55 ± 0.09   | 0.34 ± 0.05  | DISCRIMINATING |
-| f47r  | 0.700          | 0.42 ± 0.10   | 0.45 ± 0.08   | 0.33 ± 0.05  | DISCRIMINATING |
-| f89r  | 0.694          | 0.55 ± 0.01   | 0.59 ± 0.01   | 0.41 ± 0.01  | DISCRIMINATING |
-| f101v | 0.744          | 0.50 ± 0.08   | 0.58 ± 0.05   | 0.39 ± 0.03  | DISCRIMINATING |
+## Historical results
 
-**Overall Verdict:** **PASS** (5/5 folios discriminating)
+| Version | Archived purpose | Current qualification |
+|---|---|---|
+| [v1.1](results/BLIND_DECODE_REPORT.md) | Word-position permutation | Demonstrates score order invariance, not meaningful syntax |
+| [v2](results_v2/V2_VOCABULARY_SPECIFICITY_REPORT.md) | Synthetic-EVA, character-shuffle and random-Latin comparisons | Original exploratory report; superseded as a current interpretation |
+| [v3](results_v3/V3_DUAL_CONFIG_REPORT.md) | Clean input and separate frozen/shipping configurations | Preserve original gates and apply the later audit's limits |
 
-**Hierarchy confirmed:** Real (~0.70) > Char-Shuffled (~0.55) > Synthetic EVA (~0.45) > Latin (~0.35)
+[Experiment history](BLIND_DECODE_TEST_LOG.md) records the original tokenizer and protocol changes. Original reports remain identifiable historical artifacts.
 
-Full report: [`results_v2/V2_VOCABULARY_SPECIFICITY_REPORT.md`](results_v2/V2_VOCABULARY_SPECIFICITY_REPORT.md)
+## Stronger evaluation
 
----
+Separate independent image readings and linguistic/semantic adjudication from candidate rules. Declare source exposure, manuscript units, controls and success criteria in advance. Score complete procedures and grammatical relations, retain unresolved tokens, and distinguish observed text from a phrase assembled by adding unstated words. Freeze later revisions as new models before their next independent evaluations.
 
-## Test v1.1 Results: Position Independence (2026-02-04)
-
-| Folio | Tokens | Known Ratio | Coherence | vs. Shuffled |
-|-------|--------|-------------|-----------|--------------|
-| f10r  | 89     | 41.6%       | 0.7043    | Identical    |
-| f23v  | 83     | 57.8%       | 0.7655    | Identical    |
-| f47r  | 82     | 39.0%       | 0.7001    | Identical    |
-| f89r  | 387    | 38.3%       | 0.6938    | Identical    |
-| f101v | 208    | 52.4%       | 0.7442    | Identical    |
-
-**Finding:** Decoder is position-independent (processes tokens in isolation). Word-order shuffling has no effect on coherence because each token is decoded based on its morphological structure alone.
-
-This is **expected behavior** for pharmaceutical shorthand, where each abbreviation decodes to its meaning regardless of position.
-
-Full report: [`results/BLIND_DECODE_REPORT.md`](results/BLIND_DECODE_REPORT.md)
-
----
-
-## Test History
-
-| Version | Date | Result | Finding |
-|---------|------|--------|---------|
-| v1.0 | 2026-02-04 17:12 | Bug | Tokenizer didn't handle dot-separated EVA words |
-| v1.1 | 2026-02-04 17:20 | Complete | Position-independent decoder confirmed |
-| v2   | 2026-02-04 | **PASS** | Vocabulary mappings are Voynich-specific |
-
-Full details: [`BLIND_DECODE_TEST_LOG.md`](BLIND_DECODE_TEST_LOG.md)
-
----
-
-## What These Tests Prove
-
-**v1.1 proved:** The decoder processes tokens independently (bag-of-words). Word order doesn't matter.
-
-**v2 proved:** The decoder's vocabulary mappings are specific to Voynich morphology. Non-Voynich input (synthetic EVA, character-shuffled words, Latin) produces significantly lower coherence.
-
-**Combined interpretation:** The ZFD decoder is detecting morphological patterns specific to the Voynich manuscript. The "degrees of freedom" criticism is empirically refuted: the system cannot produce comparable output from arbitrary input.
-
----
-
-## Key Statement
-
-> "Test v2 asks whether the ZFD pipeline is specific to Voynich manuscript text or
-> flexible enough to produce comparable output from any input. Three non-Voynich
-> baselines were tested: synthetic EVA strings matching manuscript statistics,
-> character-shuffled Voynich words destroying morphological patterns, and random
-> medieval Latin pharmaceutical vocabulary. If real Voynich text produces significantly
-> higher coherence than all three baselines through the same frozen pipeline, the
-> decoder's vocabulary mappings are detecting structure specific to the manuscript."
-
-**Result:** Real Voynich significantly outperforms all three baselines. Specificity confirmed.
-
----
-
-## Output Directories
-
-- `results/` - v1.1 test outputs (position-independence)
-- `results_v2/` - v2 test outputs (vocabulary specificity)
-
-## Reproducibility
-
-All tests use fixed random seeds for deterministic results. Lexicon is checksummed at test start and verified at test end.
+The recipe JSON decoder is separate from this CSV pipeline. Its coverage percentages cannot be substituted for this experiment's scores or for independently established translation accuracy.

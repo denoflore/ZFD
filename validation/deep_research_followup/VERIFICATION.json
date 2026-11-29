@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-11-29T07:59:30.579157-05:00",
+  "base_commit": "ae408e60a495bab56170e3cff51306a996f93d8e",
+  "scope": "Applied source-checked research, corrected documentation, and current-rule/prior-processing inventory. No new semantic evaluation.",
+  "result": "pass",
+  "counts": {
+    "claims": 49,
+    "sources": 55,
+    "questions": 18,
+    "relative_markdown_links_checked": 194,
+    "artifacts_hashed": 12
+  },
+  "executed_commands": [
+    {
+      "command": "python validation/deep_research_followup/audit_reading_readiness.py --output validation/deep_research_followup/READING_READINESS.json",
+      "exit_code": 0,
+      "result": {
+        "exact_reader_input_matches": 244,
+        "preferred_lsi_identifiers": 226,
+        "source_identifiers": 244,
+        "with_prior_reader_processing": 244,
+        "with_prior_recipe_processing": 244,
+        "with_published_recipe_output": 244
+      }
+    },
+    {
+      "command": "Repeat reading-readiness audit to scratch and compare bytes",
+      "exit_code": 0,
+      "byte_identical": true
+    },
+    {
+      "command": "python 06_Pipelines/regenerate_corpus.py --check",
+      "exit_code": 0,
+      "loci": 244,
+      "words": 48379,
+      "resolved": 46578,
+      "determinism_gate": "pass",
+      "committed_recipes_and_summary": "all_match"
+    },
+    {
+      "command": "python validation/blind_decode_test/run_test_v3.py --help",
+      "exit_code": 0,
+      "observation": "Only --quick option; README directs experiment reproduction to disposable checkout."
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    },
+    {
+      "command": "Validate evidence/source IDs, 18 question rows, JSON, text encoding and relative Markdown paths",
+      "exit_code": 0
+    }
+  ],
+  "temporary_copy_script_verification": {
+    "deterministic_reproduction": {
+      "exit_code": 0,
+      "exact_json_equal": true,
+      "copied_files": 480,
+      "counts": {
+        "exact_reader_input_matches": 244,
+        "preferred_lsi_identifiers": 226,
+        "source_identifiers": 244,
+        "with_prior_reader_processing": 244,
+        "with_prior_recipe_processing": 244,
+        "with_published_recipe_output": 244
+      }
+    },
+    "changed_source_rejected": {
+      "exit_code": 1,
+      "errors": [
+        "PRIOR_HASH_MISMATCH:recipe:voynich_data/raw_eva/f1r.txt",
+        "PRIOR_READER_INPUT_MISMATCH:f1r"
+      ]
+    },
+    "missing_recipe_rejected": {
+      "exit_code": 1,
+      "errors": [
+        "FILE_MISSING:translations/recipes/f1r_recipe.md",
+        "IDENTIFIER_MISSING:recipe_output:f1r"
+      ]
+    },
+    "changed_rule_rejected": {
+      "exit_code": 1,
+      "errors": [
+        "PRIOR_HASH_MISMATCH:reader:zfd_decoder/data/gallows.json"
+      ]
+    }
+  },
+  "protected_paths_unchanged_from_base": [
+    "translations",
+    "voynich_data/raw_eva",
+    "02_Transcriptions",
+    "08_Final_Proofs/Master_Key",
+    "zfd_decoder/data",
+    "zfd_decoder/src",
+    "06_Pipelines",
+    "data/image_native/claim_ledger.json",
+    "validation/blind_decode_test/results",
+    "validation/blind_decode_test/results_v2",
+    "validation/blind_decode_test/results_v3",
+    "validation/evidence_audit",
+    "validation/compiler_audit",
+    "validation/folio_reader",
+    "transcription"
+  ],
+  "source_reviews": [
+    {
+      "reviewer": "Root",
+      "result": "Reopened relevant publications; read both halves of medical n.15; visually checked Prijatelj p.57, Deanović p.258 and McCrone p.3; reviewed new audit code and ran final readiness/recipe checks."
+    },
+    {
+      "reviewer": "Independent recipe/material reviewer",
+      "result": "Accepted applied wording, source levels, date and witness corrections; known parallel is a future control, not an executed experiment."
+    },
+    {
+      "reviewer": "Independent pharmacy reviewer",
+      "result": "Accepted parties/valuation/profit split/locator, unresolved commodity and recruitment chronology. Original archival registers not inspected."
+    }
+  ],
+  "input_report": {
+    "title": "ZFD Voynich research audit: what the outstanding questions actually resolve",
+    "sha256": "aa1d5afd5bef18ee60772070edb539e63ab7b24cc3aa4d14907eb3627a01aae8"
+  },
+  "boundaries": {
+    "new_semantic_test_run": false,
+    "new_ms408_recipe_match": false,
+    "city_probability_calculated": false,
+    "original_pharmacy_register_inspected": false,
+    "retrospective_preregistration_claimed": false
+  },
+  "artifacts": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 30308,
+      "sha256": "20abf006b83124714f49330fd16374627afaf548c2e1231ed0feb41bc46e89d3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 22929,
+      "sha256": "9ae4768ced0969cf394447ae7caad05a497626f47b6c92e1f99d3a12b8d7fd5b"
+    },
+    {
+      "path": "RESEARCH_OVERVIEW.md",
+      "bytes": 52945,
+      "sha256": "f5dd0d29c263bd9774ce0ee04d825d125f90d588a80bac49993d60b1c827be89"
+    },
+    {
+      "path": "docs/CROATIAN_MEDICAL_COMPARANDA.md",
+      "bytes": 6175,
+      "sha256": "66d277b7a8e4a775e26ad48422c47024c61cb1770d925d4b5e0650084ff8b68c"
+    },
+    {
+      "path": "docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md",
+      "bytes": 39299,
+      "sha256": "f82f7a63fef792644fbc2c72cb0ceded9eecaa1c8eb90667066f6a460f5d9087"
+    },
+    {
+      "path": "validation/README.md",
+      "bytes": 2353,
+      "sha256": "3b00327242ae3b7ffbc219cabf709ee1c4a4ad83da70c106444cd42a1f231aa5"
+    },
+    {
+      "path": "validation/blind_decode_test/README.md",
+      "bytes": 3479,
+      "sha256": "a1cbb822bc671aaa0d3b125bd3330d4a2fa3527464286c6e2152f6240318bfa1"
+    },
+    {
+      "path": "validation/deep_research_followup/READING_READINESS.json",
+      "bytes": 258619,
+      "sha256": "f50b7963b6d5f7760643015376b29cfb365e4558cbc438699ada317f74a0a540"
+    },
+    {
+      "path": "validation/deep_research_followup/REPORT.md",
+      "bytes": 11054,
+      "sha256": "6a47f7a5fae9ab2f6181620bc0de8c47d90aecc0e0be9db618016adf29fd27d8"
+    },
+    {
+      "path": "validation/deep_research_followup/audit_reading_readiness.py",
+      "bytes": 10201,
+      "sha256": "9193b451e8047c747dcf3845d6777b0288f8f3bfa4f1b32a9ae8c76331ee9c2b"
+    },
+    {
+      "path": "validation/ragusan_context/EVIDENCE.json",
+      "bytes": 31451,
+      "sha256": "b0cfc12b0abe2ba2b2428107e6a915cd3567c5152af56699181378b623f4a809"
+    },
+    {
+      "path": "validation/ragusan_context/SOURCES.json",
+      "bytes": 37563,
+      "sha256": "bf79332526929d85bcac7a294c787a59a32c31661d1d08d216aa13d54bbcbcca"
+    }
+  ]
+}

@@ -22,6 +22,16 @@ Printed p. 27, including note 29, reproduces a passage from **IV d 56, f. 10r–
 
 This is a published transcription of the comparison manuscript. The present audit has not established a corresponding Voynich reading, and the named terms must not be inserted into the decoder and then counted as independent confirmation. The full passage and its uncertainties should be transcribed and evaluated with the other selected recipes. [Source, printed p. 27 and note 29](https://hrcak.srce.hr/file/470862).
 
+## An ordered sequence and a known recipe parallel
+
+The 2024 study's footnote 15 runs across **pp. 22–23**. It compares the Vinodol Glagolitic collection with a **younger Latin-script Karlobag collection**, then describes three urinary-stone recipes together in the same order. This does not establish the IV d 55/IV d 56 pairing asserted in the subsequent Deep Research report. The three recipes' exact manuscript folios still need identification.
+
+A separate published edition gives a concrete comparison target: Julije Derossi, Vladimir Dugački and Ante Rukavina, *Karlobaška ljekaruša iz godine 1603*, *Senjski zbornik* 10–11 (1984), 123–150. Its **p. 135** prints a urinary-stone preparation; **p. 148 n. 5** supplies the parallel in Strohal's collection, identified with IV d 55. The preparation combines powdered hazelnut shell, saffron and white wine, followed by heating and a repeated administration schedule. Preserve the edition's uncertainty and copying variants. P. 130 argues related exemplars rather than establishing direct copying. [Published edition](https://hrcak.srce.hr/en/file/135982).
+
+**Use as a positive control:** require the planned comparison method to recover this known preparation-level relation from independently transcribed text, then measure its performance on unrelated recipes and competing traditions. Freeze ingredient, operation, quantity and order criteria before examining ZFD candidates. The 1603 witness tests transmission and comparison quality; it cannot serve as an independent early-fifteenth-century attestation. No matching Voynich preparation has been established.
+
+The eye preparation in IV d 56 f. 10r–v, discussed above, concerns crushed plants and expressed juice. Do not add roots or a mortar merely because the research report supplied them. IV d 55 f. 4r and f. 6r are distinct preparations; only the latter supports the report's boiling-and-straining description (2024 study, printed p. 29).
+
 ## How these witnesses improve the test
 
 Compare ZFD's predictions with independently read historical medical language, not only generic modern dictionaries. Extract actual inflected words, imperative and conditional constructions, ingredient relations and preparation sequences. Record absent or contradictory patterns as well as matches. A list of substances alone cannot test grammatical identity.

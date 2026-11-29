@@ -7,7 +7,7 @@
     "Full copyrighted research copies are outside this repository; their checksums record the inspected versions where available.",
     "A source study reporting a historical event is distinguished from inspection of the underlying archival original."
   ],
-  "source_count": 50,
+  "source_count": 55,
   "sources": [
     {
       "id": "B01",
@@ -156,10 +156,11 @@
       "url": "https://hrcak.srce.hr/325727",
       "pdf": "https://hrcak.srce.hr/file/470862",
       "loci": [
-        "pp22–23",
-        "p27n29"
+        "pp. 22–23 and n. 15",
+        "p. 27 n. 29",
+        "p. 29"
       ],
-      "verification": "Alreadyverifiedinrepoaudit;NoviVinodolskicomparanda;14thcwitnessIVd56f10r–v.",
+      "verification": "Original study reread. Footnote 15 compares Vinodol and a younger Karlobag collection, not IV d 55 against IV d 56. IV d 56 f.10r–v is a distinct bilingual preparation; added roots/mortar not supported.",
       "research_group": "botany",
       "review_date": "2026-11-29"
     },
@@ -187,7 +188,8 @@
       "research_group": "materials",
       "review_date": "2026-11-29",
       "research_copy_filename": "mccrone2009.pdf",
-      "research_copy_in_repository": false
+      "research_copy_in_repository": false,
+      "followup_verification": "Printed p. 3 visually read: report describes one example of paint over writing and refers to Figure 7A. The cited figure was not available in this eight-page copy; do not generalize to every layer."
     },
     {
       "id": "M2",
@@ -212,7 +214,8 @@
       "url": "https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition",
       "type": "Institutional report quoting participating researchers",
       "research_group": "materials",
-      "review_date": "2026-11-29"
+      "review_date": "2026-11-29",
+      "verification": "Yale attributes quartz/sand discussion to Anikó Bezur. A prospective analysis, not a completed geographic match."
     },
     {
       "id": "M4",
@@ -261,7 +264,9 @@
       "research_group": "materials",
       "review_date": "2026-11-29",
       "research_copy_filename": "deanovic-blue1961.pdf",
-      "research_copy_in_repository": false
+      "research_copy_in_repository": false,
+      "followup_loci": "p. 258 n. 42 (visually checked): Tadić doc. 244, 2 May 1440; commission context also p. 261.",
+      "followup_limit": "Published quotation inspected; Tadić edition and original contract not inspected. Trade label does not determine mineral source."
     },
     {
       "id": "M7",
@@ -332,7 +337,8 @@
       "pages": "Printed p. 26; use printed page rather than PDF viewer index",
       "type": "Institutional exhibition catalogue",
       "research_group": "materials",
-      "review_date": "2026-11-29"
+      "review_date": "2026-11-29",
+      "related_followup_source_id": "H_prijatelj_ugrinovic"
     },
     {
       "id": "M12a",
@@ -443,13 +449,14 @@
       "title": "Italijani, tradicionalni apotekari srednjovjekovnog Dubrovnika",
       "publication": "Politika, identitet, tradicija, chapter beginning p299; publication year not independently checked",
       "url": "https://www.academia.edu/29309289/",
-      "loci": "pp301–302 for1403 case; later footnotes for1430–1435 contracts",
+      "loci": "pp. 301–302 and n. 14 for 1403; p. 306 n. 32 for 1435",
       "class": "B/C",
       "claim": "1403 disputed pharmacy chests, 1430 apprenticeship and1435 pharmacy lease archival leads",
-      "upstream": "Ruža Ćuk, Istorijski časopis37,27–61, p31; DAD Div.Canc.XLVIff203,275; Div.Not.XXff22–22v,25",
-      "limits": "Uncertain commodity борач retained untranslated; original1403 court record not retrieved;1438 reference chronology needs checking",
+      "upstream": "Ruža Ćuk, Istorijski časopis 37 (nominal 1990, published 1991), pp.27–61, especially p.31; DAD Div.Canc.XLVI ff.203,275; Div.Not.XX ff.22–22v,25, 23 June 1435.",
+      "limits": "Commodity борач untranslated; original 1403 wording unavailable. No itemized 1435 stock list recovered. 1438 narrative versus 1437 testament chronology unresolved.",
       "research_group": "history",
-      "review_date": "2026-11-29"
+      "review_date": "2026-11-29",
+      "followup_verification": "Author-uploaded text checked. Parties/value/terms verified as published archival scholarship; original register and itemized stock not acquired."
     },
     {
       "id": "H_zadar_inventories2003",
@@ -688,6 +695,72 @@
       "verification": "Institutional account consulted in earlier audit; no single date assigned to all recipes.",
       "research_group": "integration",
       "review_date": "2026-11-29"
+    },
+    {
+      "id": "H_prijatelj_ugrinovic",
+      "citation": "Prijatelj, Kruno. Doprinos Ugrinoviću. Prilozi povijesti umjetnosti u Dalmaciji 15(1), 56–60 (catalogue year 1963).",
+      "url": "https://hrcak.srce.hr/149271",
+      "pdf": "https://hrcak.srce.hr/file/219766",
+      "loci": [
+        "pp.56–57",
+        "p.60"
+      ],
+      "verification": "Printed signature checked visually. IOANES in printed paper and résumé; IONES in HTML abstract is a transcription discrepancy. Copy dating and attribution are art-historical arguments, not materials analysis.",
+      "research_group": "materials",
+      "review_date": "2026-11-29",
+      "sha256": "854c36a9d6c2d008bc40faba2a2f0118914187c6d9b9aca28ed1d86e846c06f2",
+      "bytes": 1525219,
+      "research_copy_in_repository": false
+    },
+    {
+      "id": "H_karlobag1603",
+      "citation": "Derossi, Julije, Vladimir Dugački and Ante Rukavina (1984). Karlobaška ljekaruša iz godine 1603. Senjski zbornik 10–11:123–150.",
+      "url": "https://hrcak.srce.hr/en/file/135982",
+      "loci": [
+        "p.124 (1603 witness)",
+        "p.130 (relationship)",
+        "p.135 and p.148 n.5 (paired recipe)"
+      ],
+      "verification": "Published edition read. Register a known preparation parallel, not the complete three-recipe group or a Voynich match. Older dates/shelfmarks do not supersede the 2024 witness register.",
+      "research_group": "medical comparanda",
+      "review_date": "2026-11-29",
+      "sha256": "c799f34dbb6427bda6961d9e0b31453111e9a76b32dc1cd61af5f62fc07cffed",
+      "bytes": 5087029,
+      "research_copy_in_repository": false
+    },
+    {
+      "id": "H_alebic_markovic2017",
+      "citation": "Alebić, Tamara, and Helena Marković (2017). Development of Health Care in Dubrovnik from 14th to 16th Century: Specific Features of Ragusan Medicine. Collegium Antropologicum 41(4):391–398.",
+      "url": "https://hrcak.srce.hr/file/301961",
+      "loci": [
+        "p.397"
+      ],
+      "verification": "Review juxtaposes 1367 recruitment with Bonaventura. No appointment document supplied; chronology conflicts with the museum account. Use as a conflict record, not an accepted appointment.",
+      "research_group": "history",
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "H_kaznacic2009",
+      "citation": "Kaznačić, Ana (2009). Brodske apoteke iz fundusa Pomorskog muzeja u Dubrovniku. Informatica Museologica 40(1–2).",
+      "url": "https://www.academia.edu/119062573/Brodske_apoteke_iz_fundusa_Pomorskog_muzeja_u_Dubrovniku",
+      "loci": [
+        "p.7, n.7"
+      ],
+      "verification": "Author-copy text associates Bonaventura with 1318, citing Kesterčanek 1959 pp.249–250. Earlier original record not inspected. Preserved as conflicting chronology.",
+      "research_group": "history",
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "H_kovacic2013",
+      "citation": "Kovačić, Neda (2013). Review of Stjepan Krasić, Zdravstvena kultura i nekadašnja ljekarna Dominikanskoga samostana u Dubrovniku. Anali Dubrovnik 51/2:758–760.",
+      "url": "https://hrcak.srce.hr/file/153884",
+      "loci": [
+        "pp.759–760"
+      ],
+      "verification": "Explicit correction to earlier pharmacy chronology; cites Lučić 1979 p.102 for Marcus Pero in 1293. Does not resolve the 1367 appointment.",
+      "research_group": "history",
+      "review_date": "2026-11-29"
     }
-  ]
+  ],
+  "followup": "validation/deep_research_followup/REPORT.md"
 }

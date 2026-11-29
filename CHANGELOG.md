@@ -1,5 +1,14 @@
 # Changelog
 
+## 29 November 2026: Apply and verify the Deep Research report
+
+- Added checked pharmacy-contract details, the statute miniature's printed signature and dating discussion, a dated azure commission, and a published recipe-comparison control.
+- Corrected the research report's witness pairing, signature spelling, historical attribution and chronology regressions; retained unresolved commodity and appointment questions.
+- Executed a deterministic current-rule/source audit: all 244 text IDs have prior processing records; no unseen-passage or semantic result is inferred.
+- Updated the blind-test entrypoint to the existing corrected interpretation while preserving historical reports and unchanged decoder outputs.
+
+[Applied findings and all 18 statuses](validation/deep_research_followup/REPORT.md) | [Readiness audit](validation/deep_research_followup/READING_READINESS.json) | [Verification](validation/deep_research_followup/VERIFICATION.json).
+
 ## 29 November 2026: Ragusan materials and botanical context
 
 - Added a source-linked research dossier covering ink chemistry, pigment procurement, local flora and names, pharmacy, script transmission, book movement and competing regional settings.

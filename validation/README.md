@@ -7,6 +7,7 @@ Run current checks from the repository root using the environment described in [
 | Surface | Purpose |
 |---|---|
 | [29 November evidence audit](evidence_audit/REPORT.md) | Corrected language comparison, source checking, Unicode repairs and verification |
+| [Applied Deep Research](deep_research_followup/REPORT.md) | Verified additions, research-report corrections and current-rule/prior-processing audit |
 | [Croatian evidence dossier](PROOF_KIT_RAGUSAN_CROATIAN_v1.md) | Linguistic argument and diagnostic tests still needed |
 | [Compiler/recipe audit](compiler_audit/INTEGRATION_2026-11-23.md) | Source accounting, parse-score definitions and exact generated outputs |
 | [Folio reader audit](folio_reader/COMPLETION_2026-11-23.md) | Reader completion and export checks |

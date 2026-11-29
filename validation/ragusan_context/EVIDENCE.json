@@ -2,7 +2,7 @@
   "schema_version": 1,
   "review_date": "2026-11-29",
   "scope": "External context and physical comparanda, not a new decipherment or city ranking",
-  "claim_count": 43,
+  "claim_count": 49,
   "geographic_probability_calculated": false,
   "new_ms408_textual_match_established": false,
   "decipherment_modified": false,
@@ -569,6 +569,89 @@
       "date_and_role": "1364–1366 Perugia; 1367–1368 Padua context",
       "relation_to_ms408": "Unresolved person match, not a verified medical-book transfer.",
       "next_required_check": "Check Ragusan appointment outcome and identified recipe witnesses before linking them."
+    },
+    {
+      "id": "E44",
+      "family": "Ragusan pharmacy",
+      "status": "published_archival_account",
+      "statement": "The 1435 pharmacy lease identifies Stoldo, Marsilio and Giuliano, values inventory and merchandise at 1,680 perperi, divides returns half to owner/half to operators, and restricts credit during an intended four-year term.",
+      "source_ids": [
+        "H_pekic_pharmacists"
+      ],
+      "locus": "p.306 n.32; DAD Div.Not.XX ff.22–22v,25",
+      "date_and_role": "23 June 1435 contract as cited by Pekić",
+      "relation_to_ms408": "Specific historical commercial setting; no direct manuscript link.",
+      "next_required_check": "Inspect register and recover any itemized inventory; no such stock list acquired."
+    },
+    {
+      "id": "E45",
+      "family": "Ragusan manuscript",
+      "status": "original_art_historical_study",
+      "statement": "Prijatelj prints IOANES PINXIT on statute f.5 and attributes the miniature to Ugrinović; discusses copy dating 1430–1440.",
+      "source_ids": [
+        "H_prijatelj_ugrinovic",
+        "M11"
+      ],
+      "locus": "pp.56–57,60; modern catalogue p.26",
+      "date_and_role": "Fifteenth-century statute copy; later scholarly attribution",
+      "relation_to_ms408": "Refines the object already registered in E09; not independent geographic evidence or chemical matching.",
+      "next_required_check": "Acquire registered images and conservation data. Retain printed signature rather than erroneous HTML abstract."
+    },
+    {
+      "id": "E46",
+      "family": "pigment commerce",
+      "status": "published_document_quotation",
+      "statement": "Ugrinović and Radoslav Vukčić contracted for a Dominican wooden garland using best available azuro de Alemagna.",
+      "source_ids": [
+        "M6"
+      ],
+      "locus": "p.258 n.42; Tadić doc.244",
+      "date_and_role": "2 May 1440 contract, quoted in later research",
+      "relation_to_ms408": "Dated commercial label, not identified mine or shared pigment batch.",
+      "next_required_check": "Inspect complete Tadić document and original register; do not infer mineral provenance from name."
+    },
+    {
+      "id": "E47",
+      "family": "medical text comparator",
+      "status": "published_recipe_parallel",
+      "statement": "The reported ordered trio concerns Vinodol and later Karlobag, not IV d 55/IV d 56. A separate paired preparation is printed in the 1603 Karlobag edition and its Strohal parallel.",
+      "source_ids": [
+        "B11",
+        "H_karlobag1603"
+      ],
+      "locus": "2024 pp.22–23 n.15; 1984 p.135 and p.148 n.5",
+      "date_and_role": "Fifteenth-century comparison tradition and 1603 witness",
+      "relation_to_ms408": "Positive control for comparison methods; no Voynich match or newly early attestation.",
+      "next_required_check": "Locate exact trio folios; evaluate complete preparations with frozen criteria and unrelated controls."
+    },
+    {
+      "id": "E48",
+      "family": "physical manuscript",
+      "status": "laboratory_report",
+      "statement": "McCrone reports one example of paint over writing, referring to Figure 7A.",
+      "source_ids": [
+        "M1"
+      ],
+      "locus": "Printed p.3",
+      "date_and_role": "1 April 2009 analysis of MS 408",
+      "relation_to_ms408": "Local layering observation only; does not establish one production campaign for all features.",
+      "next_required_check": "Obtain referenced figure and broader registered layering observations."
+    },
+    {
+      "id": "E49",
+      "family": "recruitment outcome",
+      "status": "conflicting_secondary_accounts",
+      "statement": "Later accounts place Bonaventura in incompatible recruitment chronologies; another review corrects the first-employed-pharmacist claim.",
+      "source_ids": [
+        "H_alebic_markovic2017",
+        "H_kaznacic2009",
+        "H_kovacic2013"
+      ],
+      "locus": "2017 p.397; 2009 p.7; 2013 pp.759–760",
+      "date_and_role": "Conflicting 1318/1367 accounts; separate 1293 claim",
+      "relation_to_ms408": "No accepted appointment outcome or institutional manuscript link; E17 recruitment authorization remains valid.",
+      "next_required_check": "Inspect original appointment evidence before identifying the successful 1367 recruit."
     }
-  ]
+  ],
+  "followup": "validation/deep_research_followup/REPORT.md"
 }
