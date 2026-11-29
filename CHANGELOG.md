@@ -1,5 +1,16 @@
 # Changelog
 
+## 29 November 2026: Ragusan materials and botanical context
+
+- Added a source-linked research dossier covering ink chemistry, pigment procurement, local flora and names, pharmacy, script transmission, book movement and competing regional settings.
+- Checked the 13 February 1367 herbalist requirement against the printed source image, correcting the later article's page citation from 96 to 83.
+- Distinguished the 1423 Venice procurement authorization from the 1427 painting contract and 1429 payment; identified a local manuscript comparator attributed to the same painter.
+- Added measured Croatian and Venetian manuscript comparanda, with exact sample scope, and corrected the chronology of successive Zaostrog ink-recipe additions.
+- Preserved modern botanical report counts and documented inconsistent interview totals rather than calculating misleading normalized rates.
+- Added a machine-readable evidence ledger, source register, botanical extract, source image and documentation-verification receipt. The existing decipherment, language findings and provenance status are unchanged.
+
+[Context dossier](docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md) | [Evidence ledger](validation/ragusan_context/EVIDENCE.json) | [Verification](validation/ragusan_context/VERIFICATION.json).
+
 ## 29 November 2026: Croatian evidence and source audit
 
 - Added dated Croatian Glagolitic medical comparison targets, including an independently published bilingual botanical passage with an exact manuscript locus.

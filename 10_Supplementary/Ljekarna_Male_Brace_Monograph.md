@@ -18,6 +18,12 @@ why the former cross-match totals cannot establish provenance. The
 [uncorrected February synthesis](https://github.com/denoflore/ZFD/blob/d69d806ea50a4c164c2597b5d4a6ccf22a0c5a5f/10_Supplementary/Ljekarna_Male_Brace_Monograph.md)
 remains in Git history.
 
+The [new materials and botanical dossier](../docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md)
+provides the source-checked extension: the 1367 herbalist requirement, dated
+pigment procurement, local botanical terminology and specific pharmacy
+manuscripts. In particular, the ink-and-medicine recipe witness **MS 280** is
+eighteenth century; it must not be backdated to the Voynich's parchment period.
+
 ## Introduction: The Convergence of Monastic Asceticism and Civic Health
 
 Ljekarna Male braće, the Pharmacy of the Little Brothers, operates within the Franciscan Monastery of Dubrovnik. The [monastery's own account](https://malabraca.com/muzej/) describes it as one of Europe's oldest pharmacies and takes the monastery's founding year, **1317**, as its foundation date. The earlier absolute rankings as “third oldest in the world” and “oldest continuously operating in Europe” are not established here by a comparative institutional study. Continuity of the institution also does not establish an unchanged formula for any particular product.

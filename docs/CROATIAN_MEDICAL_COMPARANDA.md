@@ -31,3 +31,9 @@ Acquisition must preserve an institutional catalogue reference, page/crop identi
 Use the manuscript date to choose its experiment role, rather than pooling the witnesses indiscriminately. A comparison against the fifteenth-century witness should also include contemporaneous non-Croatian medical material. Separate empirical observations from proposed explanations for variation.
 
 See the [Croatian evidence dossier](../validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md) for diagnostic linguistic tests and [comparative gold protocol](COMPARATIVE_GOLD_PROTOCOL.md) for existing image/text authority requirements.
+
+The [materials and botanical context review](RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md)
+extends this comparison with the mid-fifteenth-century *Liber de simplicibus*,
+Ragusan script-transmission studies, dated pharmaceutical records and actual
+Croatian manuscript chemistry. It preserves the separate dates of the books,
+their additions and later holdings.

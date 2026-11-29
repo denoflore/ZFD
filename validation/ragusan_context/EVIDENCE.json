@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-29",
+  "scope": "External context and physical comparanda, not a new decipherment or city ranking",
+  "claim_count": 43,
+  "geographic_probability_calculated": false,
+  "new_ms408_textual_match_established": false,
+  "decipherment_modified": false,
+  "claims": [
+    {
+      "id": "E01",
+      "family": "physical manuscript",
+      "status": "laboratory_report",
+      "statement": "Four sampled parchment leaves yield the published 1404–1438 calibration interval at 95.4%; the combined determination is 516 ± 18 BP.",
+      "source_ids": [
+        "M2"
+      ],
+      "locus": "pp. 1–3; Figure 7",
+      "date_and_role": "2009 analysis; medieval parchment production",
+      "relation_to_ms408": "Directly measures MS 408 parchment, not writing date or place.",
+      "next_required_check": "Use date-matched reference manuscripts and distinguish writing from substrate date."
+    },
+    {
+      "id": "E02",
+      "family": "physical manuscript",
+      "status": "laboratory_report",
+      "statement": "Principal writing/drawing samples are iron-gall ink; some added marks differ.",
+      "source_ids": [
+        "M1"
+      ],
+      "locus": "pp. 2–6; Table I",
+      "date_and_role": "2009 analysis",
+      "relation_to_ms408": "Direct sampled observation; no city assignment.",
+      "next_required_check": "Like-for-like multi-point comparison with securely localized manuscripts."
+    },
+    {
+      "id": "E03",
+      "family": "physical manuscript",
+      "status": "laboratory_report",
+      "statement": "Sampled blue is ground azurite with minor cuprite; green is a copper-containing organic material with probable copper chloride; red-brown is ochre.",
+      "source_ids": [
+        "M1"
+      ],
+      "locus": "pp. 3–6; Table I",
+      "date_and_role": "2009 analysis",
+      "relation_to_ms408": "Direct sample results; no identified mine, binder tree or Ragusan batch.",
+      "next_required_check": "Compare mineral associations and preparation under common methods."
+    },
+    {
+      "id": "E04",
+      "family": "physical manuscript",
+      "status": "laboratory_report",
+      "statement": "Gum was found in principal writing/drawing inks and green; added-alphabet binder is undetermined and blue/red-brown binders were not tested.",
+      "source_ids": [
+        "M1"
+      ],
+      "locus": "p. 6; Table I sample 20",
+      "date_and_role": "2009 analysis",
+      "relation_to_ms408": "Sample-specific chemical result.",
+      "next_required_check": "Do not treat untested binders as absent or all added writing as identical."
+    },
+    {
+      "id": "E05",
+      "family": "physical manuscript",
+      "status": "institutional_research_account",
+      "statement": "Later researchers report calfskin identification and quartz in red pigment; a possible drying-sand provenance investigation was proposed.",
+      "source_ids": [
+        "M3"
+      ],
+      "locus": "Yale account quoting participating researchers",
+      "date_and_role": "2016 account",
+      "relation_to_ms408": "Directly concerns MS 408; no completed geographical match reported.",
+      "next_required_check": "Obtain full conservation essay/data and distinguish pigment inclusions, drying sand and dust."
+    },
+    {
+      "id": "E06",
+      "family": "material comparator",
+      "status": "original_analytical_study",
+      "statement": "Twenty-seven folia of Prince Novak’s 1368 missal were analysed; iron-gall ink, azurite and gum are among findings.",
+      "source_ids": [
+        "M4"
+      ],
+      "locus": "pp. 99–104",
+      "date_and_role": "1368 codex; 2018 analysis",
+      "relation_to_ms408": "Croatian comparator; not a Ragusan manuscript or an exact MS 408 profile match.",
+      "next_required_check": "Use real Cod. Vind. slav. 8 and exclude the repository’s mislabelled image folder."
+    },
+    {
+      "id": "E07",
+      "family": "material comparator",
+      "status": "original_analytical_study",
+      "statement": "Nine San Giorgio Maggiore choirbooks and one recently acquired missal provide Venetian ink and pigment controls.",
+      "source_ids": [
+        "M8"
+      ],
+      "locus": "Sections 2–4; Table 1",
+      "date_and_role": "Medieval/Renaissance objects; 2019 study",
+      "relation_to_ms408": "Alternative regional material comparison.",
+      "next_required_check": "Match production class, date, methods and sample coverage."
+    },
+    {
+      "id": "E08",
+      "family": "material comparator",
+      "status": "original_analytical_study",
+      "statement": "Five Bolognese illuminations/cuttings exhibit pigment and mixture variation within a regional tradition.",
+      "source_ids": [
+        "M9"
+      ],
+      "locus": "Tables and discussion",
+      "date_and_role": "Thirteenth/fourteenth-century objects; 2016 study",
+      "relation_to_ms408": "Demonstrates within-region variation and need for controls.",
+      "next_required_check": "Compare plain technical books as well as decorated fragments."
+    },
+    {
+      "id": "E09",
+      "family": "Ragusan manuscript",
+      "status": "institutional_catalogue",
+      "statement": "HR-DADU-14.1, Leges et instructiones vol. 9a is a fifteenth-century parchment statute copy decorated by Ivan Ugrinović.",
+      "source_ids": [
+        "M11"
+      ],
+      "locus": "Printed p. 26",
+      "date_and_role": "Fifteenth-century copy of law dated 1272",
+      "relation_to_ms408": "Specific locally associated material comparison target, not yet chemically measured here.",
+      "next_required_check": "Obtain registered images and existing conservation/chemical records."
+    },
+    {
+      "id": "E10",
+      "family": "pigment commerce",
+      "status": "published_document_transcription",
+      "statement": "Council authorization of 21 April 1423 provides 150 perperi for gold and azure to be obtained at Venice for Sandalj Hranić’s palace.",
+      "source_ids": [
+        "H_palace2010"
+      ],
+      "locus": "Appendix doc. 32, p. 114; Cons. Minus 3 f. 63r",
+      "date_and_role": "1423-04-21 procurement authorization",
+      "relation_to_ms408": "Ragusan supply direction documented; not a shipment receipt or mineral identification.",
+      "next_required_check": "Recover purchase/receipt and workshop consumption records if preserved."
+    },
+    {
+      "id": "E11",
+      "family": "pigment commerce",
+      "status": "published_document_transcription",
+      "statement": "Ugrinović’s 24 November 1427 palace commission supplies gold and azure; a final payment is dated 8 June 1429.",
+      "source_ids": [
+        "H_palace2010"
+      ],
+      "locus": "Doc. 45, pp. 118–119; Div. Canc. 44 f. 204v",
+      "date_and_role": "1427 commission; 1429 payment",
+      "relation_to_ms408": "Completed local painting work, distinct from the 1423 purchase authorization.",
+      "next_required_check": "Do not identify this architectural pigment batch with a manuscript palette."
+    },
+    {
+      "id": "E12",
+      "family": "pigment commerce",
+      "status": "original_documentary_and_material_study",
+      "statement": "Records mention azure in Ragusa in 1427, azuro raguseo in 1460 and azuro fino de Bosna in 1479.",
+      "source_ids": [
+        "M6"
+      ],
+      "locus": "p. 252 notes 11–12",
+      "date_and_role": "1427, 1460, 1479 commodity descriptions",
+      "relation_to_ms408": "Supply labels; no proof of mine location.",
+      "next_required_check": "Trace exact commodity, source, recipient, quality and physical preparation."
+    },
+    {
+      "id": "E13",
+      "family": "pigment comparator",
+      "status": "original_analytical_study",
+      "statement": "Dubrovnik painting samples include azurite; the Danče sample is predominantly malachite with rare azurite, and another sample is too small.",
+      "source_ids": [
+        "M6"
+      ],
+      "locus": "pp. 255–256; table p. 263",
+      "date_and_role": "Historical paintings; 1961 study",
+      "relation_to_ms408": "Local physical controls with unequal analytical certainty.",
+      "next_required_check": "Do not merge documentary azure labels and measured painting samples into one demonstrated batch."
+    },
+    {
+      "id": "E14",
+      "family": "technical recipes",
+      "status": "original_manuscript_study",
+      "statement": "Zaostrog MS 80 includes a fifteenth-century black-ink recipe using wine, oak galls, gum arabic and vitriol.",
+      "source_ids": [
+        "M5"
+      ],
+      "locus": "pp. 105–107",
+      "date_and_role": "Fifteenth-century book and first ink recipe",
+      "relation_to_ms408": "Regional holding and technical comparator; production place unresolved, possible Italian arrival.",
+      "next_required_check": "Separate manufacture, later additions and present repository."
+    },
+    {
+      "id": "E15",
+      "family": "technical recipes",
+      "status": "original_manuscript_study",
+      "statement": "Zaostrog recipe 2 is dated late sixteenth/early seventeenth century; historical brazil dye-wood terminology predates New World supplies.",
+      "source_ids": [
+        "M5"
+      ],
+      "locus": "p. 109",
+      "date_and_role": "Later addition; historical commodity naming",
+      "relation_to_ms408": "Prevents blanket medieval dating of every recipe.",
+      "next_required_check": "Verify each recipe’s own hand/date/material; do not infer chronology from modern country name."
+    },
+    {
+      "id": "E16",
+      "family": "pharmacy and writing",
+      "status": "original_manuscript_study",
+      "statement": "Mala braća MS 280 combines pharmaceutical and other material recipes, including ink, mostly in Ivan Lučić’s hand.",
+      "source_ids": [
+        "M5"
+      ],
+      "locus": "Note 66, pp. 118–119",
+      "date_and_role": "Second half eighteenth century",
+      "relation_to_ms408": "Local co-location of practices, much later than parchment dating.",
+      "next_required_check": "Find date-matched local antecedents; do not backdate this manuscript."
+    },
+    {
+      "id": "E17",
+      "family": "Ragusan pharmacy",
+      "status": "visually_checked_source_edition",
+      "statement": "The 13 February 1367 council entry authorizes Martolo de Tudisio to hire a competent apothecary/herbalist, able to compound medicines and stock a shop, without physician profit-sharing.",
+      "source_ids": [
+        "B04"
+      ],
+      "locus": "Printed p. 83; scan n477",
+      "date_and_role": "1367-02-13 recruitment authorization; 1896 printed edition",
+      "relation_to_ms408": "Independent institutional setting, no drug list or direct MS 408 connection.",
+      "next_required_check": "Identify appointment/outcome if needed; do not assign the shop to Mala braća without evidence."
+    },
+    {
+      "id": "E18",
+      "family": "citation correction",
+      "status": "source_comparison",
+      "statement": "The 1367 clause cited by Velnić at p. 96 is on printed p. 83; printed personal name is Martolo.",
+      "source_ids": [
+        "B03",
+        "B04"
+      ],
+      "locus": "Velnić p. 191 n. 13; Monumenta IV p. 83",
+      "date_and_role": "1991 secondary citation checked against 1896 edition",
+      "relation_to_ms408": "Corrects historical source location, not a decipherment result.",
+      "next_required_check": "Retain page image and exact record status."
+    },
+    {
+      "id": "E19",
+      "family": "ecology",
+      "status": "official_current_inventory",
+      "statement": "Lokrum’s present habitat inventory includes Pistacia lentiscus, Quercus ilex, myrtle and other local vegetation.",
+      "source_ids": [
+        "B07"
+      ],
+      "locus": "Habitats 6–7",
+      "date_and_role": "Modern inventory",
+      "relation_to_ms408": "Ecological plausibility; no medieval resin-production or trade census.",
+      "next_required_check": "Seek dated cultivation/collection or archaeological evidence for a claimed medieval product."
+    },
+    {
+      "id": "E20",
+      "family": "botanical terminology",
+      "status": "modern_fieldwork",
+      "statement": "The coastal survey records 95 food taxa from 40 informants in 23 villages, including sage pelin/kadulja, wormwood osjenač and fennel morač.",
+      "source_ids": [
+        "B01"
+      ],
+      "locus": "Methods and Table 1, pp. 176–180",
+      "date_and_role": "2013 fieldwork; 2014 publication",
+      "relation_to_ms408": "Modern ecological/name evidence, not medieval medicinal inventory.",
+      "next_required_check": "Date regional name senses in independent historical witnesses."
+    },
+    {
+      "id": "E21",
+      "family": "botanical comparison",
+      "status": "modern_fieldwork",
+      "statement": "The island survey’s Dubrovnik administrative group has 88 taxa; selected raw report counts are retained across five regional groups.",
+      "source_ids": [
+        "B02"
+      ],
+      "locus": "Tables 1–2",
+      "date_and_role": "2013–2018 fieldwork; 2021 publication",
+      "relation_to_ms408": "Modern comparative context; administrative group not identical to medieval Ragusa.",
+      "next_required_check": "Avoid present-day population or city-origin probabilities."
+    },
+    {
+      "id": "E22",
+      "family": "source data quality",
+      "status": "independent_arithmetic_check",
+      "statement": "The source says 343 interviews, but regional headings and island rows each total 344; Kvarner and Split subtotals conflict with their island rows.",
+      "source_ids": [
+        "B02"
+      ],
+      "locus": "Abstract, Methods, Table 1; INTERVIEW_COUNT_AUDIT.json",
+      "date_and_role": "Rechecked 2026-11-29",
+      "relation_to_ms408": "A source inconsistency affects any normalization.",
+      "next_required_check": "Preserve printed counts and withhold normalized rates pending reconciliation."
+    },
+    {
+      "id": "E23",
+      "family": "botanical comparison",
+      "status": "reported_author_analysis",
+      "statement": "The island paper reports stronger eastward patterns for Ceterach officinarum, Sorbus domestica and Paliurus spina-christi than for several familiar herbs.",
+      "source_ids": [
+        "B02"
+      ],
+      "locus": "Table 4",
+      "date_and_role": "Modern statistical comparison",
+      "relation_to_ms408": "Author-reported pattern; no medieval geographic validation.",
+      "next_required_check": "Reconcile sample counts and independently recompute before quantitative use."
+    },
+    {
+      "id": "E24",
+      "family": "historical terminology",
+      "status": "original_glossary_study",
+      "statement": "Velnić identifies pelin as the usual Dubrovnik sage name; relevant manuscript glossaries are eighteenth/nineteenth century.",
+      "source_ids": [
+        "B03"
+      ],
+      "locus": "pp. 190–193 and 197",
+      "date_and_role": "Later historical vocabulary",
+      "relation_to_ms408": "Specific regional semantic lead whose medieval date is unproved.",
+      "next_required_check": "Test independently read word, pictured morphology and preparation against sage and wormwood."
+    },
+    {
+      "id": "E25",
+      "family": "historical collections",
+      "status": "original_glossary_study",
+      "statement": "Eleven glossaries are historically known, including lost ones; surviving targets include MS 281, 284, 285 and trilingual MS 1753. MS 284 is dated 4 September 1759.",
+      "source_ids": [
+        "B03"
+      ],
+      "locus": "pp. 190–193 and 196–197",
+      "date_and_role": "Later manuscript witnesses",
+      "relation_to_ms408": "A catalogue of sources; printed book dates do not date handwritten annotations.",
+      "next_required_check": "Inspect and date annotations separately from the 1491/1568 printed volumes."
+    },
+    {
+      "id": "E26",
+      "family": "taxonomy",
+      "status": "institutional_nomenclature_database",
+      "statement": "Storax maps to several modern accepted botanical sources.",
+      "source_ids": [
+        "B08"
+      ],
+      "locus": "Drug record storax",
+      "date_and_role": "Modern database",
+      "relation_to_ms408": "Demonstrates name ambiguity, not medieval availability of every listed species.",
+      "next_required_check": "Resolve historical commodity sense and physical form before species matching."
+    },
+    {
+      "id": "E27",
+      "family": "archaeobotany",
+      "status": "original_archaeobotanical_study",
+      "statement": "Coriander occurs in medieval continental Croatian archaeobotanical assemblages.",
+      "source_ids": [
+        "B10"
+      ],
+      "locus": "Pulses, vegetables and herbs; Table S2",
+      "date_and_role": "Medieval assemblages; 2021 online / 2022 volume",
+      "relation_to_ms408": "Dated evidence outside Ragusa; finds alone do not distinguish local cultivation from import.",
+      "next_required_check": "Separate find, cultivation, import and medicinal use."
+    },
+    {
+      "id": "E28",
+      "family": "medical text comparator",
+      "status": "original_manuscript_study",
+      "statement": "IV d 56 and IV d 55 preserve fourteenth/fifteenth-century Croatian Glagolitic medical material associated with Novi Vinodolski. IV d 56 f. 10r–v distinguishes Latin cilidonie and Croatian rosopastь.",
+      "source_ids": [
+        "B11"
+      ],
+      "locus": "pp. 22–23; p. 27 n. 29",
+      "date_and_role": "Fourteenth/fifteenth-century witnesses; 2024 study",
+      "relation_to_ms408": "Independent Croatian medical comparison, no demonstrated corresponding Voynich reading.",
+      "next_required_check": "Compare complete preparation grammar with held-out passages and alternative traditions."
+    },
+    {
+      "id": "E29",
+      "family": "herbal comparator",
+      "status": "original_manuscript_study",
+      "statement": "Marciana Lat. VI, 59 is a mid-fifteenth-century illustrated multilingual herbal with Croatian terms; Roccabonella’s 1449–1453 Zadar residence supplies a proposed annotation context.",
+      "source_ids": [
+        "B05",
+        "B06"
+      ],
+      "locus": "Vajs pp. 175–179; Marciana catalogue",
+      "date_and_role": "Mid-fifteenth-century manuscript; annotation chronology inferred",
+      "relation_to_ms408": "Strong Zadar/Venice alternative combining the proposed domains.",
+      "next_required_check": "Examine exact entry-level text and illustrations without assuming annotation dates."
+    },
+    {
+      "id": "E30",
+      "family": "trade and literacy control",
+      "status": "published_document_transcription",
+      "statement": "The 18 September 1380 Zadar merchant inventory includes sanginis dragonis, cinabro, equipment and a pledged Bible in sclauica lingua.",
+      "source_ids": [
+        "H_zadar_inventories2003"
+      ],
+      "locus": "pp. 120–121; archive citation p. 94",
+      "date_and_role": "1380 inventory",
+      "relation_to_ms408": "Alternative port links commodity stock and Slavonic-language literacy; script and uses not identified by these words alone.",
+      "next_required_check": "Use matched inventory samples and preserve unexpanded commodity forms."
+    },
+    {
+      "id": "E31",
+      "family": "script and language",
+      "status": "original_palaeographic_study",
+      "statement": "Dubrovnik prayer books around 1400 and mid-fifteenth century show Latin-script copying shaped by Glagolitic/Church Slavonic and Cyrillic traditions.",
+      "source_ids": [
+        "R01"
+      ],
+      "locus": "pp. 137–140 and following",
+      "date_and_role": "BAV Barb. lat. 370 c. 1400; HAZU VII 17 mid-fifteenth century",
+      "relation_to_ms408": "Specific transmission mechanism; no automatic Voynich glyph assignment.",
+      "next_required_check": "Test consistent copying relations rather than visual glyph resemblance."
+    },
+    {
+      "id": "E32",
+      "family": "dialect",
+      "status": "original_linguistic_study",
+      "statement": "The prayer-book analysis separates a Štokavian-Ijekavian base from Čakavian/Ikavian literary layers.",
+      "source_ids": [
+        "R01"
+      ],
+      "locus": "pp. 139–140",
+      "date_and_role": "Dated textual tradition",
+      "relation_to_ms408": "A single ikavian criterion cannot identify Ragusa.",
+      "next_required_check": "Distinguish exemplar, copyist and spoken dialect across multiple correspondences."
+    },
+    {
+      "id": "E33",
+      "family": "professional network",
+      "status": "original_social_history",
+      "statement": "Catherine, daughter of Gianino Salimbene of the pharmacy family, married Chancellor Iacopo de Ugodonicis of Bologna.",
+      "source_ids": [
+        "H_pesorda2020"
+      ],
+      "locus": "p. 245 n. 57",
+      "date_and_role": "Late-medieval family; marriage date unverified here",
+      "relation_to_ms408": "Pharmacy-family/chancellery link, no demonstrated manuscript transfer.",
+      "next_required_check": "Inspect Jireček 1904 p. 192 and underlying marriage record."
+    },
+    {
+      "id": "E34",
+      "family": "archive lead",
+      "status": "upstream_records_pending",
+      "statement": "A reported 1403 chest dispute, 1430 pharmacy apprenticeship and 1435 lease with stock valuation offer recoverable records.",
+      "source_ids": [
+        "H_pekic_pharmacists"
+      ],
+      "locus": "pp. 301–302 and archival notes",
+      "date_and_role": "1403, 1430, 1435 reported transactions",
+      "relation_to_ms408": "Promising documentary targets; uncertain борач untranslated and loading port unverified.",
+      "next_required_check": "Retrieve Ćuk p. 31 and cited DAD registers before accepting ingredient/route claims."
+    },
+    {
+      "id": "E35",
+      "family": "book circulation",
+      "status": "original_historical_study",
+      "statement": "A 1440 request sought return of books of Ragusan friars who died elsewhere.",
+      "source_ids": [
+        "R03"
+      ],
+      "locus": "pp. 207–209",
+      "date_and_role": "1440 request",
+      "relation_to_ms408": "Documented circulation mechanism, no MS 408 ownership chain.",
+      "next_required_check": "Identify and compare actual books and relevant annotations."
+    },
+    {
+      "id": "E36",
+      "family": "book circulation",
+      "status": "original_historical_study",
+      "statement": "A sermon collection in Dubrovnik has book-distribution notes at f. 208v and a sky observation dated 8 January 1388 at f. 208.",
+      "source_ids": [
+        "H_preachers2013"
+      ],
+      "locus": "p. 14 n. 24; Brlek 1952 pp. 180–182",
+      "date_and_role": "1388 sky observation; book-distribution note not separately dated here",
+      "relation_to_ms408": "Specific international manuscript environment; not an astronomical manual.",
+      "next_required_check": "Resolve shelfmark from catalogue; do not borrow adjacent MS 447 references."
+    },
+    {
+      "id": "E37",
+      "family": "codicology",
+      "status": "published_hypothesis",
+      "statement": "Layfield and Davis propose an original singulion arrangement from conjoint-page and scribal evidence.",
+      "source_ids": [
+        "R04"
+      ],
+      "locus": "Sections 1–2 and figures",
+      "date_and_role": "2026 study of MS 408",
+      "relation_to_ms408": "Relevant physical structure hypothesis, not demonstrated original reading order or semantic validation.",
+      "next_required_check": "Test page clusters by physical bifolium and hand as well as present adjacency."
+    },
+    {
+      "id": "E38",
+      "family": "iconography",
+      "status": "institutional_manuscript_description",
+      "statement": "The Angelica De balneis Puteolanis supplies an illustrated Italian healing-water comparator.",
+      "source_ids": [
+        "R05"
+      ],
+      "locus": "Manuscript description",
+      "date_and_role": "Late thirteenth century",
+      "relation_to_ms408": "Alternative bathing tradition for structured image comparison.",
+      "next_required_check": "Compare bodies, vessels, water movement and accompanying text."
+    },
+    {
+      "id": "E39",
+      "family": "bathing history",
+      "status": "original_archival_study",
+      "statement": "The Dubrovnik bathing study’s earliest two known mentions are late seventeenth/early eighteenth century.",
+      "source_ids": [
+        "R06"
+      ],
+      "locus": "Abstract and historical discussion",
+      "date_and_role": "Later local bathing evidence",
+      "relation_to_ms408": "Does not establish an early-fifteenth-century complex or absence of all earlier bathing.",
+      "next_required_check": "Locate period-matched architecture/records before a city-specific image identification."
+    },
+    {
+      "id": "E40",
+      "family": "iconography",
+      "status": "published_hypothesis",
+      "statement": "Brewer discusses German/northern-Italian comparisons and concealment in medieval medical contexts.",
+      "source_ids": [
+        "R07"
+      ],
+      "locus": "pp. 1–4",
+      "date_and_role": "2022 original research",
+      "relation_to_ms408": "Alternative historical interpretations, not a proven reading of MS 408.",
+      "next_required_check": "Use dated comparison sets and distinguish later marginalia from original production."
+    },
+    {
+      "id": "E41",
+      "family": "practical literature",
+      "status": "original_manuscript_study",
+      "statement": "Kotruljević’s De navigatione, c. 1464, combines a Latin dedication and Italian text; the study discusses astrology and practical navigation.",
+      "source_ids": [
+        "R08"
+      ],
+      "locus": "pp. 582–585; Beinecke MS 557",
+      "date_and_role": "c. 1464 comparator",
+      "relation_to_ms408": "Later Ragusan intellectual context; no Voynich authorship claim.",
+      "next_required_check": "Keep chronology and actual textual parallels separate."
+    },
+    {
+      "id": "E42",
+      "family": "dye-trade lead",
+      "status": "original_archival_study",
+      "statement": "Neroni correspondence of 1445–1453 describes Ragusan/Slavonic-labelled red-dye commerce.",
+      "source_ids": [
+        "H_pinelli_neroni2011"
+      ],
+      "locus": "Pinelli pp. 172–174",
+      "date_and_role": "Mid-fifteenth-century trade records",
+      "relation_to_ms408": "Potentially specific commodity vocabulary; no identified Voynich dye match.",
+      "next_required_check": "Separate trade labels, insect species and dates; inspect exact contracts/letters."
+    },
+    {
+      "id": "E43",
+      "family": "person identification lead",
+      "status": "prospective_identity_match",
+      "statement": "Giovanni Santasofia of Padua is a plausible candidate for the physician named beside the 1367 recruitment entry, but an appointment in Ragusa is not established.",
+      "source_ids": [
+        "B04",
+        "H_santasofia_perugia",
+        "H_santasofia_dbi2017"
+      ],
+      "locus": "1367 council paragraph; Perugia person record; DBI biography",
+      "date_and_role": "1364–1366 Perugia; 1367–1368 Padua context",
+      "relation_to_ms408": "Unresolved person match, not a verified medical-book transfer.",
+      "next_required_check": "Check Ragusan appointment outcome and identified recipe witnesses before linking them."
+    }
+  ]
+}

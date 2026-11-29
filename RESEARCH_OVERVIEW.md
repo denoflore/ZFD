@@ -29,6 +29,14 @@ ZFD investigates whether Voynichese can be represented as a position-sensitive s
 
 A complementary investigation compares the proposed readings against the historical economy of the Adriatic, especially Ragusan government, customs and trade records. These sources offer a materially different test from internal word statistics: whether candidate substances, technical vocabulary, professional roles and supply infrastructure are attested in the historical setting proposed for the manuscript. The 29 November source check rejects the earlier aggregate commodity counts, including the supposed aloe and rose attestations. Page-verified medical records remain useful historical context. A separate, directly relevant comparison is now identified in dated Croatian Glagolitic medical-recipe manuscripts.
 
+The [extended materials and botanical dossier](docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md)
+adds the 1367 herbalist requirement, dated Ragusan pigment transactions, chemical
+studies of actual Croatian and Venetian manuscripts, local plant terminology,
+and pharmacy-to-chancellery and book-circulation links. Its comparison panel
+includes the Zadar/Venice illustrated herbal and northern-Adriatic medical
+witnesses. Exact dates, source access, conflicting published counts and missing
+connections to MS 408 are retained in the [evidence ledger](validation/ragusan_context/EVIDENCE.json).
+
 The research distinguishes transcription, morphological coverage, linguistic identity, semantic interpretation, material availability and geographical attribution. Each requires its own evidence. The present results establish a reproducible research programme and motivate further testing of the proposed interpretation.
 
 [Historical research paper, with superseded claims](papers/ZFD_COMPLETE_PAPER.pdf) · [Methodology](METHODOLOGY.md) · [Integrated audit](validation/compiler_audit/INTEGRATION_2026-11-23.md) · [Machine-readable results](validation/compiler_audit/RESULTS_2026-11-23.json) · [Current evidence audit](validation/evidence_audit/REPORT.md) · [Source-checked historical records](validation/evidence_audit/V27_SOURCE_AUDIT.md)

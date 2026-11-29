@@ -17,7 +17,13 @@ ZFD proposes a Croatian Glagolitic-derived medical shorthand, with a Slavic gram
 | Fixed-configuration controls | Real inputs exceed the three declared shuffled/synthetic/Latin baselines in the five-folio v3 experiment | Sensitivity to the chosen input structure; no language-specific or sentence-semantic result |
 | Dated Ragusan professional records | Actual references to apothecaries and a surgeon in the cited archival edition | Historical medical activity; see the [source audit](evidence_audit/V27_SOURCE_AUDIT.md) |
 
-The strongest new external addition is the medical comparison class. The current dictionary evidence does not establish a Croatian advantage. The [corrected language audit](evidence_audit/REPORT.md) records selected inputs, controls and uncertainty instead of using coverage as a language verdict.
+The dated medical comparison class supplies an independent external research target. The current dictionary evidence does not establish a Croatian advantage. The [corrected language audit](evidence_audit/REPORT.md) records selected inputs, controls and uncertainty instead of using coverage as a language verdict.
+
+The [materials and botanical extension](../docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md)
+adds source-checked pharmaceutical requirements, pigment procurement, analysed
+manuscripts, local terminology and book networks. Its [claim ledger](ragusan_context/EVIDENCE.json)
+keeps historical context, direct MS 408 measurements and untested connections
+separate, without assigning a new geographical probability.
 
 ## Linguistic arguments that must use actual forms
 

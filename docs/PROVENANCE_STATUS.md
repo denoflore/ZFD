@@ -12,6 +12,15 @@ to terminology to translation parity. Complete translation remains blocked.
 
 ## Registered comparanda
 
+The [29 November materials and botanical dossier](RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md)
+registers additional published chemical studies, dated pigment transactions,
+historical flora terminology and manuscript networks. It includes Prince
+Novak's actual 1368 missal, the Dubrovnik statute copy attributed to Ivan
+Ugrinović, and the Zadar/Venice *Liber de simplicibus*. These are external
+comparison targets, with source-specific access and chronology in the
+[research ledger](../validation/ragusan_context/EVIDENCE.json); they have not
+been converted into an adjudicated MS 408 match or a city probability.
+
 - [Petrisov zbornik, 1468, NSK R 4001](https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15967). The IIIF manifest identifies Croatian,
   Glagolitic script, and public domain rights. All 703 saved files map to 703
   canvases. STIN classifies Petrisov as book cursive. Its Croatian contains

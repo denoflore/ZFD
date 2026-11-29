@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-11-29T02:27:11-05:00",
+  "base_commit": "ac5f19abe10ddc8fdf6fb5daedee9263a78f22c5",
+  "scope": "Documentation and external-source evidence packet; no new decipherment or laboratory experiment",
+  "result": "pass",
+  "checks": {
+    "source_entries": 50,
+    "unique_claims": 43,
+    "all_claim_source_ids_resolve": true,
+    "related_source_ids_resolve": true,
+    "every_claim_has_date_locus_limit_and_next_check": true,
+    "botanical_extract_rows": 12,
+    "report_rows_match_csv": [
+      "Sage",
+      "Fennel",
+      "Rue",
+      "Rosemary",
+      "Wild roses",
+      "Wormwood",
+      "Lavender group"
+    ],
+    "interview_source_discrepancy_reproduced": {
+      "text": 343,
+      "regional_headings": 344,
+      "island_rows": 344,
+      "Kvarner": [
+        82,
+        83
+      ],
+      "Split": [
+        64,
+        63
+      ]
+    },
+    "normalized_rates_computed": false,
+    "relative_markdown_links_checked": 176,
+    "broken_relative_links": [],
+    "public_domain_scan_signature_and_hash_checked": true,
+    "radiocarbon_weighted_mean_recomputed": {
+      "BP": 515.6751687921981,
+      "standard_error": 17.734734779647148,
+      "purpose": "Resolve report wording against numerical table; not a new calibration"
+    },
+    "git_diff_check": "pass",
+    "all_changes_within_reviewed_documentation_scope": true,
+    "runtime_corpus_mapping_and_edition_diff": "empty",
+    "full_software_suite_rerun": false,
+    "full_suite_reason": "This update changes documentation and external-source records only; prior software verification remains in evidence_audit/VERIFICATION_2026-11-29.json."
+  },
+  "source_review": [
+    {
+      "scope": "Chemistry, material comparanda and ink-recipe chronology",
+      "outcome": "Reviewed; fixed later Zaostrog addition date and added-alphabet binder exception."
+    },
+    {
+      "scope": "Flora, names, count tables and 1367 source image",
+      "outcome": "Reviewed; exact counts and Martolo reading confirmed; coriander cultivation inference narrowed."
+    },
+    {
+      "scope": "Archival dates, professional/book networks and transaction status",
+      "outcome": "Reviewed; procurement future tense, undated book note and source attribution corrected."
+    },
+    {
+      "scope": "Integration bibliography",
+      "outcome": "Author names and titles checked against primary pages and institutional metadata; full-text retrieval limits retained."
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md",
+      "sha256": "8bfa56b36f610deda3f1971dbad7c65a11c73bbf6f1642800cce1ef62b883cc5",
+      "bytes": 36513
+    },
+    {
+      "path": "validation/ragusan_context/1367_apothecary_p83.png",
+      "sha256": "172fc46730a587511939a2f57c89832037a1850b7f927cf50f00da869b592481",
+      "bytes": 392157
+    },
+    {
+      "path": "validation/ragusan_context/EVIDENCE.json",
+      "sha256": "9487a7a0a4b56ae92ae68e43ac6a190f5a03119bea822d6c6ccb37db663eea15",
+      "bytes": 27091
+    },
+    {
+      "path": "validation/ragusan_context/INTERVIEW_COUNT_AUDIT.json",
+      "sha256": "03a55619f91c8abcc61577db678834256a7815ba2c13b897bff0672e8243d432",
+      "bytes": 4219
+    },
+    {
+      "path": "validation/ragusan_context/MODERN_PLANT_REPORTS.csv",
+      "sha256": "0675f351215d14d85fed43e4f8f396e00a0a178ddd7b31911623d0aa541c5c41",
+      "bytes": 5454
+    },
+    {
+      "path": "validation/ragusan_context/SOURCES.json",
+      "sha256": "542b00afbcc706c8e4314f07c287fa5a2ec401bc38b0f7e89fd7edc6a0a55000",
+      "bytes": 32936
+    }
+  ],
+  "changed_paths": [
+    "10_Supplementary/Ljekarna_Male_Brace_Monograph.md",
+    "CHANGELOG.md",
+    "README.md",
+    "RESEARCH_OVERVIEW.md",
+    "docs/CROATIAN_MEDICAL_COMPARANDA.md",
+    "docs/PROVENANCE_STATUS.md",
+    "docs/RAGUSAN_MATERIAL_AND_BOTANICAL_CONTEXT.md",
+    "validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md",
+    "validation/ragusan_context/1367_apothecary_p83.png",
+    "validation/ragusan_context/EVIDENCE.json",
+    "validation/ragusan_context/INTERVIEW_COUNT_AUDIT.json",
+    "validation/ragusan_context/MODERN_PLANT_REPORTS.csv",
+    "validation/ragusan_context/SOURCES.json",
+    "validation/ragusan_context/VERIFICATION.json"
+  ]
+}
