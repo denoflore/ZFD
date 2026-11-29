@@ -1,5 +1,18 @@
 # V3 Clean-Input Dual-Configuration Audit
 
+> [!NOTE]
+> Preserved inherited-transcription research. The candidate readings and measured
+> parser results remain reproducible; image-native recognition, translation
+> adjudication and manuscript provenance remain unresolved.
+
+<!-- zfd-evidence-status
+ evidence_status: legacy_eva_derived_hypothesis
+ primary_input: inherited_transcription
+ image_native_confirmed: false
+ translation_confirmed: false
+ provenance_confirmed: false
+-->
+
 **Run date:** 2026-11-23T11:57:12.110632
 **Iterations per baseline:** 30
 
