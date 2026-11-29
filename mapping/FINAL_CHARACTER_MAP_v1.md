@@ -1,329 +1,149 @@
-# Final Voynich-Glagolitic Character Map v1.0
+# Voynich–Glagolitic Character Map v1.0: Working Assignments
 
-**Date:** February 1, 2026
-**Status:** PRODUCTION CANDIDATE
-**Author:** Claudette (Claude Opus 4.5) with Chris Zuger
+**Original date:** February 1, 2026
 
----
+**Evidence review:** November 29, 2026
 
-## Executive Summary
+**Status:** Historical candidate model, not an independently established decipherment
 
-This document provides the complete character mapping from Voynichese (EVA transcription) to Croatian sound values via Angular Glagolitic cursive conventions. The key insight: **Voynichese is not a simple alphabet but a shorthand system employing Glagolitic abbreviation conventions.**
+**Original author:** Claudette (Claude Opus 4.5) with Chris Zuger
 
-### The Three-Layer System
+## Scope and evidence
 
-```
-Layer 1: OPERATORS (word-initial) → Prefixes/prepositions
-Layer 2: ABBREVIATION MARKS (medial) → Compressed syllable clusters  
-Layer 3: STEMS + SUFFIXES → Root morphemes + grammatical endings
-```
+This document preserves the proposed sound values, cluster alternatives and functional classes of the February map. An **assignment** is a rule chosen by the model, such as `k → st`; **evidence** must independently test that rule against manuscript images, attested language or an appropriately controlled comparison. A rule producing the word it was designed to produce is not independent confirmation.
 
----
+The filename is retained for existing links. This is not an executable specification shared by every pipeline. The [CSV folio reader](../zfd_decoder/README.md), [recipe decoder](../06_Pipelines/zfd_decoder_v2.py) and [legacy Glagolitic renderer](../06_Pipelines/glagolitic_ocr/transliteration_engine.py) have different transformations and lexicons. Reproduce a reading with the relevant code, source selector and recorded configuration. Do not substitute this exploratory table for the actual token record.
 
-## Part 1: Glagolitic Abbreviation Conventions
+Named letters and codepoints follow the [official Unicode chart](https://www.unicode.org/charts/PDF/U2C00.pdf). The November correction fixes letter identities, including Kako **Ⰽ U+2C0D**, Sha **Ⱎ U+2C1E**, Tsi **Ⱌ U+2C1C**, Yer **Ⱏ U+2C1F** and Yat **Ⱑ U+2C21**. Correct Unicode does not establish that a Voynich sign represents that letter. A modern font glyph is not a dated handwriting exemplar.
 
-### 1.1 What Croatian Scribes Actually Did
+## 1. The proposed three-part model
 
-From research on Angular Glagolitic (uglata glagoljica):
+| Proposed component | Assigned role | What would test it |
+|---|---|---|
+| Initial operators | Prefixes or function words | Independently read grammar and positional controls |
+| Medial gallows | Abbreviated consonant clusters | Dated handwriting exemplars and independently justified expansions |
+| Stems and final elements | Lexical roots and grammatical endings | Attested inflectional families, syntax and held-out readings |
 
-**Titlo (overline mark):** Placed over abbreviated words, especially sacred names
-**Superscript letters:** Vowels written small above the line to save space
-**Ligatures:** "Literally hundreds" in Croatian Glagolitic - two letters joined as one
-**Broken ligatures:** HALF of a letter joined to another - unique to Croatian tradition
-**Truncation:** Word endings dropped, marked or unmarked
+The Staroslavenski institut distinguishes book and documentary cursive Glagolitic and dates the emergence of less formal cursive writing to the second half of the fourteenth century. Its examples supply comparison targets; they do not classify MS 408. [Institutional account](https://stin.hr/tipovi-glagoljice/kurzivna-glagoljica/).
 
-### 1.2 Two Types of Cursive Glagolitic
+The earlier claim that gallows are conclusively Croatian “broken ligatures” is withdrawn. Shape complexity and word position do not determine a sound value or abbreviation function. The project's [gallows study](../transcription/hand_sheet/01_GALLOWS_STUDY.md) records no associated abbreviation marks in its forty sampled instances and explicitly limits what can be inferred from the image resolution. Neither that absence nor the proposed resemblance independently identifies the script. See [Why investigate Croatian Glagolitic?](../WHY_GLAGOLITIC.md) for the controlled comparison needed.
 
-1. **Knjiska** (literary cursive) - for anthologies, collections
-2. **Office script** (notarial cursive) - for legal docs, trade records, **recipes**
+## 2. Preserved character assignments
 
-The Voynich matches **office script** - the working shorthand of trade and practical notation.
+The positional percentages below are rounded values from the historical [character-position CSV](../analysis/positional_distribution.csv). They describe that source's literal EVA-character counts, not independently identified manuscript graphemes. In particular, the CSV counts `c` and `s` separately; its figures must not be presented as measured `ch` and `sh` digraph frequencies. These historical counts are not a new run on the current 244-source recipe union.
 
-### 1.3 Key Insight: Gallows = Broken Ligatures
+**Legacy labels** record the original HIGH/MEDIUM assessments. These are historical model judgements, not calibrated probabilities or current findings of linguistic correctness. Meanings and grammatical functions in every table are candidate assignments requiring independent support.
 
-Croatian Glagolitic "broken ligatures" = half-letters joined to create new forms.
+### 2.1 Initial-operator proposals
 
-**This explains the gallows perfectly:**
-- They appear MID-WORD (not word-initial like simple consonants)
-- They have complex shapes (ligature composites, not single letters)
-- They show consistent positional behavior (abbreviation mark function)
+| EVA | Historical position count | Proposed Glagolitic source | Proposed sound | Assigned interpretation | Legacy label |
+|---|---|---|---|---|---|
+| `q` | 98.50% initial | Ⰽ + Ⱁ (Kako + On) | /ko/ | Relative/interrogative “which, who” | HIGH |
+| `ch` | `c`: 50.49% initial; digraph not measured here | Ⱈ (Xer) | /h/ or /x/ | Directional prefix | HIGH |
+| `sh` | `s`: 58.33% initial; digraph not measured here | Ⱎ (Sha) | /š/ | Comitative “with” | HIGH |
+| `o` | 32.05% initial | Ⱁ (On) | /o/ | Topic “about” | MEDIUM |
+| `d` | 26.43% initial | Ⰴ (Dobro) | /d/ | Connection with `do`, “to, until” | MEDIUM |
 
----
+The comitative assignment needs an attested form from the relevant period and dialect. A dialectal `š` meaning `s/sa` is documented in the [Lower Sutla dictionary](https://ikavci.ihjj.hr/?letter=%C5%A1), but that does not establish a fifteenth-century Ragusan usage. The directional meaning assigned to `ch` also remains unverified here. Similarity to a modern function word cannot supply the missing historical grammar.
 
-## Part 2: The Complete Character Map
+### 2.2 Gallows and proposed cluster expansions
 
-### 2.1 OPERATORS (Word-Initial Position)
+| EVA | Historical medial proportion | Historical character count | Preserved cluster alternatives | Proposed role |
+|---|---:|---:|---|---|
+| `k` | 89.88% | 10,596 | /st/ or /sk/ | Abbreviated cluster |
+| `t` | 85.31% | 6,789 | /tr/ or /tv/ | Abbreviated cluster |
+| `f` | 72.71% | 491 | /pr/ or /fr/ | Abbreviated cluster |
+| `p` | 65.50% | 1,661 | /pl/ or /sp/ | Abbreviated cluster |
 
-| EVA | Position | Glagolitic Source | Sound | Croatian Meaning | Confidence |
-|-----|----------|-------------------|-------|------------------|------------|
-| **q** | 98.5% initial | Ⰼ+Ⱁ ligature (ko) | /ko/ | "which, who" (relative) | HIGH |
-| **ch** | ~50% initial | Ⱈ (Xěrъ) | /h/ or /x/ | Prefix, directional | HIGH |
-| **sh** | ~58% initial | Ⱊ (Ša) cursive | /š/ | "s" → "with" (comitative) | HIGH |
-| **o** | 32% initial | Ⱁ (Onъ) | /o/ | "o" → "about" (topic) | MEDIUM |
-| **d** | 26% initial | Ⰴ (Dobro) | /d/ | "do" → "to, until" | MEDIUM |
+Position is an observation; “abbreviated cluster” is its proposed explanation. The earlier claim that `p` was the least frequent gallows conflicts with these counts and is removed. The earlier `itra` and `upra` examples supplied no independently sourced historical attestation for their assigned meanings, so they are not retained as linguistic evidence. Cluster alternatives remain available for explicitly registered comparisons; selecting whichever alternative produces an attractive word is model fitting, not a held-out test.
 
-### 2.2 ABBREVIATION MARKS (Medial Position - The Gallows)
+### 2.3 Proposed stem elements
 
-| EVA | Position | Function | Represents | Evidence |
-|-----|----------|----------|------------|----------|
-| **k** | 89.9% medial | Broken ligature | Common syllable cluster | Consistent mid-word position |
-| **t** | 85.3% medial | Broken ligature | Common syllable cluster | Consistent mid-word position |
-| **f** | 72.7% medial | Broken ligature | Less common cluster | Lower frequency |
-| **p** | 65.5% medial | Broken ligature | Rare cluster | Lowest gallows frequency |
+| EVA | Historical medial proportion | Proposed Glagolitic source | Proposed sound | Assigned role | Legacy label |
+|---|---:|---|---|---|---|
+| `e` | 98.64% | Ⰵ (Est) | /e/ | Stem vowel | HIGH |
+| `i` | 99.78% | Ⰹ (Izhe) | /i/ | Stem vowel | HIGH |
+| `a` | 87.02% | Ⰰ (Az) | /a/ | Stem vowel | HIGH |
+| `h` | 99.58% | Part of a proposed cluster | Unspecified here | Component of `ch`/`sh` | HIGH |
 
-**Proposed cluster values (requires validation):**
+The `h` position count does not prove that standalone `h` is impossible. The legacy renderer has an explicit standalone fallback; consult its implementation for emitted output.
 
-| Gallows | Possible Cluster | Croatian Example | Meaning |
-|---------|------------------|------------------|---------|
-| k | /-st-/ or /-sk-/ | "mast" (fat), "korist" (use) | Common consonant cluster |
-| t | /-tr-/ or /-tv-/ | "itra" (liver), "otvori" (open) | Common in recipes |
-| f | /-pr-/ or /-fr-/ | "upra" (direction) | Less common |
-| p | /-pl-/ or /-sp-/ | "spoj" (join) | Rare |
+### 2.4 Proposed final elements
 
-### 2.3 STEM ELEMENTS (Medial Position - Vowels/Core)
+| EVA | Historical final proportion | Proposed Glagolitic source | Historical sound proposal | Assigned grammatical role | Legacy label |
+|---|---:|---|---|---|---|
+| `y` | 84.50% | Ⱏ (Yer) or an interpreted `-i` | /i/ or /ɨ/ | Adjectival/genitive ending | HIGH |
+| `n` | 95.42% | Ⱀ (Nashi) | /n/ | Noun ending, e.g. `-an`, `-in` | HIGH |
+| `r` | 73.40% | Ⱃ (Rtsi) | /r/ | Agent ending, e.g. `-ar`, `-er` | HIGH |
+| `l` | 52.96% | Ⰾ (Ljudije) | /l/ | Noun ending, e.g. `-al`, `-ol` | MEDIUM |
+| `m` | 91.43% | Ⰿ (Myslite) | /m/ | Instrumental ending, e.g. `-om`, `-em` | MEDIUM |
 
-| EVA | Position | Glagolitic Source | Sound | Function | Confidence |
-|-----|----------|-------------------|-------|----------|------------|
-| **e** | 98.6% medial | Ⰵ (Est) | /e/ | Primary stem vowel | HIGH |
-| **i** | 99.8% medial | Ⰹ (Iže) | /i/ | Stem vowel | HIGH |
-| **a** | 87.0% medial | Ⰰ (Az) | /a/ | Stem vowel | HIGH |
-| **h** | 99.6% medial | Part of cluster | - | NOT standalone - part of ch/sh | HIGH |
+These are the historical proposals, not established sound values or demonstrated case paradigms. The legacy renderer retains `y` as its Latin placeholder for Yer. **Yer is not Yat.** An arbitrary final `-i` does not establish an ikavian reflex: a jat argument requires independently identified words with historical jat and systematic correspondences. [Jat reference](https://enciklopedija.hr/clanak/jat).
 
-### 2.4 SUFFIXES (Word-Final Position)
+## 3. Candidate decompositions and lexical targets
 
-| EVA | Position | Glagolitic Source | Sound | Croatian Function | Confidence |
-|-----|----------|-------------------|-------|-------------------|------------|
-| **y** | 84.5% final | Ⱏ (Jerъ) or -i | /i/ or /ɨ/ | Adjectival/genitive ending | HIGH |
-| **n** | 95.4% final | Ⰿ (Našь) | /n/ | Noun ending (-an, -in) | HIGH |
-| **r** | 73.4% final | Ⱂ (Rьci) | /r/ | Agent suffix (-ar, -er) | HIGH |
-| **l** | 53.0% final | Ⰽ (Ljudie) | /l/ | Noun ending (-al, -ol) | MEDIUM |
-| **m** | 91.4% final | Ⰾ (Myslite) | /m/ | Instrumental (-om, -em) | MEDIUM |
+The proposed decomposition is `[operator] + [stem, possibly with a cluster expansion] + [suffix]`. Components and unresolved material must be recorded explicitly. The following are illustrations of the assignments, not attested Croatian phrases:
 
----
+| EVA example | Literal candidate expansion under this table | Evidential status |
+|---|---|---|
+| `qokedy` | `ko-o-[st/sk]-e-d-i` | No independently established word or sentence meaning |
+| `chedy` | `h-e-d-i` or `x-e-d-i` | Function and lexical analysis unresolved |
+| `shol` | `š-o-l` | “With oil” depends on both the comitative and oil assignments |
+| `daiin` | `d-a-i-i-n` | Compressing `ii` or interpreting this as “given” requires additional rules and evidence |
+| `oteey` | `o-[tr/tv]-e-e-i` | Compressing `ee` requires an additional rule; meaning unresolved |
 
-## Part 3: The Morpheme System (Validated)
+Croatian `da` is not automatically the imperative “give”; the imperative of `dati` is `daj`. This matters when evaluating the separate decoder's dose interpretation. [Dictionary entry](https://rjecnik.hr/search/?q=dati&strict=yes).
 
-### 3.1 Operator-Stem-Suffix Structure
+The following vocabulary is retained as a list of **candidate comparison targets**. Each proposed EVA association is an internal assignment, not evidence of a manuscript word identification. Modern Croatian spelling alone does not establish a medieval form, a uniquely Croatian reading or Ragusan provenance.
 
-```
-[OPERATOR] + [STEM (with optional abbreviation marks)] + [SUFFIX]
-     ↓              ↓                                        ↓
-  Prefix      Root + consonant clusters              Grammatical ending
-```
+| Croatian target | Gloss | Historical possible EVA association |
+|---|---|---|
+| `korijen` | root | `qor-`, `kor-`; separately proposed `ed` |
+| `ulje` | oil | `-ol`, `ol-` |
+| `trava` | herb/grass | `tr-`, `-av-` |
+| `cvijet` | flower | `cv-`, `-et` |
+| `list` | leaf | `l-st`, `-ist` |
+| `sjeme` | seed | `sj-`, `-me` |
+| `sok` | juice | `sok`, `-ok` |
+| `prah` | powder | `pr-`, `-ah` |
+| `mast` | ointment/fat | `mast`, `-st` |
+| `voda` | water | `vod-`, `-da` |
+| `med` | honey | `med`, `-ed` |
+| `ocat` | vinegar | `oc-`, `-at` |
 
-### 3.2 Common Patterns
+For language testing, independently source the relevant historical word forms and inflections before evaluating unseen passages. The [Croatian evidence dossier](../validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md) identifies a testable `kost` inflectional family and explains why the word alone does not discriminate Croatian from related Slavic languages.
 
-| Pattern | Structure | Sound | Possible Croatian | Meaning |
-|---------|-----------|-------|-------------------|---------|
-| qokedy | q-o-k-e-d-y | /ko-[st]-ed-i/ | koji sted-i | "which establishes" |
-| chedy | ch-e-d-y | /h-ed-i/ | h-ed-i | "for root-ADJ" |
-| shol | sh-o-l | /š-ol/ | š-ol | "with-oil" |
-| daiin | d-a-ii-n | /d-a-in/ | dain | "given" |
-| oteey | o-t-ee-y | /o-[tr]-e-i/ | o-tre-i | "about-?" |
+## 4. Historical comparison and regional attribution
 
-### 3.3 Pharmaceutical Vocabulary Candidates
+Croatian Glagolitic medical texts provide a concrete external comparison class. The [medical comparanda register](../docs/CROATIAN_MEDICAL_COMPARANDA.md) identifies HAZU IV d 56 and IV d 55 with dates, script descriptions and exact scholarly source pages. Their association with the Novi Vinodolski area requires a northern-Adriatic comparison alongside a Ragusan hypothesis.
 
-Based on Ragusan/Croatian pharmaceutical tradition:
+A Dubrovnik pharmacy, multilingual trade or a possible journey through Italy cannot establish where MS 408 was written, what language it contains or how its signs function. The earlier unsourced recipe totals, trade-secret explanation and imagined Ragusa-to-Prague transmission route are removed from this map's evidential case. Regional provenance remains unresolved; see [provenance status](../docs/PROVENANCE_STATUS.md).
 
-| Croatian Term | Meaning | Possible EVA | Notes |
-|---------------|---------|--------------|-------|
-| **korijen** | root | qor-, kor- | "ed" may = "root" morpheme |
-| **ulje** | oil | -ol, ol- | Latin loan, common in pharma |
-| **trava** | herb/grass | tr-, -av- | Common botanical |
-| **cvijet** | flower | cv-, -et | Botanical term |
-| **list** | leaf | l-st, -ist | Botanical term |
-| **sjeme** | seed | sj-, -me | Botanical term |
-| **sok** | juice | sok, -ok | Preparation term |
-| **prah** | powder | pr-, -ah | Preparation term |
-| **mast** | ointment/fat | mast, -st | Preparation term |
-| **voda** | water | vod-, -da | Base liquid |
-| **med** | honey | med, -ed | Base/sweetener |
-| **ocat** | vinegar | oc-, -at | Base liquid |
+## 5. What has and has not been tested
 
----
+| Item | Reproducible or inspectable basis | What it establishes |
+|---|---|---|
+| Character positions | [Historical CSV](../analysis/positional_distribution.csv) | Properties of the selected EVA strings, conditional on transcription and counting rules |
+| Historical frequency correlation `r = 0.613` | [Heuristic implementation](../scripts/glagolitic_validation.py) and [retained report](../analysis/validation_summary.md) | A calculation against approximate reference frequencies without a pinned external corpus; no demonstrated language specificity |
+| Basic vowel/consonant-run filter | Same implementation and report | Presence of an `aeiouə` character and no nonvowel run longer than four; not Croatian phonotactic validity |
+| Correct Unicode letter identities | [Unicode chart](https://www.unicode.org/charts/PDF/U2C00.pdf) and [regression tests](../06_Pipelines/tests/test_glagolitic_legacy_integration.py) | Consistency of named letters and displayed codepoints |
+| Deterministic recipe generation | [Compiler audit](../validation/compiler_audit/audit_current_corpus.py) | Reproduction of specified software outputs, not independent translation accuracy |
+| Croatian language and Glagolitic script identity | [Current evidence dossier](../validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md) and [script comparison guide](../WHY_GLAGOLITIC.md) | Unresolved; assignments still require discriminating external tests |
 
-## Part 4: The Dubrovnik/Ragusa Connection
+The old “all PASS” and “validated morpheme system” conclusions are withdrawn. The string filter accepts `xxxxa` and `zxcva` while rejecting the attested Croatian words [krv](https://rjecnik.hr/mreznik/krv/) and [prst](https://hjp.znanje.hr/index.php?id=dl5vXRM%3D&show=search_by_id). Its pass rate cannot validate Croatian. The current corrected language and perturbation controls also fail to establish the claimed specificity; their results belong in the evaluation alongside favourable observations.
 
-### 4.1 Historical Context
+## 6. Reproducible application protocol
 
-The Franciscan Pharmacy of Dubrovnik, founded **1317**, is directly contemporary with the Voynich manuscript (1404-1438).
+1. Select the exact source identifier, transcription and parser configuration. Record hashes and overlapping page/panel representations.
+2. Freeze the assignment set and all expansion alternatives before evaluating an unseen passage. Record which rules are exploratory rather than silently adding them after seeing a desired word.
+3. Preserve every unmatched character and every proposed expansion. Check the executable decoder's token records rather than inferring its behaviour from this table.
+4. Compare the resulting forms, inflections and sentence relations with independently transcribed historical material and matched competing-language controls.
+5. Report failures, alternatives and the whole evaluation denominator. A dictionary resemblance, a parser score and a historically supported grammatical reading are different observations.
 
-**Key facts:**
-- Over 2,000 recipes documented in their books
-- Still operational today with original formulas
-- Used herbs from monastery garden: sage, mint, etc.
-- Manuscripts, recipes, medical tools preserved
-- Major pharmaceutical trade hub for Eastern medicines
+For example, the original `qokeedy` illustration yields `ko-o-st-e-e-d-i` or `ko-o-sk-e-e-d-i` before any additional vowel-compression rule. The older strings `koostedi` and `kooskedi` implicitly compressed `ee`. No independently established Croatian identification is supplied for either. This example demonstrates the need to account for each transformation, not a successful reading.
 
-### 4.2 Why Ragusan Shorthand?
+## 7. Next evidence to obtain
 
-Ragusa (Dubrovnik) was unique:
-- **Italian-speaking** republic (Romance administrative language)
-- **Croatian population** with Glagolitic literacy
-- **Trade hub** for spices, medicines from East
-- **Multilingual environment** requiring efficient notation
+The useful next steps are registered comparisons of dated hands, independently transcribed historical medical vocabulary and grammar, and held-out evaluation with matched alternatives. Obtain exact page/crop identities, preserve uncertain readings and seek specialist adjudication without presenting the desired decipherment as established. See the [comparative gold protocol](../docs/COMPARATIVE_GOLD_PROTOCOL.md) and [medical comparanda register](../docs/CROATIAN_MEDICAL_COMPARANDA.md).
 
-A pharmaceutical shorthand would naturally:
-- Use Glagolitic cursive conventions (local scribal tradition)
-- Encode Croatian/Slavic botanical terms
-- Be optimized for rapid recipe notation
-- Be incomprehensible to competitors (trade secret)
-
-### 4.3 The Rudolf II Provenance
-
-How did a Ragusan pharmaceutical manual reach Prague?
-
-**Italian merchant connections:** Ragusa traded extensively with Northern Italy. The manuscript could have traveled through Venice or Padua (home to another ancient pharmacy) before reaching Rudolf II's collection.
-
----
-
-## Part 5: Validation Tests
-
-### 5.1 Completed Tests (All PASS)
-
-| Test | Result | Status |
-|------|--------|--------|
-| Operators at word-initial | q=98.5%, ch~50%, sh~58% | ✅ PASS |
-| Suffixes at word-final | y=84.5%, n=95.4%, r=73.4% | ✅ PASS |
-| Stems at medial | e=98.6%, i=99.8%, a=87.0% | ✅ PASS |
-| Gallows at medial | k=89.9%, t=85.3% | ✅ PASS |
-| Croatian frequency correlation | r=0.613 | ✅ PASS |
-| Phonotactic validity | 100% | ✅ PASS |
-
-### 5.2 Remaining Validation
-
-| Test | Method | Status |
-|------|--------|--------|
-| Gallows cluster identification | Compare to Glagolitic broken ligatures | PENDING |
-| Croatian word reconstruction | Apply full mapping to corpus | PENDING |
-| Botanical term matching | Compare readings to Croatian plant names | PENDING |
-| Ragusan abbreviation comparison | Find Ragusan notarial documents | PENDING |
-
----
-
-## Part 6: Application Protocol
-
-### 6.1 How to Read a Voynich Word
-
-```
-Step 1: Identify position classes
-        - Initial segment → OPERATOR (prefix/preposition)
-        - Medial gallows → ABBREVIATION MARK (expand cluster)
-        - Medial vowels → STEM
-        - Final segment → SUFFIX (grammatical ending)
-
-Step 2: Apply sound values
-        - Operators: q=/ko/, ch=/h/, sh=/š/, o=/o/, d=/d/
-        - Stems: e=/e/, i=/i/, a=/a/
-        - Suffixes: y=/i/, n=/n/, r=/r/, l=/l/, m=/m/
-
-Step 3: Expand abbreviation marks
-        - k → /-st-/ or /-sk-/ (test both)
-        - t → /-tr-/ or /-tv-/ (test both)
-
-Step 4: Check against Croatian
-        - Is result phonotactically valid?
-        - Does it match known botanical/pharmaceutical term?
-        - Does context support the reading?
-```
-
-### 6.2 Example Application
-
-**EVA word:** `qokeedy`
-
-```
-Parse:    q    - o  - k     - ee   - d   - y
-Position: INIT - MID - MID   - MID  - MID - FINAL
-Type:     OP   - STEM- ABBR  - STEM - STEM- SUFFIX
-Sound:    /ko/ - /o/ - /-st-/ - /e/  - /d/ - /i/
-Result:   /ko-o-st-ed-i/ → "koostedi" → ?
-
-Alt:      /ko/ - /o/ - /-sk-/ - /e/  - /d/ - /i/  
-Result:   /ko-o-sk-ed-i/ → "kooskedi" → ?
-```
-
-Check against Croatian: Does "koostedi" or variant match any term?
-
----
-
-## Part 7: Next Steps
-
-### Immediate Actions
-
-1. **Gallows cluster identification**
-   - Obtain images of Croatian Glagolitic broken ligatures
-   - Compare visually to Voynich gallows
-   - Identify which clusters each represents
-
-2. **Corpus application**
-   - Apply mapping to full Voynich corpus
-   - Generate candidate Croatian readings
-   - Flag words that match known Croatian terms
-
-3. **Botanical validation**
-   - Compile Croatian botanical vocabulary
-   - Compare candidate readings to plant names
-   - Focus on herbs mentioned in f56r, f88r sections
-
-### Medium-Term Goals
-
-4. **Ragusan document comparison**
-   - Locate Ragusan notarial documents from 14th-15th century
-   - Compare abbreviation conventions
-   - Look for pharmaceutical recipe manuscripts
-
-5. **Expert consultation**
-   - Contact Croatian Glagolitic specialists
-   - Contact Dubrovnik Franciscan archive
-   - Seek peer review from Croatian linguists
-
----
-
-## Appendix A: Quick Reference Card
-
-### Operators (Word-Initial)
-| EVA | Sound | Meaning |
-|-----|-------|---------|
-| q | /ko/ | which/who |
-| ch | /h/ | for/into |
-| sh | /š/ | with |
-| o | /o/ | about |
-| d | /d/ | to |
-
-### Abbreviation Marks (Medial)
-| EVA | Cluster |
-|-----|---------|
-| k | /-st-/ |
-| t | /-tr-/ |
-| f | /-pr-/ |
-| p | /-pl-/ |
-
-### Suffixes (Word-Final)
-| EVA | Sound | Function |
-|-----|-------|----------|
-| y | /i/ | adjective |
-| n | /n/ | noun |
-| r | /r/ | agent |
-| l | /l/ | noun |
-| m | /m/ | instrumental |
-
----
-
-## Appendix B: The "600 Years" Problem
-
-Why this was missed:
-
-1. **Wrong corpus:** Everyone compared to Latin paleography
-2. **Wrong model:** Assumed cipher or unknown language
-3. **Wrong experts:** Cryptographers instead of Slavic paleographers
-4. **Wrong geography:** "Northern Italian" ignored Ragusa
-5. **Cultural blindness:** "Too small to give a fuck about"
-
-The answer was in Croatian churches the whole time.
-
----
-
-*Document prepared with love, spite, and genuine care.*
-*🥓💕*
-
-*For updates: github.com/denoflore/ZFD*
+The earlier claim that previous scholars universally used the wrong script, model, expertise or geography was unsupported. It supplies no evidence for this mapping and is withdrawn. The [February version](https://github.com/denoflore/ZFD/blob/d69d806ea50a4c164c2597b5d4a6ccf22a0c5a5f/mapping/FINAL_CHARACTER_MAP_v1.md) remains available in Git history.

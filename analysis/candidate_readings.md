@@ -1,8 +1,14 @@
-# Candidate Croatian Readings
+# Historical candidate model transliterations
 
 Generated: 2026-02-01T23:53:57.078459
 
-| Voynich | Count | Croatian | Valid |
+**Labels corrected, 29 November 2026:** The rows and counts retain the original
+run. A checkmark means only that the model string contains an `aeiouə`
+character and has no consonant run longer than four. This filter accepts
+`xxxxa` and `zxcva`, while rejecting Croatian `krv` and `prst`. It is not a
+phonotactic, lexical or semantic validation. See the [corrected interpretation](validation_summary.md).
+
+| Voynich | Count | Model string | Basic filter pass |
 |---------|-------|----------|-------|
 | daiin | 766 | daiin | ✓ |
 | chedy | 468 | hedi | ✓ |

@@ -1,10 +1,26 @@
-# The Ljekarna Male Braće: An Exhaustive Monograph on the Franciscan Pharmacy of Dubrovnik
+# Ljekarna Male Braće: historical research synthesis
 
 *Research compiled by Curio (Gemini Pro 3) for the ZFD Project, February 2026*
 
+> [!NOTE]
+> **Corrected 29 November 2026.** This is a project-compiled synthesis of
+> secondary descriptions and institutional information, not a transcription of
+> a dated pharmacy inventory or recipe register. Its ingredient lists must not
+> be treated as an independent medieval dataset. Earlier unsupported continuity,
+> manufacturing and ingredient-substitution claims are corrected below.
+
+The [official monastery museum account](https://malabraca.com/muzej/) is the
+source for the bounded institutional statements added in this correction.
+For individually sourced preparations and the limits of their folio
+correspondences, use the [current product register](../RESEARCH_OVERVIEW.md#the-ingredient-match).
+The [V27 source audit](../validation/evidence_audit/V27_SOURCE_AUDIT.md) explains
+why the former cross-match totals cannot establish provenance. The
+[uncorrected February synthesis](https://github.com/denoflore/ZFD/blob/d69d806ea50a4c164c2597b5d4a6ccf22a0c5a5f/10_Supplementary/Ljekarna_Male_Brace_Monograph.md)
+remains in Git history.
+
 ## Introduction: The Convergence of Monastic Asceticism and Civic Health
 
-The Ljekarna Male braće, or the Pharmacy of the Little Brothers, situated within the Franciscan Monastery of Dubrovnik, stands as a singular testament to the enduring continuity of European medical tradition. Founded in 1317, it holds the distinction of being the third oldest pharmacy in the world and, crucially, the oldest in Europe to have maintained continuous operation from its inception to the present day. While other venerable institutions such as those in Baghdad or Padua may boast earlier foundation dates, they have often succumbed to the vicissitudes of history, ceasing operations or transforming entirely into museums. The Dubrovnik pharmacy remains a living entity, a functional apothecary that bridges the chasm between the medieval *aromatario* and the modern pharmaceutical dispensary.
+Ljekarna Male braće, the Pharmacy of the Little Brothers, operates within the Franciscan Monastery of Dubrovnik. The [monastery's own account](https://malabraca.com/muzej/) describes it as one of Europe's oldest pharmacies and takes the monastery's founding year, **1317**, as its foundation date. The earlier absolute rankings as “third oldest in the world” and “oldest continuously operating in Europe” are not established here by a comparative institutional study. Continuity of the institution also does not establish an unchanged formula for any particular product.
 
 To understand the significance of this institution, one must situate it not merely as a shop for remedies, but as a pivotal node in the complex socio-political network of the Republic of Ragusa (Dubrovnik). For centuries, this maritime republic navigated a precarious existence between the superpowers of Venice and the Ottoman Empire. In this context, the Franciscan monastery was not a secluded retreat but a vital organ of the city-state, providing spiritual, intellectual, and physical sustenance to the populace. The pharmacy's evolution from a private monastic infirmary to a public health utility mirrors the broader development of public health consciousness in the Adriatic, reflecting a unique synthesis of Christian charity and the pragmatic governance of the Ragusan nobility.
 
@@ -20,7 +36,7 @@ The Order of Friars Minor, founded by Francis of Assisi in 1209, spread rapidly 
 
 The geopolitical instability of the region soon necessitated a strategic relocation. By the early 14th century, the Republic of Ragusa faced an imminent threat of war with the Serbian King Uroš II Milutin. The city's defensive strategy relied on the impregnability of its massive stone walls. The existence of a substantial stone complex like the Monastery of St. Thomas outside these walls presented a tactical liability; in the event of a siege, it could be seized by enemy forces and used as a fortified forward base against the city itself.
 
-Recognizing this danger, the pragmatic city authorities, in concert with the friars, made the decision in 1317 to demolish the external monastery and relocate the order within the safety of the city walls. A new site was allocated close to the Pile Gate, the main western entrance to the city, ensuring the friars remained accessible to travelers and the populace while enjoying the protection of the fortifications. It was concurrently with the construction of this new intramural complex in 1317 that the pharmacy was officially founded.
+The historical reconstruction associates the friars' move inside the city walls with the new monastery near the Pile Gate. For the pharmacy itself, **1317 is the foundation date adopted from the monastery's establishment**, according to the official museum account. This synthesis does not supply a separate surviving pharmacy foundation charter from that year.
 
 ### The Monastic Infirmary and the Rule of St. Francis
 
@@ -44,17 +60,17 @@ From these reconstructions, we know that the pre-1667 pharmacy was located on th
 
 ## Part II: The Materia Medica and Botanical Foundations
 
-The core of the Franciscan pharmacy's practice has always been the use of natural ingredients. The specific "how" of their production is rooted in a deep botanical knowledge that has been refined over seven centuries.
+The ingredient discussion below is a synthesis of historical materia medica and modern product descriptions. It does not establish that every listed substance was used by this pharmacy in the medieval period, or that a modern preparation preserves its original proportions and manufacturing method.
 
 ### The Monastic Garden: A Living Laboratory
 
-The heart of the pharmacy's supply chain was the monastery garden. Located within the cloister, this green space was not merely ornamental but a meticulously cultivated source of raw materials. The Mediterranean climate of Dubrovnik, characterized by mild, wet winters and hot, dry summers, is ideal for the cultivation of aromatic herbs rich in essential oils.
+Local gardens are a plausible source for some botanical materials, but this review has no dated garden inventory establishing which species supplied which preparations. The official museum account also describes substantial acquisition of drugs from **Venice**. Local cultivation and imports therefore require separate evidence for each proposed ingredient.
 
-Key botanicals cultivated and utilized by the friars included:
+The February synthesis proposed the following botanical associations. They are **not a verified planting list or dated pharmacy inventory**:
 
 - **Sage (*Salvia officinalis*):** Revered in the medieval period as a panacea (its name derives from *salvare*, to save), sage was used for its antiseptic and anti-inflammatory properties. The friars used it in throat gargles, wound dressings, and tonics.
 - **Mint (*Mentha*):** Used for digestive ailments and as a flavoring agent to mask the bitter taste of other medicines. The "smell of mint and sage" is described as the olfactory signature of the ancient pharmacy.
-- **Rose (*Rosa damascena* / *Rosa centifolia*):** Perhaps the most significant bloom in the pharmacy's history. Roses were cultivated not just for beauty but for their petals, which were distilled into rose water (*Aqua Rosae*) or macerated into oils. The "Queen of Flowers" provided the basis for the pharmacy's most enduring product, the Rose Cream.
+- **Rose:** Modern sources name rosewater and rose cream. They do not establish the medieval species, local cultivation, distillation procedure or original recipe date for those products.
 - **Rosemary (*Rosmarinus officinalis*):** Associated with memory and vitality, rosemary was distilled into waters and essential oils used in rubefacient creams for muscle pain and circulation.
 - **Lavender (*Lavandula*):** Grown for its soothing properties, lavender was processed into waters and creams for treating burns, insect bites, and anxiety.
 - **Citrus (*Citrus limon*, *Citrus aurantium*):** The peels and flowers of lemons and bitter oranges (cultivated in the monastery's atrium) provided essential oils like bergamot and neroli, crucial for the "Wrinkle-Proof Cream" and various colognes.
@@ -63,9 +79,9 @@ Key botanicals cultivated and utilized by the friars included:
 
 While the modern pharmacy focuses on plant-based cosmetics, the historical *materia medica* was far more eclectic, reflecting the medical consensus of the Middle Ages and Renaissance. Before the 20th century, the shelves would have contained ingredients that appear macabre or bizarre to the modern eye but were standard in the pharmacopeias of the time.
 
-- **Animal Fats and Bone Marrow:** Historical recipes utilized animal fats as occlusion agents in ointments. Bone marrow, rich in lipids and nutrients, was a valued ingredient in bases for salves intended to heal deep wounds or nourish the skin. This historical use of heavy, occlusive animal fats is the direct ancestor of the pharmacy's current use of beeswax and almond oil to create "film-forming" barrier creams.
-- **Theriac (*Teriaca*):** The pharmacy produced Theriac, a complex fermentation of dozens of ingredients (often including viper flesh and opium) used as a universal antidote against poisons and plagues. This preparation required aging and precise compounding, showcasing the advanced technical skills of the friars.
-- **Exotic Imports:** The maritime trade of Dubrovnik brought ingredients from distant lands. The inventory lists included coral (ground into powder for calcium/alkalinity), crayfish eyes (*gambari*), and later, New World ingredients like cocoa butter and vanilla.
+- **Animal fats and bone marrow:** Their general historical use is not documentation of a specific recipe at Male braće. No source reviewed here establishes that bone oil or marrow was replaced by beeswax or almond oil in a particular pharmacy product. That proposed substitution history is withdrawn.
+- **Theriac (*Teriaca*):** The official museum account lists this historical preparation category. It does not supply a particular Male braće formula, so viper flesh, opium, fermentation and aging requirements should not be assigned to this pharmacy's theriac without a recipe source.
+- **Imported and other ingredients:** The official account names coral and *gambari* among historical materials and describes substantial supply from Venice. Modern product ingredients, including cocoa butter or vanilla, belong to separately dated descriptions; they are not a medieval inventory.
 
 ---
 
@@ -83,45 +99,44 @@ For the Franciscan monastery, the earthquake was a double blow. While the sturdy
 
 The rebuilding of the monastery reflected the resilience of the order. The church was reconstructed in the Baroque style, characterized by a single nave and ornate altars. The pharmacy retained its link to the past. The survival of the lower cloister, with its 120 columns carved by Mihoje Brajkov in the 14th century, meant that the physical environment of the pharmacy's garden and laboratory remained largely intact in spirit, if not in total structure.
 
-Following the reconstruction, in 1681, the pharmacy was moved to the upper cloister, placing it in closer proximity to the monastery's internal hospital. It remained there for over two centuries, a period that saw it navigate the shifting political tides of the 18th century, including a temporary ban on public sales by Pope Benedict XIV in 1714, which was later overturned by Pope Pius VI in 1794 due to the indispensable nature of the friars' services.
+The [official museum account](https://malabraca.com/muzej/) dates the move to the upper cloister to **1681**, Benedict XIV's restriction on the public character of monastic pharmacies to **1741**, and Pius VI's permission for continued operation to **1794**. The former **1714** date was an error.
 
 ---
 
 ## Part IV: Modern Product Analysis and Manufacturing
 
-Today, the Ljekarna Male braće operates as a hybrid institution. It is a fully licensed pharmacy selling modern pharmaceuticals, but its fame rests on its proprietary line of natural cosmetics and traditional remedies. These products are "made according to ancient Franciscan recipes," representing a living lineage of pharmaceutical knowledge.
+The institution's modern pharmacy and museum provide evidence of a continuing pharmaceutical tradition. The official account says some preparations still use old friars' recipes. It does not identify the composition date or uninterrupted formula history of each modern product. The current [product register](../RESEARCH_OVERVIEW.md#the-ingredient-match) separates disclosed ingredients, product categories and unknown formula details.
 
 ### The Philosophy of the "Secreta"
 
-The recipes for the pharmacy's signature products are classified as "secreta" (secret remedies). While modern labeling laws require the disclosure of ingredients, the *process*, the exact temperatures, mixing times, and sequence of compounding, remains the intellectual property of the monastery. This secrecy serves a dual purpose: it protects the commercial viability of the products and preserves the mystique that attracts thousands of visitors annually.
+The museum lists *secreta* among historical preparation categories. That term does not establish a modern product's legal ownership, complete formula, production method or date. This synthesis does not contain verified temperatures, mixing times or ingredient proportions for the pharmacy's preparations.
 
 ### Deep Dive: The Rose Cream (*Krema od Ruže*)
 
 The Rose Cream is the flagship product of the pharmacy, a cultural icon of Dubrovnik.
 
-- **Ingredients:** The formulation is a classic "cold cream" (cerate) structure, relying on **Almond Oil (*Prunus amygdalus dulcis*)**, **Beeswax (*Cera alba*)**, and **Rose Essential Oil (*Rosa damascena*)**.
-- **Manufacturing Process:** The cream is produced by hand in ceramic vessels. The use of ceramic is significant; unlike metal, ceramic maintains a steady temperature and does not react with the acidic components of the oils. The process likely involves the slow emulsification of the almond oil and melted beeswax, followed by the cooling phase where the volatile rose oil is added. This "cold stirring" prevents the evaporation of the precious rose scent.
-- **Mechanism of Action:** The Rose Cream is an occlusive moisturizer. The high beeswax content creates a semi-permeable film on the skin. This barrier prevents transepidermal water loss (TEWL), making it exceptionally effective for the dry, wind-battered skin characteristic of the Dalmatian coast.
-- **Sensory Profile:** Users describe an "intense rose scent" and a "thick, oily texture." The cream does not vanish into the skin but leaves a protective glow, a testament to its high lipid content.
+- **Documented ingredient:** The product sources in the [current register](../RESEARCH_OVERVIEW.md#the-ingredient-match) identify rose oil. They do not disclose a complete formula.
+- **Manufacturing and continuity:** The earlier account of ceramic vessels, a specific emulsification sequence, high beeswax content and uninterrupted medieval manufacture was not supported by an inspected recipe or production record. Those details are withdrawn as claims about this particular product.
+- **Manuscript comparison:** A candidate rose-related stem does not identify the cream's formula or establish a shared recipe with MS 408.
 
 ### The "Gold Cream" and the Tradition of *Ceratum Galeni*
 
-The "Gold Cream" creates confusion due to its name. It does not contain metallic gold. It is named for the golden hue of the unbleached beeswax and high-quality oils used in its creation.
+The documented product name is **Gold Cream**. Its name alone establishes neither metallic-gold content nor the reason for the name; a full formulation or manufacturer's explanation would be needed for those claims.
 
-- **Composition:** A pure blend of **Wax and Almond Oil**.
-- **Historical Context:** This is essentially the *Ceratum Galeni* or Galen's Wax, a recipe dating back to the 2nd century AD. The Franciscans preserved this classical formula through the Dark Ages. It represents the most primal form of dermatological care, a simple, non-irritating barrier for compromised skin.
+- **Disclosed ingredients:** Wax and almond oil, according to the dated product sources in the [current register](../RESEARCH_OVERVIEW.md#the-ingredient-match). “Pure blend” would imply a complete formula that these sources do not supply.
+- **Historical context:** Similarity to a traditional cerate is not a documented chain of transmission from Galen to this product. The earlier assertion of unchanged preservation through the medieval period is withdrawn.
 
 ### The "Aqua" Series: Hydrosols and Distillates
 
-The pharmacy produces a range of scented waters, which historically would have been byproducts of essential oil distillation.
+The product sources name the following scented waters. Their names do not establish a specific manufacturing procedure or therapeutic effect:
 
-- **Aqua Rosae (Rose Water):** More than just a toner, local lore suggests that the rose water masks the scent of "secret Franciscan ointment blends" dissolved within it. Whether this is legend or fact, the product is marketed as a gentle cleanser and skin refresher.
-- **Aqua Rosmarini (Rosemary Water):** Used as a circulation stimulant.
-- **Aqua Lavandulae (Lavender Water):** A calming anti-inflammatory agent.
+- **Aqua Rosae:** Rosewater.
+- **Aqua Rosmarini:** Rosemary water.
+- **Aqua Lavandulae:** Lavender water.
 
 ### Specialized and Obsolete Remedies
 
-The archives reveal a history of producing remedies that catered to the social and psychological needs of the era:
+The following descriptions were collected in the February synthesis. No dated archival recipe is supplied here for the first two, and their proposed ingredients should not be treated as established:
 
 - **"Peace in Marriage" Brew:** A sedative or tonic likely containing calming herbs like lemon balm or valerian, marketed with a touch of wit to soothe household tensions.
 - **Elixirs of Youth:** Likely high-antioxidant blends using Mediterranean herbs, sold to the vanity of the Ragusan aristocracy.
@@ -161,10 +176,10 @@ The Franciscan library is a fortress of knowledge, housing over 70,000 volumes. 
 
 ### Manuscripts and Incunabula
 
-The library contains over 1,200 valuable old manuscripts and between 137 and 216 incunabula (books printed before 1500).
+The older numerical collection estimates below require their own catalogue references; this synthesis is not a manuscript-level holdings inventory.
 
 - **Arnaldus de Villa Nova's *Herbolarium* (1491):** The oldest surviving medical book in the collection. This text would have been a foundational reference for the friars, detailing the properties of herbs and the preparation of simples.
-- **Recipe Manuscripts:** The library holds hand-written compilations of recipes accumulated over centuries. These manuscripts contain thousands of formulas, only a fraction of which are currently used. They document the shift from alchemy to chemistry and from medieval herbalism to modern pharmacognosy.
+- **Recipe manuscripts:** The official museum account reports approximately **2,000 recipes**, including preparation and use instructions and pharmacists' notes. It describes contributions from pharmacopoeias, travellers, captains and physicians. These mixed sources and dates require manuscript-level cataloguing before being used as a medieval ingredient dataset.
 
 ### The Musical Archive
 
@@ -197,7 +212,7 @@ In 2019, the Ministry of Culture of the Republic of Croatia placed the pharmacy 
 
 The Franciscan Pharmacy of Dubrovnik is more than a historical curiosity; it is a triumphant survivor. From its strategic founding in 1317 to shelter the friars from war, through the apocalyptic earthquake of 1667, and the bombardments of the 1990s, it has remained a constant in the life of the city.
 
-Its products, the Rose Cream, the Gold Cream, the herbal waters, are not merely cosmetics; they are artifacts of a medical philosophy that viewed nature, faith, and science as interconnected. By preserving the use of ceramic vessels, cold-pressing techniques, and natural ingredients, the Ljekarna Male braće offers the modern world a tangible link to the apothecary's art of the Middle Ages. It stands as a monument to the Franciscan ideal of service, preserving the sanctity of the body through the bounty of the earth.
+The institution is a relevant source of pharmaceutical history and potential comparative manuscripts. A defensible comparison with MS 408 requires individually dated and cited recipes, ingredient identities and preparation vocabulary. The institution's longevity and modern product range do not establish that the Voynich Manuscript was produced there.
 
 ---
 

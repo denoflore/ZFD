@@ -1,5 +1,10 @@
 # The Zuger Functional Decipherment: A Complete Solution to the Voynich Manuscript
 
+> [!IMPORTANT]
+> **Current corrigendum, 29 November 2026.** This February preprint is retained as a historical version. Its claims of a complete solution, confirmed Croatian identity, independent provenance locks and survival of every falsifier are not current conclusions. The 29 November audit corrects language-test inputs, withdraws false V27 aloe/rose attestations and aggregate commodity counts, and limits the old coherence score to unordered model features. The unchanged PDF has the same historical status.
+>
+> [Current evidence audit](../validation/evidence_audit/REPORT.md). The original historical text follows.
+
 > [!WARNING]
 > Legacy inherited transcription hypothesis. Image native OCR, translation, and provenance remain unconfirmed.
 

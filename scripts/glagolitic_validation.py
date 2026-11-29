@@ -1,8 +1,9 @@
 """
-Voynich-Glagolitic Glyph Validation
+Historical Voynich-Glagolitic exploratory heuristics
 
-Tests the hypothesis that Voynichese is abbreviated Angular Glagolitic.
-Preregistered success/failure criteria per instruction document.
+Preserves the original positional and frequency calculations. The candidate
+string filter is not a Croatian phonotactic classifier, and the combined
+threshold count does not identify a script, language or correct translation.
 """
 
 import json
@@ -13,9 +14,22 @@ from collections import Counter, defaultdict
 from datetime import datetime
 import math
 
-sys.path.insert(0, str(Path(__file__).parent / 'validation'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'validation'))
 
 from zfd_loader import ZFDLoader
+
+BASIC_STRING_FILTER_NOTE = (
+    "The basic string filter checks only for a character in aeiouə and no "
+    "consonant run longer than four. It accepts xxxxa and zxcva, yet rejects "
+    "the Croatian words krv and prst. A pass is not Croatian phonotactic "
+    "validity, lexical evidence or a verified translation."
+)
+
+HISTORICAL_HEURISTIC_NOTE = (
+    "These are historical exploratory thresholds, including an approximate "
+    "frequency reference without a pinned source. Their combined count does "
+    "not validate the Glagolitic or Croatian hypothesis."
+)
 
 # =============================================================================
 # CROATIAN LETTER FREQUENCY DATA
@@ -53,7 +67,7 @@ CROATIAN_LETTER_FREQ = {
 # Proposed Glagolitic mapping
 GLYPH_MAPPING = {
     # Gallows -> Consonants
-    'k': {'glagolitic': 'Ⰼ', 'sound': '/k/', 'type': 'consonant'},
+    'k': {'glagolitic': 'Ⰽ', 'sound': '/k/', 'type': 'consonant'},
     't': {'glagolitic': 'Ⱅ', 'sound': '/t/', 'type': 'consonant'},
     'f': {'glagolitic': 'Ⱇ', 'sound': '/f/', 'type': 'consonant'},
     'p': {'glagolitic': 'Ⱂ', 'sound': '/p/', 'type': 'consonant'},
@@ -67,15 +81,15 @@ GLYPH_MAPPING = {
 
     # Consonant clusters
     'ch': {'glagolitic': 'Ⱈ', 'sound': '/x/', 'type': 'consonant'},
-    'sh': {'glagolitic': 'Ⱊ', 'sound': '/ʃ/', 'type': 'consonant'},
+    'sh': {'glagolitic': 'Ⱎ', 'sound': '/ʃ/', 'type': 'consonant'},
 
     # Other consonants
     'd': {'glagolitic': 'Ⰴ', 'sound': '/d/', 'type': 'consonant'},
-    'l': {'glagolitic': 'Ⰽ', 'sound': '/l/', 'type': 'consonant'},
+    'l': {'glagolitic': 'Ⰾ', 'sound': '/l/', 'type': 'consonant'},
     'r': {'glagolitic': 'Ⱃ', 'sound': '/r/', 'type': 'consonant'},
     's': {'glagolitic': 'Ⱄ', 'sound': '/s/', 'type': 'consonant'},
-    'n': {'glagolitic': 'Ⰿ', 'sound': '/n/', 'type': 'consonant'},
-    'm': {'glagolitic': 'Ⰾ', 'sound': '/m/', 'type': 'consonant'},
+    'n': {'glagolitic': 'Ⱀ', 'sound': '/n/', 'type': 'consonant'},
+    'm': {'glagolitic': 'Ⰿ', 'sound': '/m/', 'type': 'consonant'},
 }
 
 GALLOWS = ['k', 't', 'f', 'p']
@@ -361,25 +375,38 @@ def transliterate_word(word):
 
 
 def generate_candidate_readings(words, top_n=50):
-    """Generate candidate Croatian readings for common words."""
+    """Generate model transliterations and a language-neutral string filter.
+
+    ``phonotactic_valid`` is retained only as a legacy field alias. It has
+    exactly the same value as ``basic_string_filter_pass`` and no additional
+    linguistic meaning.
+    """
     word_freq = Counter(words)
     candidates = []
 
     for word, count in word_freq.most_common(top_n):
         transliteration = transliterate_word(word)
+        string_filter_pass = passes_basic_string_filter(transliteration)
 
         candidates.append({
             'voynich': word,
             'count': count,
             'transliteration': transliteration,
-            'phonotactic_valid': is_phonotactically_valid(transliteration),
+            'basic_string_filter_pass': string_filter_pass,
+            'phonotactic_valid': string_filter_pass,  # legacy field alias
         })
 
     return candidates
 
 
-def is_phonotactically_valid(word):
-    """Check if word follows basic Croatian phonotactics."""
+def passes_basic_string_filter(word):
+    """Historical vowel/consonant-run filter; not Croatian phonotactics.
+
+    Counterexamples are deliberate regression fixtures: ``xxxxa`` and
+    ``zxcva`` pass; valid Croatian ``krv`` and ``prst`` fail because the filter
+    ignores syllabic r. This preserves the old calculation rather than
+    inventing a replacement language classifier.
+    """
     if not word:
         return False
 
@@ -388,7 +415,7 @@ def is_phonotactically_valid(word):
     # Check for vowel presence
     has_vowel = any(c in vowels for c in word)
 
-    # Check for excessive consonant clusters (>3 consonants)
+    # Measure the run of characters outside the fixed vowel set.
     consonant_run = 0
     max_consonant_run = 0
     for c in word:
@@ -398,17 +425,24 @@ def is_phonotactically_valid(word):
         else:
             consonant_run = 0
 
-    # Croatian allows some clusters but not excessive ones
+    # Historical cutoff only; not a language-specific constraint.
     reasonable_clusters = max_consonant_run <= 4
 
     return has_vowel and reasonable_clusters
 
 
+def is_phonotactically_valid(word):
+    """Compatibility alias for the historical, non-linguistic string filter."""
+    return passes_basic_string_filter(word)
+
+
 def main():
     print("="*70)
-    print("VOYNICH-GLAGOLITIC GLYPH VALIDATION")
+    print("HISTORICAL VOYNICH-GLAGOLITIC HEURISTIC REPORT")
     print("="*70)
     print(f"Started: {datetime.now().isoformat()}")
+    print(HISTORICAL_HEURISTIC_NOTE)
+    print(BASIC_STRING_FILTER_NOTE)
 
     # Load corpus
     loader = ZFDLoader('.')
@@ -509,14 +543,14 @@ def main():
     candidates = generate_candidate_readings(words, 30)
 
     print("\nTop 30 words with transliterations:")
-    print(f"{'Voynich':<15} {'Count':>6} {'Croatian':>15} {'Valid':>6}")
+    print(f"{'Voynich':<15} {'Count':>6} {'Model string':>15} {'Filter':>6}")
     print("-" * 45)
 
     valid_count = 0
     for c in candidates:
-        valid_icon = "✓" if c['phonotactic_valid'] else "✗"
+        valid_icon = "✓" if c['basic_string_filter_pass'] else "✗"
         print(f"{c['voynich']:<15} {c['count']:>6} {c['transliteration']:>15} {valid_icon:>6}")
-        if c['phonotactic_valid']:
+        if c['basic_string_filter_pass']:
             valid_count += 1
 
     # Phase 5: Final Assessment
@@ -541,26 +575,25 @@ def main():
     corr_str = f"{correlation:.3f}" if correlation is not None else "N/A"
     print(f"{'✅' if crit3 else '❌'} Croatian frequency correlation: r={corr_str} (target: >0.5)")
 
-    # Criterion 4: Phonotactically valid readings
+    # Criterion 4: Historical string filter; no phonotactic interpretation.
     valid_pct = valid_count / len(candidates) * 100
     crit4 = valid_pct > 60
-    print(f"{'✅' if crit4 else '❌'} Phonotactically valid readings: {valid_pct:.1f}% (target: >60%)")
+    print(f"{'✅' if crit4 else '❌'} Basic string filter pass rate: {valid_pct:.1f}% (historical target: >60%)")
 
     # Overall verdict
     criteria_passed = sum([crit1, crit2, crit3, crit4])
 
-    print(f"\n### OVERALL VERDICT ###")
+    print(f"\n### HISTORICAL THRESHOLD COUNT ###")
     print(f"Criteria passed: {criteria_passed}/4")
 
     if criteria_passed >= 3:
-        verdict = "SUPPORTED"
-        print(f"\n🟢 GLAGOLITIC HYPOTHESIS: {verdict}")
+        verdict = "AT LEAST THREE HEURISTIC THRESHOLDS MET"
     elif criteria_passed >= 2:
-        verdict = "PARTIALLY SUPPORTED"
-        print(f"\n🟡 GLAGOLITIC HYPOTHESIS: {verdict}")
+        verdict = "TWO HEURISTIC THRESHOLDS MET"
     else:
-        verdict = "NOT SUPPORTED"
-        print(f"\n🔴 GLAGOLITIC HYPOTHESIS: {verdict}")
+        verdict = "FEWER THAN TWO HEURISTIC THRESHOLDS MET"
+    print(verdict)
+    print(HISTORICAL_HEURISTIC_NOTE)
 
     # Save results
     print("\n" + "="*70)
@@ -572,7 +605,7 @@ def main():
 
     # Save frequency data
     freq_path = analysis_dir / 'glyph_frequency_analysis.csv'
-    with open(freq_path, 'w', newline='') as f:
+    with open(freq_path, 'w', newline='', encoding='utf-8') as f:
         writer = csv.writer(f)
         writer.writerow(['glyph', 'count', 'frequency_pct'])
         for glyph, data in sorted_freq:
@@ -581,7 +614,7 @@ def main():
 
     # Save positional data
     pos_path = analysis_dir / 'positional_distribution.csv'
-    with open(pos_path, 'w', newline='') as f:
+    with open(pos_path, 'w', newline='', encoding='utf-8') as f:
         writer = csv.writer(f)
         writer.writerow(['glyph', 'total', 'initial', 'initial_pct', 'medial', 'medial_pct', 'final', 'final_pct'])
         for glyph, data in positional.items():
@@ -594,22 +627,25 @@ def main():
 
     # Save candidate readings
     readings_path = analysis_dir / 'candidate_readings.md'
-    with open(readings_path, 'w') as f:
-        f.write("# Candidate Croatian Readings\n\n")
+    with open(readings_path, 'w', encoding='utf-8') as f:
+        f.write("# Candidate model transliterations\n\n")
         f.write(f"Generated: {datetime.now().isoformat()}\n\n")
-        f.write("| Voynich | Count | Croatian | Valid |\n")
+        f.write(BASIC_STRING_FILTER_NOTE + "\n\n")
+        f.write("| Voynich | Count | Model string | Basic filter pass |\n")
         f.write("|---------|-------|----------|-------|\n")
         for c in candidates:
-            valid = "✓" if c['phonotactic_valid'] else "✗"
+            valid = "✓" if c['basic_string_filter_pass'] else "✗"
             f.write(f"| {c['voynich']} | {c['count']} | {c['transliteration']} | {valid} |\n")
     print(f"Saved: {readings_path}")
 
     # Save validation summary
     summary_path = analysis_dir / 'validation_summary.md'
-    with open(summary_path, 'w') as f:
-        f.write("# Voynich-Glagolitic Hypothesis Validation Summary\n\n")
+    with open(summary_path, 'w', encoding='utf-8') as f:
+        f.write("# Historical Voynich-Glagolitic heuristic summary\n\n")
         f.write(f"**Date:** {datetime.now().strftime('%Y-%m-%d')}\n")
-        f.write(f"**Verdict:** {verdict}\n\n")
+        f.write(f"**Historical threshold classification:** {verdict}\n\n")
+        f.write(HISTORICAL_HEURISTIC_NOTE + "\n\n")
+        f.write(BASIC_STRING_FILTER_NOTE + "\n\n")
         f.write("---\n\n")
         f.write("## Success Criteria\n\n")
         f.write(f"| Criterion | Result | Target | Status |\n")
@@ -617,16 +653,11 @@ def main():
         f.write(f"| Gallows initial position | {avg_gallows_initial:.1f}% | >60% | {'PASS' if crit1 else 'FAIL'} |\n")
         f.write(f"| Vowels final position | {avg_vowel_final:.1f}% | >30% | {'PASS' if crit2 else 'FAIL'} |\n")
         f.write(f"| Croatian correlation | r={corr_str} | >0.5 | {'PASS' if crit3 else 'FAIL'} |\n")
-        f.write(f"| Phonotactic validity | {valid_pct:.1f}% | >60% | {'PASS' if crit4 else 'FAIL'} |\n")
+        f.write(f"| Basic string filter | {valid_pct:.1f}% | >60% | {'PASS' if crit4 else 'FAIL'} |\n")
         f.write(f"\n**Criteria Passed:** {criteria_passed}/4\n\n")
         f.write("---\n\n")
         f.write("## Interpretation\n\n")
-        if verdict == "SUPPORTED":
-            f.write("The statistical evidence supports the hypothesis that Voynichese is an abbreviated form of Angular Glagolitic.\n")
-        elif verdict == "PARTIALLY SUPPORTED":
-            f.write("The evidence partially supports the Glagolitic hypothesis. Some criteria pass while others need further investigation.\n")
-        else:
-            f.write("The statistical evidence does not support the Glagolitic hypothesis based on the preregistered criteria.\n")
+        f.write(HISTORICAL_HEURISTIC_NOTE + "\n")
     print(f"Saved: {summary_path}")
 
     print(f"\nValidation complete: {datetime.now().isoformat()}")

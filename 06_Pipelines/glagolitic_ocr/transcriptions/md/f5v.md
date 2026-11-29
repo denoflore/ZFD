@@ -13,7 +13,7 @@ Each word score is the fraction of EVA characters covered by the mapping; line a
 | Layer | Text |
 |-------|------|
 | EVA | kocheor chor ytchey pshod chols chodaiin ytoiiin daiin |
-| Glagolitic | ⰌⰑⰘⰅⰑⰓ ⰘⰑⰓ ⰟⰕⰘⰅⰟ ⰒⰚⰑⰄ ⰘⰑⰎⰔ ⰘⰑⰄⰰⰹⰉⰐ ⰟⰕⱁⰹⰹⰹⰐ ⰄⰰⰹⰉⰐ |
+| Glagolitic | ⰍⰑⰘⰅⰑⰓ ⰘⰑⰓ ⰟⰕⰘⰅⰟ ⰒⰞⰑⰄ ⰘⰑⰎⰔ ⰘⰑⰄⰰⰹⰉⰐ ⰟⰕⱁⰹⰹⰹⰐ ⰄⰰⰹⰉⰐ |
 | Latin | koheor hor ythey pšod hols hodaiin ytoiiin daiin |
 | Croatian | kocheor chor ytchey pshod chols chodaiin ytoiiin daiin |
 | Expanded Croatian | he kuhati the pšod hols hodai toii dati |
@@ -24,16 +24,16 @@ Each word score is the fraction of EVA characters covered by the mapping; line a
 |-------|------|
 | EVA | dchol sy chol otaiin dain cthor chots ychopordg |
 | Glagolitic | ⰄⰘⰑⰎ ⰔⰟ ⰘⰑⰎ ⰑⰕⰰⰹⰉⰐ ⰄⰰⰹⰐ ⰽⱅⱈⰑⰓ ⰘⰑⰕⰔ ⰟⰘⰑⰒⰑⰓⰄⰃ |
-| Latin | dhol sy hol otaiin dain lthor hots yhopordg |
+| Latin | dhol sy hol otaiin dain kthor hots yhopordg |
 | Croatian | dchol sy chol otaiin dain cthor chots ychopordg |
-| Expanded Croatian | dh s žuč tai dati lth hots hopordg |
+| Expanded Croatian | dh s žuč tai dati kth hots hopordg |
 
 ## Line 3
 
 | Layer | Text |
 |-------|------|
 | EVA | qotcho ytor daiin daiin otchor daiir qo darchor do |
-| Glagolitic | ⰼⱁⰑⰕⰘⰑ ⰟⰕⰑⰓ ⰄⰰⰹⰉⰐ ⰄⰰⰹⰉⰐ ⰑⰕⰘⰑⰓ ⰄⰰⰹⰉⰓ ⰼⱁⰑ ⰄⰀⰓⰘⰑⰓ ⰄⰑ |
+| Glagolitic | ⰽⱁⰑⰕⰘⰑ ⰟⰕⰑⰓ ⰄⰰⰹⰉⰐ ⰄⰰⰹⰉⰐ ⰑⰕⰘⰑⰓ ⰄⰰⰹⰉⰓ ⰽⱁⰑ ⰄⰀⰓⰘⰑⰓ ⰄⰑ |
 | Latin | kootho ytor daiin daiin othor daiir koo darhor do |
 | Croatian | qotcho ytor daiin daiin otchor daiir qo darchor do |
 | Expanded Croatian | tho t dati dati th iir ko rh do |
@@ -43,17 +43,17 @@ Each word score is the fraction of EVA characters covered by the mapping; line a
 | Layer | Text |
 |-------|------|
 | EVA | qotor shees otol ykoiin shol daiin cthor okchy taiin |
-| Glagolitic | ⰼⱁⰑⰕⰑⰓ ⰚⰵⰵⰔ ⰑⰕⰑⰎ ⰟⰌⱁⰹⰉⰐ ⰚⰑⰎ ⰄⰰⰹⰉⰐ ⰽⱅⱈⰑⰓ ⰑⰌⰘⰟ ⰕⰰⰹⰉⰐ |
-| Latin | kootor šees otol ykoiin šol daiin lthor okhy taiin |
+| Glagolitic | ⰽⱁⰑⰕⰑⰓ ⰞⰵⰵⰔ ⰑⰕⰑⰎ ⰟⰍⱁⰹⰉⰐ ⰞⰑⰎ ⰄⰰⰹⰉⰐ ⰽⱅⱈⰑⰓ ⰑⰍⰘⰟ ⰕⰰⰹⰉⰐ |
+| Latin | kootor šees otol ykoiin šol daiin kthor okhy taiin |
 | Croatian | qotor shees otol ykoiin shol daiin cthor okchy taiin |
-| Expanded Croatian | t šees t koi š dati lth kh tai |
+| Expanded Croatian | t šees t koi š dati kth kh tai |
 
 ## Line 5
 
 | Layer | Text |
 |-------|------|
 | EVA | shokeeol chor cheotol otchol daiin dal chol chotaiin |
-| Glagolitic | ⰚⰑⰌⰵⰵⰑⰎ ⰘⰑⰓ ⰘⰅⰑⰕⰑⰎ ⰑⰕⰘⰑⰎ ⰄⰰⰹⰉⰐ ⰄⰀⰎ ⰘⰑⰎ ⰘⰑⰕⰰⰹⰉⰐ |
+| Glagolitic | ⰞⰑⰍⰵⰵⰑⰎ ⰘⰑⰓ ⰘⰅⰑⰕⰑⰎ ⰑⰕⰘⰑⰎ ⰄⰰⰹⰉⰐ ⰄⰀⰎ ⰘⰑⰎ ⰘⰑⰕⰰⰹⰉⰐ |
 | Latin | šokeeol hor heotol othol daiin dal hol hotaiin |
 | Croatian | shokeeol chor cheotol otchol daiin dal chol chotaiin |
 | Expanded Croatian | šokee kuhati heot th dati daljnji žuč hotai |

@@ -1,14 +1,20 @@
 """
-Phase 5: Pharmaceutical Section Validation
+Phase 5: Exploratory Pharmaceutical Section Analysis
 
 Tests al/ar as preparation class markers against EQUIPMENT illustrations:
 - 'al' = liquid/wet preparations → should cluster near liquid equipment
 - 'ar' = dry/heat preparations → should cluster near heat equipment
 
-The pharmaceutical/balneological section shows VISIBLE preparation method.
+The interpretations of the equipment and marker meanings remain hypotheses.
+The historical directional threshold is retained, not treated as a validated
+association test. The February phase5_results.json is an archived result using
+the old folio-selection code; new runs write to build/validation by default.
 """
 
+import argparse
+import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 from datetime import datetime
@@ -17,6 +23,31 @@ from collections import defaultdict, Counter
 sys.path.insert(0, str(Path(__file__).parent))
 
 from zfd_loader import ZFDLoader
+
+ROOT = Path(__file__).resolve().parent.parent
+ARCHIVED_RESULTS = Path(__file__).resolve().parent / "results" / "phase5_results.json"
+FOLIO_ID = re.compile(r"f([1-9]\d*)[rv](?:[1-9]\d*)?\Z")
+
+
+def folio_number(folio_id):
+    """Return the full leaf number, preserving face/panel IDs elsewhere."""
+    match = FOLIO_ID.fullmatch(folio_id)
+    return int(match.group(1)) if match else None
+
+
+def annotation_source_id(annotation_id):
+    """Remove only the declared uncertainty suffix, not a face or panel."""
+    target = annotation_id.removesuffix("_est")
+    if folio_number(target) is None:
+        raise ValueError(f"Invalid annotation source ID: {annotation_id}")
+    return target
+
+
+def occurrences_for_annotation(occurrences, annotation_id):
+    """Join exact sources; no opposite face, panel or whole-page fallback."""
+    target = annotation_source_id(annotation_id)
+    return [occurrence for occurrence in occurrences
+            if occurrence["folio"] == target]
 
 # =============================================================================
 # PHARMACEUTICAL FOLIO EQUIPMENT ANNOTATIONS
@@ -207,13 +238,11 @@ def get_al_ar_in_pharma(loader):
         occs = loader.find_stem_occurrences(stem, section='all')
         for o in occs:
             folio = o['folio']
-            # Extract folio number
-            num_str = ''.join(c for c in folio if c.isdigit())
-            if num_str:
-                num = int(num_str[:2]) if len(num_str) >= 2 else int(num_str)
-                # Pharma section is f87-f102, balneological is around f75-f85
-                if 75 <= num <= 102:
-                    pharma_occs[stem].append(o)
+            num = folio_number(folio)
+            # Retain exact source IDs within the declared combined range.
+            # This includes f100-f102 and panels, without truncating numbers.
+            if num is not None and 75 <= num <= 102:
+                pharma_occs[stem].append(o)
 
     print(f"\n'al' in pharma/balneo section: {len(pharma_occs['al'])}")
     print(f"'ar' in pharma/balneo section: {len(pharma_occs['ar'])}")
@@ -235,7 +264,7 @@ def get_al_ar_in_pharma(loader):
 
 
 def test_preparation_class_correlation(loader, pharma_occs):
-    """Test whether al clusters in LIQUID zones and ar clusters in HEAT zones."""
+    """Report the legacy ratio heuristic and exact annotated-source counts."""
     print("\n" + "="*70)
     print("PREPARATION CLASS CORRELATION TEST")
     print("="*70)
@@ -248,7 +277,7 @@ def test_preparation_class_correlation(loader, pharma_occs):
     al_total = len(pharma_occs['al'])
     ar_total = len(pharma_occs['ar'])
 
-    print(f"\nOverall in pharma/balneo section:")
+    print(f"\nOverall in the selected f75-f102 source range:")
     print(f"  'al' count: {al_total}")
     print(f"  'ar' count: {ar_total}")
 
@@ -257,11 +286,11 @@ def test_preparation_class_correlation(loader, pharma_occs):
         print(f"  al/ar ratio: {ratio:.2f}")
 
         if ratio > 1.0:
-            print(f"\n  ✓ al > ar in LIQUID-equipment section (ratio={ratio:.2f})")
-            print(f"    This SUPPORTS the al = liquid hypothesis!")
+            print(f"\n  al > ar in the selected range (ratio={ratio:.2f})")
+            print("    The historical directional heuristic is met; semantic association remains untested.")
         else:
-            print(f"\n  ✗ al ≤ ar in LIQUID-equipment section")
-            print(f"    This does NOT support the al = liquid hypothesis")
+            print(f"\n  al ≤ ar in the selected range")
+            print("    The historical directional heuristic is not met.")
     else:
         print(f"  Cannot compute ratio (ar=0)")
 
@@ -271,13 +300,8 @@ def test_preparation_class_correlation(loader, pharma_occs):
     print("-"*70)
 
     for folio_id, ann in EQUIPMENT_ANNOTATIONS.items():
-        # Find matching folio in occurrences
-        al_in_folio = [o for o in pharma_occs['al']
-                       if folio_id.split('_')[0] in o['folio'] or
-                       o['folio'].startswith(folio_id[:3])]
-        ar_in_folio = [o for o in pharma_occs['ar']
-                       if folio_id.split('_')[0] in o['folio'] or
-                       o['folio'].startswith(folio_id[:3])]
+        al_in_folio = occurrences_for_annotation(pharma_occs['al'], folio_id)
+        ar_in_folio = occurrences_for_annotation(pharma_occs['ar'], folio_id)
 
         # Also try by file number matching to transcription
         file_num = ann.get('file_number', 0)
@@ -287,6 +311,13 @@ def test_preparation_class_correlation(loader, pharma_occs):
         print(f"\n{folio_id} ({prep_class}):")
         print(f"  Equipment: {ann['equipment_analysis']['equipment_type']}")
         print(f"  Expected al/ar ratio: {expected_ratio}")
+        print(f"  Exact-source counts: al={len(al_in_folio)}, ar={len(ar_in_folio)}")
+        results[folio_id] = {
+            'source_id': annotation_source_id(folio_id),
+            'al_count': len(al_in_folio), 'ar_count': len(ar_in_folio),
+            'expected_ratio_legacy': expected_ratio,
+            'join_policy': 'Exact source ID; no recto/verso or panel substitution.',
+        }
 
     return results
 
@@ -339,7 +370,13 @@ def analyze_operator_class_pairing(loader):
         print(f"{op:10} {al_count:>10} {ar_count:>10} {ratio_str:>10} {prediction:>15} {match}")
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path,
+                        default=ROOT / 'build' / 'validation' / 'phase5_results_current.json')
+    args = parser.parse_args(argv)
+    if args.output.resolve() == ARCHIVED_RESULTS.resolve():
+        parser.error('The historical phase5_results.json is preserved; choose a different --output path.')
     print("="*70)
     print("ZFD PHASE 5: PHARMACEUTICAL SECTION VALIDATION")
     print("="*70)
@@ -347,13 +384,13 @@ def main():
     print(f"Started: {datetime.now().isoformat()}")
 
     # Load data
-    loader = ZFDLoader('.')
+    loader = ZFDLoader(ROOT)
 
     # Analyze pharma section
     pharma_occs = get_al_ar_in_pharma(loader)
 
     # Test preparation class correlation
-    test_preparation_class_correlation(loader, pharma_occs)
+    annotation_counts = test_preparation_class_correlation(loader, pharma_occs)
 
     # Operator pairing analysis
     analyze_operator_class_pairing(loader)
@@ -370,41 +407,57 @@ def main():
     print(f"""
 EVIDENCE SUMMARY:
 
-1. BALNEOLOGICAL SECTION (f75-f85 range):
-   - ALL annotated folios show LIQUID equipment (pools, tubes, baths)
-   - NO heat/fire equipment observed
-   - Strongly LIQUID-biased section
+1. HISTORICAL EQUIPMENT ANNOTATIONS:
+   - The project classified all five sampled sources as LIQUID
+   - Those classifications have not been independently adjudicated
+   - No HEAT control source is present in this annotation set
 
-2. AL/AR DISTRIBUTION:
+2. AL/AR DISTRIBUTION (all selected f75-f102 exact source IDs):
    - al count: {al_total}
    - ar count: {ar_total}
    - al/ar ratio: {ratio:.2f}
 
-3. INTERPRETATION:
-   {"✓ al > ar in LIQUID section → SUPPORTS al = liquid" if ratio > 1 else "✗ al ≤ ar → DOES NOT support hypothesis"}
+3. HISTORICAL DIRECTIONAL HEURISTIC:
+   {"al > ar: historical threshold met" if ratio > 1 else "al ≤ ar: historical threshold not met"}
 
 4. OPERATOR PAIRING:
    - kal (vessel) should pair with -al
    - kar (fire) should pair with -ar
    (See analysis above)
+   kal/al and kar/ar share literal substrings; these pairings are not
+   independent evidence for their assigned meanings.
 
-5. VERDICT: {"SUPPORTIVE" if ratio > 1 else "INCONCLUSIVE"}
+5. LEGACY HEURISTIC LABEL: {"SUPPORTIVE" if ratio > 1 else "INCONCLUSIVE"}
 
-   The pharmaceutical/balneological section shows LIQUID equipment,
-   and the al/ar ratio {"favors 'al' as expected" if ratio > 1 else "does not clearly favor 'al'"}.
+   This is an exploratory substring-count comparison. There is no balanced
+   heat/liquid control, independently adjudicated equipment sample or
+   semantic association statistic in this script. The inherited loader and
+   interpretation thresholds have not been refitted in this selection audit.
 """)
 
-    # Save results
-    results_path = Path(__file__).parent / "results" / "phase5_results.json"
-    results_path.parent.mkdir(exist_ok=True)
+    # Preserve the February receipt and write a separately identified rerun.
+    results_path = args.output
+    results_path.parent.mkdir(parents=True, exist_ok=True)
+    input_paths = [Path(__file__).resolve(), ROOT / 'validation' / 'zfd_loader.py',
+                   ROOT / '02_Transcriptions' / 'LSI_ivtff_0d.txt']
 
-    with open(results_path, 'w') as f:
+    with open(results_path, 'w', encoding='utf-8') as f:
         json.dump({
             'generated': datetime.now().isoformat(),
+            'evidence_status': 'legacy_exploratory_selection_audit',
+            'folio_selection_version': '2026-11-29',
+            'historical_results': str(ARCHIVED_RESULTS.relative_to(ROOT)),
+            'source_policy': 'Full folio number 75-102 inclusive; all recorded exact face/panel IDs retained; no physical-token overlap correction.',
+            'annotation_policy': 'Exact source IDs after removing only _est; no face or panel substitution.',
+            'token_policy': 'Existing ZFDLoader substring search for al/ar; not emitted lexical identities or measured semantic readings.',
+            'semantic_threshold_changed': False,
             'al_pharma_count': al_total,
             'ar_pharma_count': ar_total,
             'al_ar_ratio': ratio if ratio != float('inf') else 'inf',
             'equipment_annotations': {k: v['equipment_analysis'] for k, v in EQUIPMENT_ANNOTATIONS.items()},
+            'annotation_counts': annotation_counts,
+            'input_sha256': {str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest()
+                             for path in input_paths},
         }, f, indent=2)
 
     print(f"\nResults saved to: {results_path}")

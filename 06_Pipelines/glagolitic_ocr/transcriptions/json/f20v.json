@@ -4,8 +4,8 @@
       "line_num": 1,
       "layers": {
         "eva": "faiis ar okoy shy pofochey opchy qopy choldy opydy cphy",
-        "glagolitic": "ⰗⰰⰹⰉⰔ ⰀⰓ ⰑⰌⰑⰟ ⰚⰟ ⰒⰑⰗⰑⰘⰅⰟ ⰑⰒⰘⰟ ⰼⱁⰑⰒⰟ ⰘⰑⰎⰄⰟ ⰑⰒⰟⰄⰟ ⰽⱂⱈⰟ",
-        "latin": "faiis ar okoy šy pofohey ophy koopy holdy opydy lphy",
+        "glagolitic": "ⰗⰰⰹⰉⰔ ⰀⰓ ⰑⰍⰑⰟ ⰞⰟ ⰒⰑⰗⰑⰘⰅⰟ ⰑⰒⰘⰟ ⰽⱁⰑⰒⰟ ⰘⰑⰎⰄⰟ ⰑⰒⰟⰄⰟ ⰽⱂⱈⰟ",
+        "latin": "faiis ar okoy šy pofohey ophy koopy holdy opydy kphy",
         "croatian_short": "faiis ar okoy shy pofochey opchy qopy choldy opydy cphy",
         "croatian_expanded": "faiis ar ko š pofohe ph p hold pyd kupiti"
       },
@@ -24,13 +24,13 @@
         },
         {
           "eva": "okoy",
-          "glagolitic": "ⰑⰌⰑⰟ",
+          "glagolitic": "ⰑⰍⰑⰟ",
           "latin": "okoy",
           "confidence": 1.0
         },
         {
           "eva": "shy",
-          "glagolitic": "ⰚⰟ",
+          "glagolitic": "ⰞⰟ",
           "latin": "šy",
           "confidence": 1.0
         },
@@ -48,7 +48,7 @@
         },
         {
           "eva": "qopy",
-          "glagolitic": "ⰼⱁⰑⰒⰟ",
+          "glagolitic": "ⰽⱁⰑⰒⰟ",
           "latin": "koopy",
           "confidence": 1.0
         },
@@ -67,7 +67,7 @@
         {
           "eva": "cphy",
           "glagolitic": "ⰽⱂⱈⰟ",
-          "latin": "lphy",
+          "latin": "kphy",
           "confidence": 1.0
         }
       ],
@@ -77,10 +77,10 @@
       "line_num": 2,
       "layers": {
         "eva": "sos ykaiin cheol chol choiin checthy otol chol chodaiin oty",
-        "glagolitic": "ⰔⰑⰔ ⰟⰌⰰⰹⰉⰐ ⰘⰅⰑⰎ ⰘⰑⰎ ⰘⱁⰹⰉⰐ ⰘⰅⰽⱅⱈⰟ ⰑⰕⰑⰎ ⰘⰑⰎ ⰘⰑⰄⰰⰹⰉⰐ ⰑⰕⰟ",
-        "latin": "sos ykaiin heol hol hoiin helthy otol hol hodaiin oty",
+        "glagolitic": "ⰔⰑⰔ ⰟⰍⰰⰹⰉⰐ ⰘⰅⰑⰎ ⰘⰑⰎ ⰘⱁⰹⰉⰐ ⰘⰅⰽⱅⱈⰟ ⰑⰕⰑⰎ ⰘⰑⰎ ⰘⰑⰄⰰⰹⰉⰐ ⰑⰕⰟ",
+        "latin": "sos ykaiin heol hol hoiin hekthy otol hol hodaiin oty",
         "croatian_short": "sos ykaiin cheol chol choiin checthy otol chol chodaiin oty",
-        "croatian_expanded": "sos kai he žuč hoi helth t žuč hodai t"
+        "croatian_expanded": "sos kai he žuč hoi hekth t žuč hodai t"
       },
       "words": [
         {
@@ -91,7 +91,7 @@
         },
         {
           "eva": "ykaiin",
-          "glagolitic": "ⰟⰌⰰⰹⰉⰐ",
+          "glagolitic": "ⰟⰍⰰⰹⰉⰐ",
           "latin": "ykaiin",
           "confidence": 1.0
         },
@@ -116,7 +116,7 @@
         {
           "eva": "checthy",
           "glagolitic": "ⰘⰅⰽⱅⱈⰟ",
-          "latin": "helthy",
+          "latin": "hekthy",
           "confidence": 1.0
         },
         {
@@ -150,45 +150,45 @@
       "line_num": 3,
       "layers": {
         "eva": "okchy sho kchol shol chcthy qoty chy tol shy qotchy",
-        "glagolitic": "ⰑⰌⰘⰟ ⰚⰑ ⰌⰘⰑⰎ ⰚⰑⰎ ⰘⰽⱅⱈⰟ ⰼⱁⰑⰕⰟ ⰘⰟ ⰕⰑⰎ ⰚⰟ ⰼⱁⰑⰕⰘⰟ",
-        "latin": "okhy šo khol šol hlthy kooty hy tol šy koothy",
+        "glagolitic": "ⰑⰍⰘⰟ ⰞⰑ ⰍⰘⰑⰎ ⰞⰑⰎ ⰘⰽⱅⱈⰟ ⰽⱁⰑⰕⰟ ⰘⰟ ⰕⰑⰎ ⰞⰟ ⰽⱁⰑⰕⰘⰟ",
+        "latin": "okhy šo khol šol hkthy kooty hy tol šy koothy",
         "croatian_short": "okchy sho kchol shol chcthy qoty chy tol shy qotchy",
-        "croatian_expanded": "kh šuti kh š hlth t čist t š th"
+        "croatian_expanded": "kh šuti kh š hkth t čist t š th"
       },
       "words": [
         {
           "eva": "okchy",
-          "glagolitic": "ⰑⰌⰘⰟ",
+          "glagolitic": "ⰑⰍⰘⰟ",
           "latin": "okhy",
           "confidence": 1.0
         },
         {
           "eva": "sho",
-          "glagolitic": "ⰚⰑ",
+          "glagolitic": "ⰞⰑ",
           "latin": "šo",
           "confidence": 1.0
         },
         {
           "eva": "kchol",
-          "glagolitic": "ⰌⰘⰑⰎ",
+          "glagolitic": "ⰍⰘⰑⰎ",
           "latin": "khol",
           "confidence": 1.0
         },
         {
           "eva": "shol",
-          "glagolitic": "ⰚⰑⰎ",
+          "glagolitic": "ⰞⰑⰎ",
           "latin": "šol",
           "confidence": 1.0
         },
         {
           "eva": "chcthy",
           "glagolitic": "ⰘⰽⱅⱈⰟ",
-          "latin": "hlthy",
+          "latin": "hkthy",
           "confidence": 1.0
         },
         {
           "eva": "qoty",
-          "glagolitic": "ⰼⱁⰑⰕⰟ",
+          "glagolitic": "ⰽⱁⰑⰕⰟ",
           "latin": "kooty",
           "confidence": 1.0
         },
@@ -206,13 +206,13 @@
         },
         {
           "eva": "shy",
-          "glagolitic": "ⰚⰟ",
+          "glagolitic": "ⰞⰟ",
           "latin": "šy",
           "confidence": 1.0
         },
         {
           "eva": "qotchy",
-          "glagolitic": "ⰼⱁⰑⰕⰘⰟ",
+          "glagolitic": "ⰽⱁⰑⰕⰘⰟ",
           "latin": "koothy",
           "confidence": 1.0
         }
@@ -223,7 +223,7 @@
       "line_num": 4,
       "layers": {
         "eva": "sho or aiin shol daiin",
-        "glagolitic": "ⰚⰑ ⰑⰓ ⰰⰹⰉⰐ ⰚⰑⰎ ⰄⰰⰹⰉⰐ",
+        "glagolitic": "ⰞⰑ ⰑⰓ ⰰⰹⰉⰐ ⰞⰑⰎ ⰄⰰⰹⰉⰐ",
         "latin": "šo or aiin šol daiin",
         "croatian_short": "sho or aiin shol daiin",
         "croatian_expanded": "šuti r ai š dati"
@@ -231,7 +231,7 @@
       "words": [
         {
           "eva": "sho",
-          "glagolitic": "ⰚⰑ",
+          "glagolitic": "ⰞⰑ",
           "latin": "šo",
           "confidence": 1.0
         },
@@ -249,7 +249,7 @@
         },
         {
           "eva": "shol",
-          "glagolitic": "ⰚⰑⰎ",
+          "glagolitic": "ⰞⰑⰎ",
           "latin": "šol",
           "confidence": 1.0
         },
@@ -266,15 +266,15 @@
       "line_num": 5,
       "layers": {
         "eva": "tshol folchol otor shol shos fshodchy otchy chcphy dy",
-        "glagolitic": "ⰕⰚⰑⰎ ⰗⰑⰎⰘⰑⰎ ⰑⰕⰑⰓ ⰚⰑⰎ ⰚⰑⰔ ⰗⰚⰑⰄⰘⰟ ⰑⰕⰘⰟ ⰘⰽⱂⱈⰟ ⰄⰟ",
-        "latin": "tšol folhol otor šol šos fšodhy othy hlphy dy",
+        "glagolitic": "ⰕⰞⰑⰎ ⰗⰑⰎⰘⰑⰎ ⰑⰕⰑⰓ ⰞⰑⰎ ⰞⰑⰔ ⰗⰞⰑⰄⰘⰟ ⰑⰕⰘⰟ ⰘⰽⱂⱈⰟ ⰄⰟ",
+        "latin": "tšol folhol otor šol šos fšodhy othy hkphy dy",
         "croatian_short": "tshol folchol otor shol shos fshodchy otchy chcphy dy",
-        "croatian_expanded": "tš folh t š šos fšodh th hlph d"
+        "croatian_expanded": "tš folh t š šos fšodh th hkph d"
       },
       "words": [
         {
           "eva": "tshol",
-          "glagolitic": "ⰕⰚⰑⰎ",
+          "glagolitic": "ⰕⰞⰑⰎ",
           "latin": "tšol",
           "confidence": 1.0
         },
@@ -292,19 +292,19 @@
         },
         {
           "eva": "shol",
-          "glagolitic": "ⰚⰑⰎ",
+          "glagolitic": "ⰞⰑⰎ",
           "latin": "šol",
           "confidence": 1.0
         },
         {
           "eva": "shos",
-          "glagolitic": "ⰚⰑⰔ",
+          "glagolitic": "ⰞⰑⰔ",
           "latin": "šos",
           "confidence": 1.0
         },
         {
           "eva": "fshodchy",
-          "glagolitic": "ⰗⰚⰑⰄⰘⰟ",
+          "glagolitic": "ⰗⰞⰑⰄⰘⰟ",
           "latin": "fšodhy",
           "confidence": 1.0
         },
@@ -317,7 +317,7 @@
         {
           "eva": "chcphy",
           "glagolitic": "ⰘⰽⱂⱈⰟ",
-          "latin": "hlphy",
+          "latin": "hkphy",
           "confidence": 1.0
         },
         {
@@ -333,10 +333,10 @@
       "line_num": 6,
       "layers": {
         "eva": "doiiin chockhy dar cheockhy shos cheos char cthaiin",
-        "glagolitic": "ⰄⱁⰹⰹⰹⰐ ⰘⰑⰽⰼⱈⰟ ⰄⰀⰓ ⰘⰅⰑⰽⰼⱈⰟ ⰚⰑⰔ ⰘⰅⰑⰔ ⰘⰀⰓ ⰽⱅⱈⰰⰹⰉⰐ",
-        "latin": "doiiin holkhy dar heolkhy šos heos har lthaiin",
+        "glagolitic": "ⰄⱁⰹⰹⰹⰐ ⰘⰑⰽⰽⱈⰟ ⰄⰀⰓ ⰘⰅⰑⰽⰽⱈⰟ ⰞⰑⰔ ⰘⰅⰑⰔ ⰘⰀⰓ ⰽⱅⱈⰰⰹⰉⰐ",
+        "latin": "doiiin hokkhy dar heokkhy šos heos har kthaiin",
         "croatian_short": "doiiin chockhy dar cheockhy shos cheos char cthaiin",
-        "croatian_expanded": "doii holkh r heolkh šos heos har lthai"
+        "croatian_expanded": "doii hokkh r heokkh šos heos har kthai"
       },
       "words": [
         {
@@ -347,8 +347,8 @@
         },
         {
           "eva": "chockhy",
-          "glagolitic": "ⰘⰑⰽⰼⱈⰟ",
-          "latin": "holkhy",
+          "glagolitic": "ⰘⰑⰽⰽⱈⰟ",
+          "latin": "hokkhy",
           "confidence": 1.0
         },
         {
@@ -359,13 +359,13 @@
         },
         {
           "eva": "cheockhy",
-          "glagolitic": "ⰘⰅⰑⰽⰼⱈⰟ",
-          "latin": "heolkhy",
+          "glagolitic": "ⰘⰅⰑⰽⰽⱈⰟ",
+          "latin": "heokkhy",
           "confidence": 1.0
         },
         {
           "eva": "shos",
-          "glagolitic": "ⰚⰑⰔ",
+          "glagolitic": "ⰞⰑⰔ",
           "latin": "šos",
           "confidence": 1.0
         },
@@ -384,7 +384,7 @@
         {
           "eva": "cthaiin",
           "glagolitic": "ⰽⱅⱈⰰⰹⰉⰐ",
-          "latin": "lthaiin",
+          "latin": "kthaiin",
           "confidence": 1.0
         }
       ],
@@ -394,28 +394,28 @@
       "line_num": 7,
       "layers": {
         "eva": "shocthy sho cthy daiin sheoy tey ssoaiin",
-        "glagolitic": "ⰚⰑⰽⱅⱈⰟ ⰚⰑ ⰽⱅⱈⰟ ⰄⰰⰹⰉⰐ ⰚⰅⰑⰟ ⰕⰅⰟ ⰔⰔⰑⰰⰹⰉⰐ",
-        "latin": "šolthy šo lthy daiin šeoy tey ssoaiin",
+        "glagolitic": "ⰞⰑⰽⱅⱈⰟ ⰞⰑ ⰽⱅⱈⰟ ⰄⰰⰹⰉⰐ ⰞⰅⰑⰟ ⰕⰅⰟ ⰔⰔⰑⰰⰹⰉⰐ",
+        "latin": "šokthy šo kthy daiin šeoy tey ssoaiin",
         "croatian_short": "shocthy sho cthy daiin sheoy tey ssoaiin",
-        "croatian_expanded": "šolth šuti lth dati šeo te ssoai"
+        "croatian_expanded": "šokth šuti kth dati šeo te ssoai"
       },
       "words": [
         {
           "eva": "shocthy",
-          "glagolitic": "ⰚⰑⰽⱅⱈⰟ",
-          "latin": "šolthy",
+          "glagolitic": "ⰞⰑⰽⱅⱈⰟ",
+          "latin": "šokthy",
           "confidence": 1.0
         },
         {
           "eva": "sho",
-          "glagolitic": "ⰚⰑ",
+          "glagolitic": "ⰞⰑ",
           "latin": "šo",
           "confidence": 1.0
         },
         {
           "eva": "cthy",
           "glagolitic": "ⰽⱅⱈⰟ",
-          "latin": "lthy",
+          "latin": "kthy",
           "confidence": 1.0
         },
         {
@@ -426,7 +426,7 @@
         },
         {
           "eva": "sheoy",
-          "glagolitic": "ⰚⰅⰑⰟ",
+          "glagolitic": "ⰞⰅⰑⰟ",
           "latin": "šeoy",
           "confidence": 1.0
         },
@@ -449,7 +449,7 @@
       "line_num": 8,
       "layers": {
         "eva": "shain choraly sho ar chy daiin d s",
-        "glagolitic": "ⰚⰰⰹⰐ ⰘⰑⰓⰀⰎⰟ ⰚⰑ ⰀⰓ ⰘⰟ ⰄⰰⰹⰉⰐ Ⰴ Ⱄ",
+        "glagolitic": "ⰞⰰⰹⰐ ⰘⰑⰓⰀⰎⰟ ⰞⰑ ⰀⰓ ⰘⰟ ⰄⰰⰹⰉⰐ Ⰴ Ⱄ",
         "latin": "šain horaly šo ar hy daiin d s",
         "croatian_short": "shain choraly sho ar chy daiin d s",
         "croatian_expanded": "ša horal šuti ar čist dati d s"
@@ -457,7 +457,7 @@
       "words": [
         {
           "eva": "shain",
-          "glagolitic": "ⰚⰰⰹⰐ",
+          "glagolitic": "ⰞⰰⰹⰐ",
           "latin": "šain",
           "confidence": 1.0
         },
@@ -469,7 +469,7 @@
         },
         {
           "eva": "sho",
-          "glagolitic": "ⰚⰑ",
+          "glagolitic": "ⰞⰑ",
           "latin": "šo",
           "confidence": 1.0
         },
@@ -510,21 +510,21 @@
       "line_num": 9,
       "layers": {
         "eva": "ykchy keody cho cthy chol shd qoty d s",
-        "glagolitic": "ⰟⰌⰘⰟ ⰌⰅⰑⰄⰟ ⰘⰑ ⰽⱅⱈⰟ ⰘⰑⰎ ⰚⰄ ⰼⱁⰑⰕⰟ Ⰴ Ⱄ",
-        "latin": "ykhy keody ho lthy hol šd kooty d s",
+        "glagolitic": "ⰟⰍⰘⰟ ⰍⰅⰑⰄⰟ ⰘⰑ ⰽⱅⱈⰟ ⰘⰑⰎ ⰞⰄ ⰽⱁⰑⰕⰟ Ⰴ Ⱄ",
+        "latin": "ykhy keody ho kthy hol šd kooty d s",
         "croatian_short": "ykchy keody cho cthy chol shd qoty d s",
-        "croatian_expanded": "kh keod čuvati lth žuč šd t d s"
+        "croatian_expanded": "kh keod čuvati kth žuč šd t d s"
       },
       "words": [
         {
           "eva": "ykchy",
-          "glagolitic": "ⰟⰌⰘⰟ",
+          "glagolitic": "ⰟⰍⰘⰟ",
           "latin": "ykhy",
           "confidence": 1.0
         },
         {
           "eva": "keody",
-          "glagolitic": "ⰌⰅⰑⰄⰟ",
+          "glagolitic": "ⰍⰅⰑⰄⰟ",
           "latin": "keody",
           "confidence": 1.0
         },
@@ -537,7 +537,7 @@
         {
           "eva": "cthy",
           "glagolitic": "ⰽⱅⱈⰟ",
-          "latin": "lthy",
+          "latin": "kthy",
           "confidence": 1.0
         },
         {
@@ -548,13 +548,13 @@
         },
         {
           "eva": "shd",
-          "glagolitic": "ⰚⰄ",
+          "glagolitic": "ⰞⰄ",
           "latin": "šd",
           "confidence": 1.0
         },
         {
           "eva": "qoty",
-          "glagolitic": "ⰼⱁⰑⰕⰟ",
+          "glagolitic": "ⰽⱁⰑⰕⰟ",
           "latin": "kooty",
           "confidence": 1.0
         },
@@ -577,22 +577,22 @@
       "line_num": 10,
       "layers": {
         "eva": "shokaiin chocthy chol daiin chy chor ety",
-        "glagolitic": "ⰚⰑⰌⰰⰹⰉⰐ ⰘⰑⰽⱅⱈⰟ ⰘⰑⰎ ⰄⰰⰹⰉⰐ ⰘⰟ ⰘⰑⰓ ⰅⰕⰟ",
-        "latin": "šokaiin holthy hol daiin hy hor ety",
+        "glagolitic": "ⰞⰑⰍⰰⰹⰉⰐ ⰘⰑⰽⱅⱈⰟ ⰘⰑⰎ ⰄⰰⰹⰉⰐ ⰘⰟ ⰘⰑⰓ ⰅⰕⰟ",
+        "latin": "šokaiin hokthy hol daiin hy hor ety",
         "croatian_short": "shokaiin chocthy chol daiin chy chor ety",
-        "croatian_expanded": "šokai holth žuč dati čist kuhati et"
+        "croatian_expanded": "šokai hokth žuč dati čist kuhati et"
       },
       "words": [
         {
           "eva": "shokaiin",
-          "glagolitic": "ⰚⰑⰌⰰⰹⰉⰐ",
+          "glagolitic": "ⰞⰑⰍⰰⰹⰉⰐ",
           "latin": "šokaiin",
           "confidence": 1.0
         },
         {
           "eva": "chocthy",
           "glagolitic": "ⰘⰑⰽⱅⱈⰟ",
-          "latin": "holthy",
+          "latin": "hokthy",
           "confidence": 1.0
         },
         {
@@ -632,15 +632,15 @@
       "line_num": 11,
       "layers": {
         "eva": "okoiin chey cphol chor y",
-        "glagolitic": "ⰑⰌⱁⰹⰉⰐ ⰘⰅⰟ ⰽⱂⱈⰑⰎ ⰘⰑⰓ Ⱏ",
-        "latin": "okoiin hey lphol hor y",
+        "glagolitic": "ⰑⰍⱁⰹⰉⰐ ⰘⰅⰟ ⰽⱂⱈⰑⰎ ⰘⰑⰓ Ⱏ",
+        "latin": "okoiin hey kphol hor y",
         "croatian_short": "okoiin chey cphol chor y",
         "croatian_expanded": "koi he kupiti kuhati y"
       },
       "words": [
         {
           "eva": "okoiin",
-          "glagolitic": "ⰑⰌⱁⰹⰉⰐ",
+          "glagolitic": "ⰑⰍⱁⰹⰉⰐ",
           "latin": "okoiin",
           "confidence": 1.0
         },
@@ -653,7 +653,7 @@
         {
           "eva": "cphol",
           "glagolitic": "ⰽⱂⱈⰑⰎ",
-          "latin": "lphol",
+          "latin": "kphol",
           "confidence": 1.0
         },
         {

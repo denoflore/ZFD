@@ -1,5 +1,10 @@
 # ZFD Validation Results - February 2026
 
+> [!IMPORTANT]
+> **Current corrigendum, 29 November 2026.** Historical February run, not the current validation authority. The Phase 5 folio selection formerly omitted three-digit leaf numbers and conflated some sides; the 29 November source-selection receipt corrects those errors while retaining the old heuristic. Original image annotations and language labels remain exploratory, and CATMuS matching is not a demonstrated medieval Croatian language control.
+>
+> [Current evidence audit](validation/evidence_audit/REPORT.md). The original historical text follows.
+
 **Generated:** 2026-02-01 15:42
 **Pipeline Version:** 0.1.0
 **Methodology:** Preregistered Falsification Testing with Image-Adjacent Correlation

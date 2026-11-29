@@ -13,7 +13,7 @@ Each word score is the fraction of EVA characters covered by the mapping; line a
 | Layer | Text |
 |-------|------|
 | EVA | kshody fchoy chkoy oaiin oar olsy chody dkshy dy |
-| Glagolitic | ⰌⰚⰑⰄⰟ ⰗⰘⰑⰟ ⰘⰌⰑⰟ ⰑⰰⰹⰉⰐ ⰑⰀⰓ ⰑⰎⰔⰟ ⰘⰑⰄⰟ ⰄⰌⰚⰟ ⰄⰟ |
+| Glagolitic | ⰍⰞⰑⰄⰟ ⰗⰘⰑⰟ ⰘⰍⰑⰟ ⰑⰰⰹⰉⰐ ⰑⰀⰓ ⰑⰎⰔⰟ ⰘⰑⰄⰟ ⰄⰍⰞⰟ ⰄⰟ |
 | Latin | kšody fhoy hkoy oaiin oar olsy hody dkšy dy |
 | Croatian | kshody fchoy chkoy oaiin oar olsy chody dkshy dy |
 | Expanded Croatian | kšod fho hko ai ar ls hod dkš d |
@@ -23,37 +23,37 @@ Each word score is the fraction of EVA characters covered by the mapping; line a
 | Layer | Text |
 |-------|------|
 | EVA | ochey okey qokaiin sho ckhoy cthey chey okaor otol |
-| Glagolitic | ⰑⰘⰅⰟ ⰑⰌⰅⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ ⰚⰑ ⰽⰼⱈⰑⰟ ⰽⱅⱈⰅⰟ ⰘⰅⰟ ⰑⰌⰀⰑⰓ ⰑⰕⰑⰎ |
-| Latin | ohey okey kookaiin šo lkhoy lthey hey okaor otol |
+| Glagolitic | ⰑⰘⰅⰟ ⰑⰍⰅⰟ ⰽⱁⰑⰍⰰⰹⰉⰐ ⰞⰑ ⰽⰽⱈⰑⰟ ⰽⱅⱈⰅⰟ ⰘⰅⰟ ⰑⰍⰀⰑⰓ ⰑⰕⰑⰎ |
+| Latin | ohey okey kookaiin šo kkhoy kthey hey okaor otol |
 | Croatian | ochey okey qokaiin sho ckhoy cthey chey okaor otol |
-| Expanded Croatian | he ke kai šuti lkho lthe he ka t |
+| Expanded Croatian | he ke kai šuti kkho kthe he ka t |
 
 ## Line 3
 
 | Layer | Text |
 |-------|------|
 | EVA | qoaiin otan chy daiin oteeen cho cthy otchy qotcho dy |
-| Glagolitic | ⰼⱁⰑⰰⰹⰉⰐ ⰑⰕⰀⰐ ⰘⰟ ⰄⰰⰹⰉⰐ ⰑⰕⰵⰵⰅⰐ ⰘⰑ ⰽⱅⱈⰟ ⰑⰕⰘⰟ ⰼⱁⰑⰕⰘⰑ ⰄⰟ |
-| Latin | kooaiin otan hy daiin oteeen ho lthy othy kootho dy |
+| Glagolitic | ⰽⱁⰑⰰⰹⰉⰐ ⰑⰕⰀⰐ ⰘⰟ ⰄⰰⰹⰉⰐ ⰑⰕⰵⰵⰅⰐ ⰘⰑ ⰽⱅⱈⰟ ⰑⰕⰘⰟ ⰽⱁⰑⰕⰘⰑ ⰄⰟ |
+| Latin | kooaiin otan hy daiin oteeen ho kthy othy kootho dy |
 | Croatian | qoaiin otan chy daiin oteeen cho cthy otchy qotcho dy |
-| Expanded Croatian | ai tan čist dati teeen čuvati lth th tho d |
+| Expanded Croatian | ai tan čist dati teeen čuvati kth th tho d |
 
 ## Line 4
 
 | Layer | Text |
 |-------|------|
 | EVA | otain sheody chan s cheor chocthy |
-| Glagolitic | ⰑⰕⰰⰹⰐ ⰚⰅⰑⰄⰟ ⰘⰀⰐ Ⱄ ⰘⰅⰑⰓ ⰘⰑⰽⱅⱈⰟ |
-| Latin | otain šeody han s heor holthy |
+| Glagolitic | ⰑⰕⰰⰹⰐ ⰞⰅⰑⰄⰟ ⰘⰀⰐ Ⱄ ⰘⰅⰑⰓ ⰘⰑⰽⱅⱈⰟ |
+| Latin | otain šeody han s heor hokthy |
 | Croatian | otain sheody chan s cheor chocthy |
-| Expanded Croatian | ta šeod han s he holth |
+| Expanded Croatian | ta šeod han s he hokth |
 
 ## Line 5
 
 | Layer | Text |
 |-------|------|
 | EVA | tshy shody qoaiin cholols sho qotcheo daiin shodaiin |
-| Glagolitic | ⰕⰚⰟ ⰚⰑⰄⰟ ⰼⱁⰑⰰⰹⰉⰐ ⰘⰑⰎⰑⰎⰔ ⰚⰑ ⰼⱁⰑⰕⰘⰅⰑ ⰄⰰⰹⰉⰐ ⰚⰑⰄⰰⰹⰉⰐ |
+| Glagolitic | ⰕⰞⰟ ⰞⰑⰄⰟ ⰽⱁⰑⰰⰹⰉⰐ ⰘⰑⰎⰑⰎⰔ ⰞⰑ ⰽⱁⰑⰕⰘⰅⰑ ⰄⰰⰹⰉⰐ ⰞⰑⰄⰰⰹⰉⰐ |
 | Latin | tšy šody kooaiin holols šo kootheo daiin šodaiin |
 | Croatian | tshy shody qoaiin cholols sho qotcheo daiin shodaiin |
 | Expanded Croatian | tš šod ai holols šuti theo dati šodai |
@@ -63,17 +63,17 @@ Each word score is the fraction of EVA characters covered by the mapping; line a
 | Layer | Text |
 |-------|------|
 | EVA | sho cheor chey qoeeey qoykeeey qoeor cthy shotshy dy |
-| Glagolitic | ⰚⰑ ⰘⰅⰑⰓ ⰘⰅⰟ ⰼⱁⰑⰵⰵⰅⰟ ⰼⱁⰑⰟⰌⰵⰵⰅⰟ ⰼⱁⰑⰅⰑⰓ ⰽⱅⱈⰟ ⰚⰑⰕⰚⰟ ⰄⰟ |
-| Latin | šo heor hey kooeeey kooykeeey kooeor lthy šotšy dy |
+| Glagolitic | ⰞⰑ ⰘⰅⰑⰓ ⰘⰅⰟ ⰽⱁⰑⰵⰵⰅⰟ ⰽⱁⰑⰟⰍⰵⰵⰅⰟ ⰽⱁⰑⰅⰑⰓ ⰽⱅⱈⰟ ⰞⰑⰕⰞⰟ ⰄⰟ |
+| Latin | šo heor hey kooeeey kooykeeey kooeor kthy šotšy dy |
 | Croatian | sho cheor chey qoeeey qoykeeey qoeor cthy shotshy dy |
-| Expanded Croatian | šuti he he eee ykeee e lth šotš d |
+| Expanded Croatian | šuti he he eee ykeee e kth šotš d |
 
 ## Line 7
 
 | Layer | Text |
 |-------|------|
 | EVA | qotoeey keey cheo kchy shody |
-| Glagolitic | ⰼⱁⰑⰕⰑⰵⰵⰟ ⰌⰵⰵⰟ ⰘⰅⰑ ⰌⰘⰟ ⰚⰑⰄⰟ |
+| Glagolitic | ⰽⱁⰑⰕⰑⰵⰵⰟ ⰍⰵⰵⰟ ⰘⰅⰑ ⰍⰘⰟ ⰞⰑⰄⰟ |
 | Latin | kootoeey keey heo khy šody |
 | Croatian | qotoeey keey cheo kchy shody |
 | Expanded Croatian | toee kee heo kh šod |

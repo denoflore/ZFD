@@ -1,94 +1,58 @@
-# What the Coverage Numbers Actually Mean
+# Current measurements and what they establish
 
-## Coverage Analysis: Honest Assessment
+**Reviewed 29 November 2026.** Each result below names its source and scoring rule. The [earlier statistics page](https://github.com/denoflore/ZFD/blob/d69d806ea50a4c164c2597b5d4a6ccf22a0c5a5f/STATISTICS.md) remains in history; its 92.1% headline is not the current recipe measurement.
 
-The ZFD morpheme system identifies recurring structural patterns in the Voynich text. Here's what the numbers are, what they mean, and where they need work.
+## Reproduced corpus measurements
 
-### Headline Number
+| Measurement | Numerator / denominator | Meaning |
+|---|---:|---|
+| Compiler agreement with project hand anchors | 621 / 735 = 84.4898% | Agreement with five anchors that informed the rules |
+| Recipe score ≥0.30, canonical union | 46,578 / 48,379 = 96.2773% | Full-or-partial parser matches; overlapping sources retained |
+| Recipe score ≥0.30, preferred LSI | 35,568 / 36,959 = 96.2364% | Same parser on the declared comparison selection |
+| Recipe tokens with no unmatched residue, canonical union | 12,707 / 48,379 = 26.2655% | All characters accounted for by the parser, without a correctness claim |
+| Recipe tokens with no unmatched residue, preferred LSI | 9,897 / 36,959 = 26.7783% | Same stricter accounting on preferred LSI |
+| Reproducible recipe files | 244 / 244 | Exact generated output, not 244 independently translated pages |
 
-**92.1% of tokens contain at least one of the 23 core two-letter morpheme patterns.**
+[Definitions and original receipt](validation/compiler_audit/RESULTS_2026-11-23.json) · [29 November recheck](validation/evidence_audit/REPORT.md).
 
-This was previously reported as 96.8%. The higher number included longer pharmaceutical terms (Latin plant names, mineral terms) that boosted coverage marginally. The 92.1% reflects the structural backbone alone.
+The older claim that subtracting a random match rate from coverage yields a percentage of “definite structural signal” is withdrawn. A difference in rates does not classify individual observed matches as true or false, nor does it identify a language. The reported 92.1−25.3 difference is 66.8 percentage points; it was also previously printed as 66.9.
 
-### Is That Meaningful?
+## Fixed-parser controls
 
-Yes. Random strings generated from the same character frequency distribution match only **25.3%** of those patterns. The actual text matches at **3.6x the random baseline**.
+| Configuration | Mean real score | Mean character-shuffled score | Folios meeting the original per-comparison gates |
+|---|---:|---:|---:|
+| Frozen CSV lexicon, no compounds | 0.716 | 0.529 | 5/5 |
+| Shipping CSV lexicon, compounds enabled | 0.904 | 0.815 | 4/5 |
 
-| Test | Match Rate |
-|------|-----------|
-| Voynich actual text | 92.1% |
-| Random strings (same char freq) | 25.3% |
-| Signal above chance | 66.9 percentage points |
-| Enrichment ratio | 3.6x |
+These are unweighted means over five reused folios. The “coherence” score counts parser properties and was exactly unchanged by a seeded word-order permutation in all ten folio/configuration cases. It does not measure sentence coherence. All 30 stored empirical p-values are at the simulation floor `1/31 ≈ 0.0323`; none survives Holm adjustment within the 15 comparisons per configuration. Thirty null simulations cannot resolve the first Holm threshold of `0.05/15`, so this diagnostic does not establish equality with the null. The original unadjusted labels remain reproducible and are reported as such. [Control receipt](validation/blind_decode_test/results_v3/v3_dual_config_results.json) · [new diagnostics](validation/evidence_audit/LANGUAGE_AUDIT_2026-11-29.json).
 
-This means the text is structured around these specific character combinations far more than chance allows. The morpheme patterns are capturing real linguistic structure, not noise.
+## Corrected language comparison
 
-### What This Does NOT Mean
+The primary comparison uses 226 preferred-LSI identifiers, 5,221 selected records, 37,892 cleaned tokens and 8,079 types. It retains the existing candidate key and dictionary matching rules. The token count differs from the recipe pipeline because its source/word-boundary handling differs.
 
-The 92.1% does not mean "92% of words are translated." It means 92% of tokens contain recognizable structural elements. The difference matters:
+The primary `prefix4` tier accepts either an exact stored-entry match for a complete candidate of at least three characters, or a complete candidate of at least four characters that is a prefix of a stored entry. It does not compare only the first four characters of every candidate.
 
-- **Structural recognition**: "This token contains the pattern `ch` + vowel + `ed` + suffix" = YES, consistently
-- **Semantic translation**: "This token means 'combine root preparation'" = PARTIAL, many tokens still ambiguous
+| Dictionary | Primary `prefix4` lift over its shuffled null | Conditional 95% interval |
+|---|---:|---:|
+| Croatian | 3.754 | [2.710, 5.514] |
+| Slovenian | 3.243 | [2.447, 4.329] |
+| Czech | 3.163 | [2.513, 4.006] |
+| Slovak | 3.209 | [2.494, 4.099] |
+| Polish | 3.750 | [2.958, 4.853] |
+| Italian | 3.849 | [2.861, 5.393] |
+| Latin | 5.678 | [3.816, 8.153] |
 
-### Coverage Method
+All six paired 95% intervals for Croatian-minus-control lift include zero. The 500 paired resamples draw word types, retaining their occurrence weights, conditional on three fixed null shuffles per type. These are unadjusted exploratory intervals, not probabilities of language identity.
 
-Coverage is calculated by substring matching against a morpheme dictionary. The dictionary includes:
+The clean-raw sensitivity contains 43,246 tokens and 8,386 types across 201 files; its Croatian lift is 4.154 and Latin lift is 4.409. Primary exact-entry lifts are 3.534 for Croatian and 8.951 for Latin. These checks do not establish a general Croatian advantage, and a larger dictionary-match lift does not identify Latin as the manuscript language. See the complete [language audit](validation/evidence_audit/REPORT.md) for uncertainty, dictionary limitations and reproducible inputs.
 
-- **23 two-letter patterns** (ch, sh, qo, da, ed, ol, ar, al, or, in, etc.) -- these carry most of the weight
-- **24 three-letter patterns** (ain, ost, dar, sal, kal, etc.)
-- **37 four-letter patterns** (kost, chor, chol, flor, etc.)
-- **10 five-letter patterns** (plant, coral, piper, etc.)
+## Findings that must remain negative or unresolved
 
-The two-letter patterns are short enough to raise legitimate questions about false positives. The random baseline test addresses this: 25.3% false positive rate means ~67% of the 92.1% coverage is genuine signal.
+- **Noise robustness:** the null decoder also retains coverage while stem identity degrades. The fingerprint is non-discriminating.
+- **Layer perturbation:** the operator effect is stronger on shuffled text, so the test does not validate manuscript semantics.
+- **Preparation markers:** correcting the f75–f102 source range gives 908 `al` and 939 `ar` substring occurrences, a ratio of 0.966986. The legacy directional heuristic remains unmet; the unbalanced equipment sample does not supply a semantic association test. [Selection receipt](validation/evidence_audit/PHASE5_SELECTION_2026-11-29.json).
+- **Phonotactics:** the historical vowel/consonant-run filter is not a Croatian phonotactic validator; it accepts invented strings and rejects legitimate syllabic-r forms.
+- **V27 commodity counts:** raw substrings, nested counts, unrelated words and OCR errors invalidate the earlier aggregate corroboration. Use [verified source contexts](validation/evidence_audit/V27_SOURCE_AUDIT.md).
+- **AI or native-speaker agreement:** reported review does not constitute a calibrated statistical test of the complete decipherment.
 
-**Conservative estimate: ~67% definite structural signal, ~25% possible noise, ~8% unmatched.**
-
----
-
-## Comparison Baselines
-
-| Corpus | Char Entropy | Word Entropy | JSD vs Voynich |
-|--------|-------------|-------------|----------------|
-| Voynich (decoded) | 3.925 | 10.830 | -- |
-| Apicius (Latin recipes) | 4.199 | 10.310 | 0.361 |
-| Liber de Coquina (Latin recipes) | 3.965 | 8.895 | 0.381 |
-| Pharma Miscellany (Latin pharma) | 4.032 | 7.410 | 0.373 |
-
-The Voynich entropy profile sits squarely in the natural language range (3.5-4.5 bits/char, 9-12 bits/word) and closest to instructional/recipe texts.
-
----
-
-## Latin Pharmaceutical Terms Found
-
-These terms were identified through the morpheme system and cross-validated against medieval pharmaceutical vocabulary:
-
-| Term | Latin | Meaning | Occurrences | Confidence |
-|------|-------|---------|-------------|------------|
-| ol | oleum | oil | High frequency | HIGH |
-| sal | sal | salt | 62 | MEDIUM |
-| ar | -arius/-are | agent/instrument | High frequency | MEDIUM |
-| al | alumen/album | alum/white | Common | LOW |
-| or | -or/-oris | substance | Common | LOW |
-
-Previously reported terms "oral" (12 occurrences) and "dolor" (2) are included but at LOW confidence -- they may be coincidental substring matches rather than intentional Latin terms.
-
----
-
-## What Still Needs Work
-
-### In Progress
-- **Individual word translations**: The morpheme system identifies structural patterns but specific Croatian vocabulary mapping remains partial. Three questions for native Chakavian speaker validation are pending.
-- **Gallows-initial position claim**: Original claim that gallows appear "disproportionately word-initial" showed 14% actual vs 19% random expectation when testing standalone gallows characters (k,t,f,p) at position 0. However, the test was badly designed. The Voynich operator system uses multi-character prefixes (qo-, ch-, sh-, da-, ok-, ot-), not standalone gallows. Re-analysis confirmed: 82.7% of tokens start with an identified operator prefix, operators reduce suffix entropy by 26.2% on average, and different operators select substantially different suffix repertoires (average Jaccard similarity 0.082). **Resolved: CONFIRMED.** The front-loading is in the operator system, not in individual gallows characters.
-- **"kost (bone) appears 2000+ times" claim**: This depends on the k->st gallows expansion assumption. The expansion produces valid Croatian phonotactics (confirmed at 100%), but whether every instance of expanded `st` means `kost` specifically is overclaimed. More accurate: the `ok-` prefix pattern appears at 7.6% of tokens (significantly more than in herbal section at 0-1.8%), suggesting the recipe section does use different vocabulary, but "bone" as the specific meaning needs more validation.
-
-### Validated
-- CATMuS stem match rate: 68.6% of identified stems found in medieval Latin pharmaceutical baselines
-- 3 of 12 V1.5 semantic candidates promoted to confirmed status (fire/heat, dose/seed, cauldron)
-- Native speaker validation of core vocabulary confirmed
-- Adversarial AI test (Gemini Pro 3) -- hypothesis survived 8-turn falsification attempt
-
----
-
-*Statistics document v2.0 | February 6, 2026*
-*Corrected from v1.0 based on independent re-verification of all claims*
-*Christopher G. Zuger | github.com/denoflore/ZFD*
+The most useful external addition is the [dated Croatian medical comparison class](docs/CROATIAN_MEDICAL_COMPARANDA.md). It supplies appropriate material for a future discriminating grammatical test; it has not been scored as a successful Voynich identification.

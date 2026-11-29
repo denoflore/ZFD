@@ -1,5 +1,18 @@
 # Changelog
 
+## 29 November 2026: Croatian evidence and source audit
+
+- Added dated Croatian Glagolitic medical comparison targets, including an independently published bilingual botanical passage with an exact manuscript locus.
+- Corrected Glagolitic Unicode identities and reverse transliteration, then regenerated the 225 legacy overlays and the 244-source digital edition.
+- Restored omitted language-test tokens and a skipped Latin dictionary entry. The corrected primary comparison uses 37,892 tokens and does not establish a Croatian advantage.
+- Demonstrated the old coherence score's word-order invariance and recorded its finite null-sample resolution and post hoc multiplicity limits.
+- Audited the exact V27 source against scans. Withdrew false aloe/rose attestations and overlapping commodity counts; retained page-verified medical and apothecary records.
+- Fixed three-digit folio selection and exact side/panel joins. Relabelled the historical string filter and corrected unsupported script, language and provenance statements.
+- Made shared-stem graph output deterministic without changing its 244 nodes, 29,325 edges or numerical scores. Clarified edition labels and historical-paper corrigenda.
+- Verified 429 passing tests with four environment-dependent skips, followed by 17 edition checks after final label/order refinements. All 244 canonical recipe files, input sources, recipe lexicons and archived control results remain unchanged.
+
+[Evidence audit](validation/evidence_audit/REPORT.md) | [Verification receipt](validation/evidence_audit/VERIFICATION_2026-11-29.json) | [Medical comparanda](docs/CROATIAN_MEDICAL_COMPARANDA.md).
+
 ## 28 November 2026: Consolidate research branches on main
 
 - Integrated the image-native evidence tools while preserving the November compiler fixes, decoded recipes and source-linked reader.

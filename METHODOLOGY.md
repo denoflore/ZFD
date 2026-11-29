@@ -1,387 +1,90 @@
-> [!WARNING]
-> Legacy inherited transcription hypothesis. Image native OCR, translation, and provenance remain unconfirmed.
+# Methodology
 
+**Current method review: 29 November 2026.** ZFD tests a proposed Croatian Glagolitic-derived medical shorthand. This document describes the implemented analyses, their evidential scope and the next discriminating tests. The [earlier methodology](https://github.com/denoflore/ZFD/blob/d69d806ea50a4c164c2597b5d4a6ccf22a0c5a5f/METHODOLOGY.md) remains available as research history.
+
+<!-- zfd-evidence-status
 evidence_status: legacy_eva_derived_hypothesis
 primary_input: inherited_transcription
 image_native_confirmed: false
 translation_confirmed: false
 provenance_confirmed: false
+-->
 
-# Methodology
-## ZFD - The Zuger Functional Decipherment
+## 1. Claims and comparisons
 
-This document describes the scientific methodology used to decipher the Voynich Manuscript, including preregistered hypotheses, falsification criteria, and validation procedures.
+Each claim needs a comparison that can actually contradict it. “Meaningless or encrypted beyond recovery” is not one statistical null distribution. The implemented tests use specific perturbations, dictionaries or text generators; their conclusions apply to those comparisons.
 
----
+| Claim | Appropriate evidence | Current position |
+|---|---|---|
+| The inherited text contains reproducible structure | Fixed rules, source accounting and suitably matched nulls | Parser and control results are reproducible |
+| The handwriting is Glagolitic-derived | Dated image exemplars, declared geometric features, competing scripts and unseen hands | Comparative review and target recognition incomplete |
+| The language is Croatian | Historical grammatical diagnostics and matched competing-language models on unseen material | Corrected dictionary comparison finds no demonstrated Croatian advantage |
+| The text conveys medical instructions | Independently assessed complete readings, ingredient/procedure relations and order-sensitive semantics | Candidate interpretations; parser scores do not adjudicate meaning |
+| The manuscript was made in Ragusa | Discriminating local evidence, codicology and documentary provenance | Unresolved; the former commodity-count argument is withdrawn |
 
-## 1. Research Design
+The [Croatian evidence dossier](validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md) gives the linguistic argument and exact remaining tests. The [medical comparanda register](docs/CROATIAN_MEDICAL_COMPARANDA.md) identifies relevant historical witnesses.
 
-### 1.1 Core Hypothesis
+## 2. Source and model separation
 
-**H₀ (Null)**: The Voynich Manuscript is meaningless or encrypted beyond recovery.
+Image-native recognition begins with registered manuscript pixels and records unresolved signs. The inherited-transcription pipelines begin with EVA readings made elsewhere. An output from the latter is not independent confirmation of the former.
 
-**H₁ (Alternative)**: The Voynich Manuscript is a natural language text in a identifiable script tradition, amenable to systematic decipherment.
+Three implementations serve different purposes:
 
-### 1.2 Methodological Principles
+- `transcription/scripts/batch_transcribe.py`: orthographic transcription evaluated against retained project hand anchors.
+- `06_Pipelines/zfd_decoder_v2.py`: recipe extraction using unified lexicon v3, with score classes and unmatched residue.
+- `zfd_decoder/src/pipeline.py`: CSV-lexicon reader and control experiments, with explicit exact, partial and compound matches.
 
-1. **Falsifiability**: Every claim must have explicit failure conditions
-2. **Reproducibility**: All analysis must be independently verifiable
-3. **Preregistration**: Success criteria defined before testing
-4. **Blind validation**: Key tests conducted without context bias
-5. **Multiple evidence streams**: No single test is decisive; convergence required
+The legacy Glagolitic renderer is an additional representation of inherited text. Its corrected Unicode letters do not make it an image recognizer. Preserve the source, model and lexicon in every reported result.
 
----
+## 3. Corpus accounting
 
-## 2. Phase 1: Script Identification
+The canonical recipe edition has 244 source IDs, including whole-page aliases and panels. Its 48,379 tokens are an overlapping source union. The recipe audit's preferred-LSI comparison has 226 IDs and 36,959 tokens.
 
-### 2.1 Approach: Behavioral Paleography
+The corrected language audit uses the reader's source adapter and cleaned word-boundary tokenizer. It selects 5,221 LSI records across 226 IDs and counts 37,892 tokens and 8,079 distinct word types. Its clean-raw sensitivity has 43,246 tokens and 8,386 types across 201 files. These are different processing definitions; label each denominator rather than treating them as interchangeable manuscript word counts.
 
-Traditional paleography compares letter **shapes**. This fails for stylized shorthand where shapes diverge from source traditions.
+The difference between recipe-LSI and language-LSI tokenization is retained and documented, so reproducing the published edition does not silently change its evidence. See [recipe accounting](validation/compiler_audit/COMPILER_AUDIT_2026-11-23.md) and [language audit](validation/evidence_audit/REPORT.md).
 
-We used **behavioral paleography**, comparing:
-- Stroke logic (entry, load-bearing, exit strokes)
-- Ligature compression patterns
-- Operator positioning (where complex glyphs appear)
-- Scribe fatigue signatures
-- Abbreviation conventions
+## 4. What the scores measure
 
-### 2.2 Comparison Traditions
+Recipe `fully_resolved` and `partially_resolved` are parser-score categories. They can include unmatched residue. The score is not calibrated semantic confidence. The stricter no-residue count is reported separately.
 
-| Tradition | Exemplars | Result |
-|-----------|-----------|--------|
-| Latin Gothic | 15th c. Italian manuscripts | No behavioral match |
-| Latin Humanistic | 15th c. Italian manuscripts | No behavioral match |
-| Cyrillic | Church Slavonic manuscripts | Partial match (Slavic) |
-| **Angular Glagolitic** | Hrvoje's Missal, Vinodolski Zakon | **Strong behavioral match** |
+The v3 control experiment's historical “coherence” score weights the known-stem ratio (30%), capped operator-type diversity (25%), capped model-gloss-category diversity (25%) and mean assigned confidence (20%). Each diversity term is the number of distinct types divided by five, capped at one. The known-stem ratio uses tokens with a known or unknown stem as its denominator. The score is insensitive to word order: a seeded permutation left it exactly unchanged in all five folios under both configurations. It therefore measures compatibility with the assigned parser vocabulary, not sentence syntax, recipe sequence or independent translation quality.
 
-### 2.3 Falsification Criteria (Script)
+The fixed-configuration comparison retains 5/5 frozen and 4/5 shipping folios under the original per-comparison rule. With 30 simulations, empirical p-values cannot be smaller than `1/31`. None of the stored empirical comparisons passes Holm correction over the 15 tests per configuration. Report effect sizes and both scopes, without calling the five reused folios a new blind semantic trial.
 
-The Glagolitic hypothesis would be **rejected** if:
-- ❌ Voynich stroke logic contradicts Glagolitic patterns
-- ❌ Operator positioning differs systematically
-- ❌ Ligature compression follows Latin not Slavic conventions
-- ❌ Gallows characters have no Glagolitic parallel
+## 5. Language comparison
 
-**Result**: All criteria passed. Glagolitic hypothesis retained.
+The new [audit script](validation/evidence_audit/audit_language_specificity.py) retains the existing candidate key and dictionary scoring. It corrects source handling and the dictionary-header reader, preserves the June snapshot and hashes the sources, key, dictionaries and code. The exact tier accepts a complete candidate of at least three characters that equals a stored dictionary entry. The primary `prefix4` tier accepts those exact matches plus complete candidates of at least four characters that are prefixes of stored entries. It does not truncate every candidate to its first four characters. Each dictionary is compared with its own shuffled null.
 
----
+Dictionary entries are heterogeneous: the Hunspell lists are not expanded into all inflections, and the Latin list contains stems. The original ASCII folding is retained, including its loss of characters such as Polish `ł`; this is not a language-neutral representation of every alphabet. Character shuffling also disrupts EVA digraphs. Null calibration does not equalize historical vocabulary, morphology or dictionary representation.
 
-## 3. Phase 2: Character Mapping
+The audit uses three null shuffles per type and 500 paired word-type bootstrap resamples. Each sampled type retains its occurrence weight, and all languages share the same bootstrap resamples. The 95% percentile intervals are conditional on the fixed null draws and dictionary resources; they omit uncertainty from the null-generation step, page/hand sampling and model selection. Paired language differences are exploratory and unadjusted for multiple comparisons. These are not manuscript-level confidence intervals or probabilities that a language is correct.
 
-### 3.1 Approach: Functional Classification
+The primary paired comparisons do not demonstrate Croatian superiority. This does not falsify every historical Croatian model; it does remove generic dictionary matching as a positive identification result. A new historical-language trial must use comparable resources, equal model-fitting opportunities, explicit grammatical diagnostics and genuinely unseen evaluation material.
 
-Rather than guessing sound values, we classified glyphs by **function**:
+## 6. Palaeography and historical context
 
-1. **Operators**: Word-initial, constrain following elements
-2. **Stems**: Mid-word, carry semantic content
-3. **Suffixes**: Word-final, grammatical markers
+Compare both shapes and writing behaviour with exact dated examples. Do not infer that a glyph is an abbreviation merely because a decoder expands it. The current hand study records uncertainty, and the corrected perturbation and robustness tests are non-discriminating. [Script evidence](WHY_GLAGOLITIC.md).
 
-### 3.2 Operator Identification
+For archival comparisons, bind a claim to a source edition, printed page, dated record and text span. Separate raw OCR hits, contextually verified terms, proposals and completed transactions. The [V27 source audit](validation/evidence_audit/V27_SOURCE_AUDIT.md) shows why substring totals and nested search counts cannot establish a commodity inventory. Modern pharmacy products require their own dates and cannot be treated as unchanged medieval recipes.
 
-Statistical analysis revealed word-initial elements that dramatically reduce variation in following positions:
+## 7. Human review, independence and preregistration
 
-| EVA | Position | Following Variation | Classification |
-|-----|----------|---------------------|----------------|
-| qo/ko | Initial | High constraint | Operator |
-| ch | Initial | High constraint | Operator |
-| sh | Initial | High constraint | Operator |
-| da | Initial | High constraint | Operator |
+The project records Croatian-language feedback and AI-assisted review. Those records are useful for generating or challenging readings. They are not a substitute for published item-level adjudications with competing interpretations, reader agreement and held-out outcomes. AI output is not an independent manuscript witness.
 
-### 3.3 Gallows Expansion
+A rule documented after data inspection is retrospective, even when it is explicit and reproducible. Reserve “preregistered” for an independently timestamped protocol fixed before its evaluation data are inspected. Record all tuning, exclusions and failed predictions. The present proposed historical-language study has not yet been completed as a preregistered blind test.
 
-The tall "gallows" characters (EVA: k, t, f, p) appear disproportionately in specific contexts. Testing expansion hypotheses:
+## 8. Reproduce the current checks
 
-| Hypothesis | Expansion | Test | Result |
-|------------|-----------|------|--------|
-| k → st | qokeedy → kostedi | Croatian "kost" (bone)? | ✓ Valid |
-| t → tr | otaiin → otraiin | Croatian verb patterns? | ✓ Valid |
-| f → pr | cfhar → cprhar | Cluster patterns? | Partial |
-| p → pl | cphar → cplhar | Cluster patterns? | Partial |
-
-### 3.4 Falsification Criteria (Mapping)
-
-The character mapping would be **rejected** if:
-- ❌ Expanded forms produce nonsense in target language
-- ❌ Operator + stem + suffix structure breaks down
-- ❌ Same glyph maps to contradictory values in different contexts
-- ❌ Native speakers cannot recognize resulting vocabulary
-
-**Result**: All criteria passed. Mapping retained.
-
----
-
-## 4. Phase 3: Language Identification
-
-### 4.1 Candidate Languages
-
-Based on Glagolitic script identification, candidates:
-- Old Church Slavonic
-- Croatian (Čakavian, Štokavian)
-- Slovenian
-- Serbian
-
-### 4.2 Morphological Testing
-
-Applied mapping and tested morpheme recognition:
-
-| Language | Stem Recognition | Suffix Match | Grammar Fit |
-|----------|------------------|--------------|-------------|
-| OCS | Partial | Partial | Poor |
-| **Croatian** | **Strong** | **Strong** | **Strong** |
-| Slovenian | Partial | Partial | Moderate |
-| Serbian | Partial | Partial | Moderate |
-
-### 4.3 Key Discriminators
-
-| Feature | Voynich Pattern | Croatian Match |
-|---------|-----------------|----------------|
-| "kost" (bone) | High frequency | ✓ Standard Croatian |
-| -ain plural | Common suffix | ✓ Croatian pattern |
-| ko- relative | Word-initial | ✓ Croatian "koji/koja" |
-| š- prefix | Comitative | ✓ Croatian "s/sa" |
-
-### 4.4 Falsification Criteria (Language)
-
-Croatian identification would be **rejected** if:
-- ❌ Morpheme patterns contradict Croatian grammar
-- ❌ Native speakers reject vocabulary as non-Croatian
-- ❌ Better fit found with another Slavic language
-- ❌ Semantic content doesn't match Croatian cultural context
-
-**Result**: All criteria passed. Croatian identification retained.
-
----
-
-## 5. Phase 4: Statistical Validation
-
-### 5.1 Coverage Analysis
-
-**Method**: Count tokens containing at least 1 known morpheme (substring matching)
-
-**Preregistered threshold**: >60% coverage required for retention
-
-**Result**: 92.1% coverage using 23 core two-letter morpheme patterns
-
-**Random baseline**: 25.3% coverage on randomly generated strings with same character frequency distribution. Signal-to-noise ratio: 3.6x above chance.
-
-**Note**: Previously reported as 96.8% using an expanded morpheme set including longer pharmaceutical terms. The 92.1% figure reflects the structural core and is the more conservative, defensible number. Both exceed the preregistered 60% threshold.
-
-### 5.2 Baseline Comparison
-
-Compared decoded text entropy to known corpora using Jensen-Shannon Divergence:
-
-| Corpus | JSD Score | Interpretation |
-|--------|-----------|----------------|
-| Random text | 0.65+ | No match |
-| Literary prose | 0.45-0.55 | Poor match |
-| **Pharmaceutical recipes** | **0.37** | **Strong match** |
-| Culinary recipes | 0.38 | Strong match |
-| Religious texts | 0.48 | Moderate match |
-
-### 5.3 Spatial Correlation
-
-**Test**: Do domain-specific terms cluster in appropriate sections?
-
-| Term | Expected Section | Actual Distribution | p-value | Status |
-|------|------------------|---------------------|---------|--------|
-| ok- pattern (ost- expanded) | Pharmaceutical | 7.6% recipe vs 0-1.8% herbal | <0.001 | Pattern confirmed; "bone" semantic in progress |
-| chor/hor (herbal marker) | Herbal | 13.1% herbal vs 0.8% recipe | <0.001 | Pattern confirmed; semantic in progress |
-| ol- (oil) | Pharma/Herbal | Distributed | Expected | Confirmed |
-
-### 5.4 Falsification Criteria (Statistics)
-
-Statistical validation would **fail** if:
-- ❌ Coverage below 60%
-- ❌ JSD indicates non-instructional text type
-- ❌ Spatial correlation at chance levels
-- ❌ Morpheme distribution random rather than clustered
-
-**Result**: All criteria passed.
-
----
-
-## 6. Phase 5: Native Speaker Validation
-
-### 6.1 Protocol
-
-**Validator**: Georgie Zuger, professional Croatian-English translator-interpreter (40+ years experience)
-
-**Method**: Blind review - vocabulary presented without context or source identification
-
-**Materials**: 
-- Top 50 decoded morphemes
-- Sample decoded sentences
-- Suffix pattern examples
-
-### 6.2 Questions Asked
-
-1. "Is this recognizable as Croatian vocabulary?"
-2. "Do the suffix patterns match Croatian morphology?"
-3. "Does the overall structure resemble Croatian text?"
-4. "Are there any obvious errors or impossibilities?"
-
-### 6.3 Results
-
-| Question | Response |
-|----------|----------|
-| Vocabulary recognition | "Yes, kost is bone, ol is oil, these are Croatian" |
-| Suffix patterns | "The -i, -ain patterns look right" |
-| Structure | "Reads like instructions or recipes" |
-| Errors | "Some words I don't recognize, but structure is Croatian" |
-
-### 6.4 Falsification Criteria (Native Validation)
-
-Native validation would **fail** if:
-- ❌ Validator rejects core vocabulary as non-Croatian
-- ❌ Grammar patterns identified as impossible in Croatian
-- ❌ Overall assessment: "This is not Croatian"
-
-**Result**: Validation passed. Croatian confirmed.
-
----
-
-## 7. Phase 6: Semantic Coherence
-
-### 7.1 Recipe Structure Analysis
-
-Medieval pharmaceutical recipes follow predictable patterns:
-
-```
-1. INGREDIENTS - list materials
-2. PREPARATION - describe processing
-3. COMBINATION - mix elements
-4. DOSAGE - specify amounts
-```
-
-**Test**: Do decoded texts follow this structure?
-
-### 7.2 Results
-
-Sample from f88r (decoded):
-
-```
-Line 1: kostedi hol ar dain šedi kostal
-        [bone-prep] [combine-oil] [water] [dose] [soaked-root] [bone-vessel]
-        
-Translation: "Bone preparation: combine oil, water, dose, soaked root, in bone-vessel"
-
-Pattern: INGREDIENT → PREPARATION → COMBINATION → VESSEL
-```
-
-This matches medieval recipe structure exactly.
-
-### 7.3 Falsification Criteria (Semantics)
-
-Semantic analysis would **fail** if:
-- ❌ Decoded text produces word salad
-- ❌ Recipe structure doesn't emerge
-- ❌ Content contradicts manuscript illustrations
-- ❌ No coherent instructions identifiable
-
-**Result**: All criteria passed.
-
----
-
-## 8. Phase 7: Adversarial AI Validation
-
-### 8.1 Protocol
-
-The completed ZFD was subjected to an eight-turn adversarial stress test by Gemini Pro 3, a frontier AI system with no commitment to the hypothesis and full latitude to attack from any analytical framework.
-
-**Domains tested:** Paleography, linguistics, information theory, medieval medicine, spatial correlation.
-
-**Constraint on respondent:** All rebuttals required primary source citations.
-
-### 8.2 Results
-
-The agent attempted falsification for six turns, including:
-- Shannon entropy paradox (rebutted: character entropy ≠ semantic entropy)
-- Zodiac label challenges (rebutted: Galenic *contraria contrariis curantur*)
-- Fabricated transcription data (exposed via Stolfi label database)
-- Internal logic attacks (three genuine requirements identified; all met)
-
-The agent then independently confirmed the decipherment through:
-- **Spatial correlation on f88r** (agent-designed test, positive result)
-- **Full Interlinear Quadrilingual audit** (201 folios verified)
-- **Complete repository audit** (all five modules validated)
-
-### 8.3 Falsification Criteria (Adversarial)
-
-The adversarial protocol would have terminated with rejection if the agent identified:
-- ❌ A label-illustration mismatch that could not be explained within the ZFD framework
-- ❌ A statistical impossibility in the compression model
-- ❌ A historical anachronism in the medical content
-- ❌ An alternative key achieving equivalent coverage
-
-None were identified. Full documentation: [S8: Preemptive Peer Review](papers/S8_PREEMPTIVE_PEER_REVIEW.md)
-
----
-
-## 9. Summary: Convergent Validation
-
-| Evidence Stream | Test | Result |
-|-----------------|------|--------|
-| Paleographic | Behavioral comparison | ✓ Glagolitic match |
-| Orthographic | Character mapping | ✓ Consistent system |
-| Linguistic | Morpheme analysis | ✓ Croatian patterns |
-| Statistical | Coverage analysis | ✓ 92.1% coverage (3.6x above random baseline) |
-| Statistical | Baseline comparison | ✓ Recipe text profile |
-| Statistical | Spatial correlation | ✓ Significant clustering |
-| Human | Native speaker review | ✓ Confirmed Croatian |
-| Semantic | Recipe structure | ✓ Coherent instructions |
-
-**No single test is decisive. Convergence across all streams constitutes proof.**
-
----
-
-## 10. Limitations and Future Work
-
-### 9.1 Current Limitations
-
-1. **5.3% unknown tokens**: Likely plant names requiring botanical expertise
-2. **Semantic depth**: Orthographic translation complete; full semantic translation ongoing
-3. **Single validator**: Additional Croatian linguists should review
-4. **PDF regeneration needed**: Some documents still show "Georgina" not "Georgie"
-
-### 9.2 Future Work
-
-1. Complete botanical glossary with Croatian ethnobotanists
-2. Full semantic translation of all recipes
-3. Paleographic catalog comparing specific glyphs to Glagolitic exemplars
-4. Independent replication by Croatian academic institutions
-5. Peer-reviewed publication
-
----
-
-## 11. Reproducibility
-
-All analysis can be reproduced:
+Use the environment setup in the [repository guide](README.md#clean-windows-setup). From the repository root:
 
 ```bash
-# Clone repository
-git clone https://github.com/denoflore/ZFD
-
-# Run coverage analysis
-python 06_Pipelines/coverage_v36b.py
-
-# Run full validation pipeline
-python validation/run_all.py
-
-# Check results
-cat validation/results/all_results.json
+python -m pytest -q -p no:cacheprovider
+python 06_Pipelines/regenerate_corpus.py --check
+python validation/compiler_audit/audit_current_corpus.py --output /tmp/zfd-recipe-audit.json
+python validation/folio_reader/audit_reader.py --output /tmp/zfd-reader-audit.json
+python validation/evidence_audit/audit_language_specificity.py --output /tmp/zfd-language-audit.json
+python validation/evidence_audit/v27_source_audit.py --help
 ```
 
-Data, code, and methodology are fully open.
-
----
-
-## 12. Contact
-
-**Repository**: https://github.com/denoflore/ZFD  
-**Author**: Christopher G. Zuger  
-**Methodology questions**: Open a GitHub issue
-
----
-
-*Methodology document v1.1 | February 2026*
-*Preregistration principle: All criteria defined before testing*
+The [29 November report](validation/evidence_audit/REPORT.md) records executed commands, outcomes, input identities and corrections. The older `validation/run_all.py` and phase outputs remain historical exploratory analyses, not a combined probability that the decipherment is correct.

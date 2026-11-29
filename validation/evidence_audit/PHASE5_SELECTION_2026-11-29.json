@@ -1,0 +1,145 @@
+{
+  "generated": "2026-11-29T00:54:42.643450",
+  "evidence_status": "legacy_exploratory_selection_audit",
+  "folio_selection_version": "2026-11-29",
+  "historical_results": "validation/results/phase5_results.json",
+  "source_policy": "Full folio number 75-102 inclusive; all recorded exact face/panel IDs retained; no physical-token overlap correction.",
+  "annotation_policy": "Exact source IDs after removing only _est; no face or panel substitution.",
+  "token_policy": "Existing ZFDLoader substring search for al/ar; not emitted lexical identities or measured semantic readings.",
+  "semantic_threshold_changed": false,
+  "al_pharma_count": 908,
+  "ar_pharma_count": 939,
+  "al_ar_ratio": 0.966986155484558,
+  "equipment_annotations": {
+    "f75v_est": {
+      "equipment_type": "LIQUID_APPARATUS",
+      "description": "Tube/pipe system connecting to bathing pools",
+      "visible_elements": [
+        "scalloped pipe system at top",
+        "vertical tube descending into pool",
+        "circular green pool with nymphs (1)",
+        "circular green pool with nymphs (2)"
+      ],
+      "liquid_indicators": [
+        "green colored pools (infusion/herbal bath)",
+        "connected tube system (circulation)",
+        "immersion of human figures"
+      ],
+      "heat_indicators": [],
+      "preparation_class": "LIQUID",
+      "confidence": "HIGH"
+    },
+    "f79v_est": {
+      "equipment_type": "BATHING_SCENE",
+      "description": "Vessel, swimming nymph, communal pool",
+      "visible_elements": [
+        "vessel/container at top",
+        "swimming/bathing nymph",
+        "communal green pool at bottom"
+      ],
+      "liquid_indicators": [
+        "green pool (infusion)",
+        "bathing/immersion",
+        "vessel with possible liquid"
+      ],
+      "heat_indicators": [],
+      "preparation_class": "LIQUID",
+      "confidence": "HIGH"
+    },
+    "f80v_est": {
+      "equipment_type": "TUBE_BASIN_SYSTEM",
+      "description": "Nymphs connected by blue tubes to basins",
+      "visible_elements": [
+        "blue tube/conduit system",
+        "human figures at tube junctions",
+        "basin structures"
+      ],
+      "liquid_indicators": [
+        "blue tubes (water/liquid flow)",
+        "basin containers",
+        "connected fluid system"
+      ],
+      "heat_indicators": [],
+      "preparation_class": "LIQUID",
+      "confidence": "HIGH"
+    },
+    "f81v_est": {
+      "equipment_type": "COMMUNAL_BATHS",
+      "description": "Multiple bathing pools with pipe system",
+      "visible_elements": [
+        "piping/tube system at top with nymphs",
+        "first green pool with bathing nymphs",
+        "second green pool with nymphs + colored orbs",
+        "grouped figures at bottom"
+      ],
+      "liquid_indicators": [
+        "multiple green pools (herbal baths)",
+        "piping system (circulation)",
+        "colored additives in liquid (blue/red orbs)",
+        "communal immersion"
+      ],
+      "heat_indicators": [],
+      "preparation_class": "LIQUID",
+      "confidence": "VERY_HIGH"
+    },
+    "f87r": {
+      "equipment_type": "STORAGE_JARS_AND_MATERIALS",
+      "description": "Striped storage jars with plant materials",
+      "visible_elements": [
+        "cylindrical striped jars (left side)",
+        "root/plant materials (top and right)",
+        "large plant with roots (bottom)"
+      ],
+      "liquid_indicators": [
+        "layered/striped jars (possibly showing liquid levels)",
+        "storage vessels (for infusions/tinctures)"
+      ],
+      "heat_indicators": [],
+      "preparation_class": "LIQUID",
+      "confidence": "MEDIUM",
+      "notes": "Jars likely store liquid preparations; no heat visible"
+    }
+  },
+  "annotation_counts": {
+    "f75v_est": {
+      "source_id": "f75v",
+      "al_count": 32,
+      "ar_count": 20,
+      "expected_ratio_legacy": ">1.5",
+      "join_policy": "Exact source ID; no recto/verso or panel substitution."
+    },
+    "f79v_est": {
+      "source_id": "f79v",
+      "al_count": 10,
+      "ar_count": 21,
+      "expected_ratio_legacy": ">1.5",
+      "join_policy": "Exact source ID; no recto/verso or panel substitution."
+    },
+    "f80v_est": {
+      "source_id": "f80v",
+      "al_count": 35,
+      "ar_count": 16,
+      "expected_ratio_legacy": ">1.5",
+      "join_policy": "Exact source ID; no recto/verso or panel substitution."
+    },
+    "f81v_est": {
+      "source_id": "f81v",
+      "al_count": 22,
+      "ar_count": 12,
+      "expected_ratio_legacy": ">1.5",
+      "join_policy": "Exact source ID; no recto/verso or panel substitution."
+    },
+    "f87r": {
+      "source_id": "f87r",
+      "al_count": 10,
+      "ar_count": 3,
+      "expected_ratio_legacy": ">1.2",
+      "join_policy": "Exact source ID; no recto/verso or panel substitution."
+    }
+  },
+  "input_sha256": {
+    "validation/phase5_pharma.py": "8714504e770aa67fca5d99322acae5b070b5e2f29605818e6450c3e0d1319c38",
+    "validation/zfd_loader.py": "739ab49e82939a4627a82149496ac93e7854728dcb4bdd48737d828bda932d33",
+    "02_Transcriptions/LSI_ivtff_0d.txt": "3f3f2af18cde10efe75c582f49b07b651c3397022fcbfa5854fecc424c121afa"
+  }
+}

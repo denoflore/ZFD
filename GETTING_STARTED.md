@@ -1,230 +1,50 @@
-# Getting Started with the Zuger Functional Decipherment
+# Getting started with ZFD
 
-## How to Read the Voynich Manuscript in 10 Minutes
+The quickest useful entry point is an inspectable folio reader. It shows exactly how the candidate reading was produced and which source characters remain unmatched.
 
-This guide will teach you to decode Voynichese yourself. No special tools required.
+## 1. Set up the environment
 
----
+Clone the repository and follow the platform-specific environment setup in [README](README.md#clean-windows-setup). Run the commands below from the repository root with that environment's Python interpreter.
 
-## Step 1: Understand the Structure
+## 2. Open a candidate reading
 
-Every Voynich word follows this pattern:
-
-```
-[OPERATOR] + [STEM] + [SUFFIX]
+```bash
+python zfd_decoder/main.py f88r --out /tmp/zfd-reader
 ```
 
-- **Operator** (optional): Word-initial, tells you what kind of action
-- **Stem**: The core meaning (ingredient, object, concept)
-- **Suffix**: Grammatical ending (plural, state, etc.)
+Open the generated `f88r_reader.html`. On Windows, replace `/tmp/zfd-reader` with a writable local output directory. JSON, CSV and Markdown exports accompany the HTML.
 
----
+The reader aligns the labelled Yale scan, inherited EVA source, ZFD forms, proposed Croatian reading and English glosses. Select a token to inspect its lexicon row, match type and parser operations. Unmatched pieces remain visible in brackets.
 
-## Step 2: Learn the Operators (5 minutes)
+## 3. Understand which model you are viewing
 
-| EVA | Croatian | Meaning | Think of it as... |
-|-----|----------|---------|-------------------|
-| qo- / ko- | ko- | "which/quantity" | "the amount of..." |
-| ch- | h- | "combine/cook" | "cook the..." |
-| sh- / š- | š- | "soak/with" | "soak the..." |
-| da- | da- | "dose/give" | "give/add..." |
-| ok- / ot- | ost-/otr- | "vessel" | "in a vessel..." |
+| Layer or program | What it does |
+|---|---|
+| Inherited EVA | Represents an existing reading of manuscript signs |
+| ZFD orthographic transcription | Applies the project's proposed character/cluster rules |
+| CSV reader | Generates token-level candidate readings with explicit match provenance |
+| Recipe decoder | Uses unified lexicon v3 and a separate score-based extraction |
+| Legacy Glagolitic renderer | Displays proposed letters using corrected Unicode identities |
+| Image-native pipeline | Registers and processes pixels; recognition and translation remain unresolved |
 
-**Example:**
-- `chol` = ch + ol = "combine" + "oil" = **"mix with oil"**
-- `shar` = sh + ar = "soak" + "water" = **"soak in water"**
+The proposed functional decomposition is `[operator] + [stem] + [suffix]`, with optional components and unresolved material. It is a model to test, not a statement that every manuscript word has already been parsed correctly. Consult the [character map](mapping/FINAL_CHARACTER_MAP_v1.md) before interpreting any expansion.
 
----
+## 4. Check the complete source inventory
 
-## Step 3: Learn the Gallows Expansions (2 minutes)
+The [current index](translations/RECIPE_CORPUS_INDEX.md) lists all 244 recipe source IDs. Some whole-page records overlap panel records, so 244 is not a count of independent manuscript pages. Preferred-LSI comparisons use a separately declared selection.
 
-The tall "gallows" characters are abbreviations for consonant clusters:
-
-| EVA | Expands to | Example |
-|-----|------------|---------|
-| k | st | qokeedy → ko-**st**-edi = **kost**edi (bone preparation) |
-| t | tr | otaiin → o-**tr**-ain = **otr**ain (vessel-treatment) |
-| f | pr | - | (less common) |
-| p | pl | - | (less common) |
-
-**The big one:** Gallows-k expands to -st-, producing valid Croatian clusters (100% phonotactic validity). Whether specific instances mean "kost" (bone) is under validation.
-
----
-
-## Step 4: Learn Common Stems (3 minutes)
-
-| Croatian | English | Frequency | Context |
-|----------|---------|-----------|---------|
-| the ok-/ost- pattern (which may include kost/bone) clusters significantly in pharmaceutical sections | pharmaceutical preparations |
-| ol | oil | 500+ | with vessels, cooking |
-| ar | water | 300+ | liquids, solutions |
-| dar | dose/gift | 280+ | measurements, additions |
-| sar/sal | salt | 80+ | mineral preparations |
-| mel | honey | 50+ | sweeteners, syrups |
-| flor | flower | 40+ | botanical sections |
-| ros | rose | 35+ | rose water, perfumes |
-
----
-
-## Step 5: Learn the Suffixes
-
-| Suffix | Type | Meaning |
-|--------|------|---------|
-| -edi | Active | "process of..." (being prepared) |
-| -ei | State | "in the state of..." (prepared) |
-| -ain | Plural/Collection | multiple items |
-| -al | Container | vessel/container context |
-| -ol | Oil-related | liquid/oil context |
-| -i / -y | Adjectival | descriptive ending |
-
----
-
-## Step 6: Practice Decoding
-
-### Example 1: `qokeedy` (appears 301 times)
-```
-qo + k + ee + dy
-↓    ↓    ↓    ↓
-ko + st + e + di
-= kostedi
-= kost (bone) + -edi (preparation)
-= "bone preparation"
+```bash
+python 06_Pipelines/regenerate_corpus.py --check
+python validation/compiler_audit/audit_current_corpus.py --output /tmp/zfd-recipe-audit.json
+python validation/folio_reader/audit_reader.py --output /tmp/zfd-reader-audit.json
 ```
 
-### Example 2: `chedy` (appears 490 times)
-```
-ch + e + dy
-↓    ↓   ↓
-h + ed + i
-= hedi
-= h- (cook/process) + ed (root/base) + -i (state)
-= "processed/cooked root"
-```
+The recipe check regenerates the committed outputs and rejects differences. Software agreement does not adjudicate the candidate translation.
 
-### Example 3: `shol` (appears 174 times)
-```
-sh + ol
-↓    ↓
-š + ol
-= šol
-= š- (soak) + ol (oil)
-= "oil infusion" or "soaked in oil"
-```
+## 5. Evaluate the Croatian case
 
-### Example 4: `daiin` (appears 751 times - most frequent!)
-```
-da + iin
-↓    ↓
-da + in
-= dain
-= da- (dose/give) + -in (noun ending)
-= "a dose" or "portion"
-```
+Start with the [Croatian evidence dossier](validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md), [dated medical comparanda](docs/CROATIAN_MEDICAL_COMPARANDA.md) and [29 November audit](validation/evidence_audit/REPORT.md). They distinguish external historical evidence, reproducible model behaviour and language-specific tests.
 
----
+The previous ten-minute tutorial assigned meanings and frequencies that do not match the current parsers. It is preserved in [history](https://github.com/denoflore/ZFD/blob/d69d806ea50a4c164c2597b5d4a6ccf22a0c5a5f/GETTING_STARTED.md); use actual exported token records for worked examples.
 
-## Step 7: Try a Full Line
-
-From folio f88r (pharmaceutical section):
-
-**EVA:** `qokeedy dal chol ar shedy`
-
-**Decode:**
-- qokeedy → kostedi → "bone preparation"
-- dal → dal → "of/from" (partitive)
-- chol → hol → "combined oil"
-- ar → ar → "water"
-- shedy → šedi → "soaked root"
-
-**Reading:** "Bone preparation, of combined oil, water, soaked root"
-
-**Plain English:** "Prepare bone [powder] with oil and water [solution], [add] soaked root"
-
----
-
-## Quick Reference Card
-
-### Operators
-| EVA | → | Croatian | Meaning |
-|-----|---|----------|---------|
-| qo/ko | → | ko | quantity |
-| ch | → | h | combine |
-| sh | → | š | soak |
-| da | → | da | dose |
-| ok/ot | → | ost/otr | vessel |
-
-### Gallows
-| EVA | → | Expansion |
-|-----|---|-----------|
-| k | → | st |
-| t | → | tr |
-
-### Top 10 Stems
-| Croatian | English |
-|----------|---------|
-| kost | bone |
-| ol | oil |
-| ar | water |
-| dar | dose |
-| ed | root |
-| sal | salt |
-| mel | honey |
-| flor | flower |
-| ros | rose |
-| vin | wine |
-
----
-
-## Verify It Yourself
-
-1. Pick any folio from the manuscript
-2. Find a word starting with `qok-`
-3. Expand the gallows: k → st
-4. You'll get `kost-` (bone)
-5. Check if it's in a pharmaceutical context
-
-This works on every folio. That's how we know it's real.
-
----
-
-## Common Patterns
-
-| Pattern | Meaning | Example |
-|---------|---------|---------|
-| kost + suffix | bone preparation | kostedi, kostain, kostal |
-| h + stem | cook/combine | hedi, hol, har |
-| š + stem | soak/infuse | šedi, šol, šar |
-| da + suffix | dose/portion | dain, dal, dar |
-| stem + ol | with oil | chol, šol, dal |
-| stem + ar | with water | char, šar, dar |
-| stem + ain | plural/batch | kostain, dain, šain |
-
----
-
-## Next Steps
-
-1. **Read the paper:** `papers/ZFD_PAPER_DRAFT_v1.pdf`
-2. **See the full translation:** `papers/voynich_croatian_complete.pdf`
-3. **Check the lexicon:** `08_Final_Proofs/Master_Key/Herbal_Lexicon_v3_6.csv`
-4. **Run the analysis:** `python 06_Pipelines/coverage_v36b.py`
-
----
-
-## FAQ
-
-**Q: Why Croatian?**
-A: The manuscript was created in the Republic of Ragusa (modern Dubrovnik), a Croatian-speaking trading city with established Glagolitic literacy and pharmaceutical trade.
-
-**Q: Why wasn't this found before?**
-A: Western scholars only compared to Latin scripts. Nobody checked Croatian Glagolitic manuscripts.
-
-**Q: How confident are you?**
-A: 92.1% of tokens contain known morphemes (3.6x above the 25.3% random baseline). Native speaker validation confirms key vocabulary. Statistical profile matches medieval pharmaceutical texts.
-
-**Q: Can I verify this myself?**
-A: Yes. Apply the key to any folio. If "kost" (bone) appears in pharmaceutical contexts and "flor" (flower) in botanical contexts, the mapping is correct.
-
----
-
-*Document version 1.0 | February 2026*
-*Christopher G. Zuger | github.com/denoflore/ZFD*
+[Full reader guide](zfd_decoder/README.md) · [Research overview](RESEARCH_OVERVIEW.md) · [Statistics](STATISTICS.md) · [FAQ](FAQ.md)

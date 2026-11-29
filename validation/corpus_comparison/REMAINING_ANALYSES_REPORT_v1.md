@@ -1,4 +1,9 @@
 # Remaining Analyses Report v1
+
+> [!IMPORTANT]
+> **Current corrigendum, 29 November 2026.** Historical exploratory analyses. Absence of Italian loanwords also occurs in the supplied sixteenth-century comparator, so it cannot establish a pre-1450 cutoff. Jat requires etymologically diagnostic words, not a global y-to-i replacement. V27 ingredient totals and rare aloe/rose attestations fail the current source check; analogous statutory totals have not yet received that contextual audit. The original analyses remain below for inspection, not as current confirmation.
+>
+> [Current evidence audit](../evidence_audit/REPORT.md). The original historical text follows.
 ## Temporal Features, Extended Jat Audit, Pharmaceutical Extraction, Register JSD
 
 **Date:** 2026-02-04

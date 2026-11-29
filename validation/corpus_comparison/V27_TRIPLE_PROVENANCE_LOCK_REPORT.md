@@ -1,7 +1,45 @@
-# V27 Triple Provenance Lock
+# V27 commodity study: current correction and historical report
 
 > [!WARNING]
-> Legacy inherited transcription hypothesis. Image native OCR, translation, and provenance remain unconfirmed.
+> **29 November 2026 correction: the provenance-lock conclusion and commodity
+> confirmation totals are withdrawn.** The source audit found OCR false
+> positives, overlapping substring searches and unscreened contexts. The
+> February report below is preserved as research history, not current evidence
+> of manuscript origin or independently confirmed translation.
+
+## Current correction
+
+The [reproducible V27 source audit](../evidence_audit/V27_SOURCE_AUDIT.md)
+checks the exact cited OCR against scanned pages. Its single `aloe` hit is
+inside OCR `galoe`, printed **galee** (galley work), on p. 46. Its two `rosa`
+hits are a corrupted **Çereva** personal name on p. 14 and **gross.** monetary
+wording on p. 19. They establish neither aloe nor rose.
+
+The salt total **523** is the sum of nested `sal`/`sale`/`salis` substring
+searches and includes salaries and unrelated words. The silver total **28**
+also double-counts nested matches. The purported **72** honey hits include
+`melius`, `meliorem` and names; all six `uncia` hits occur inside unrelated
+words. The full audit records additional wax, wine, weight, place-name and
+direction-word problems, source hashes and exact contexts.
+
+Consequently, the **11 triple matches**, **39 confirmations**, **32/34 rate**,
+rare-material “locks” and claims of statistically impossible coincidence must
+not be cited as current results. The pharmacy inventory was compiled by the
+project, not supplied as a dated archival ingredient register. A decoder's
+lexicon entries are also not equivalent to emitted manuscript readings.
+The later [recipe audit](../compiler_audit/COMPILER_AUDIT_2026-11-23.md) gives
+the actual output counts, including zero emissions for several claimed matches.
+
+Useful primary records remain: physician recruitment on **p. 4**,
+**Francisci speciarii** on **p. 328**, and **Paulucius speciarius** on **p. 332**.
+These establish a relevant medical setting. They do not identify MS 408,
+its language, its pharmacy or its geographical origin. The source audit links
+the scans and separates verified references from unsupported aggregate claims.
+
+## Historical report: 6–7 February 2026, superseded
+
+**Original title:** V27 Triple Provenance Lock. The historical body below retains
+its original figures and assertions so that the correction remains traceable.
 
 <!-- zfd-evidence-status
 evidence_status: legacy_eva_derived_hypothesis

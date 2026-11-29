@@ -50,8 +50,10 @@
       <!-- Text content -->
       <div class="text-content">
         <section class="interlinear-section">
-          <h2>Interlinear Decode</h2>
-          <p class="text-muted">4-layer format: Voynichese (EVA) > Croatian > Expanded > English</p>
+          <h2>Candidate Interlinear Reading</h2>
+          <p class="text-muted">Model layers: inherited EVA > proposed Croatian > expansion > English gloss.
+            Letter assignments and meanings remain unadjudicated. See the
+            <a href="https://github.com/denoflore/ZFD/blob/main/validation/evidence_audit/REPORT.md">current evidence audit</a>.</p>
           <div class="interlinear-block">
   <div class="line"><span class="label eva">EVA:</span> otaim dam alam</div>
   <div class="line"><span class="label cro">CRO:</span> otaim dam alam</div>
@@ -64,16 +66,18 @@
 
     <!-- Ingredients -->
     <section class="info-panel">
-      <h3>Ingredients Identified</h3>
+      <h3>Candidate Ingredients</h3>
+      <p class="text-muted">Glosses and status labels are inherited from the model's lexicon.
+        A label such as “confirmed” is not independent manuscript validation.</p>
       <table class="data-table">
-        <thead><tr><th>Stem</th><th>English</th><th>Latin</th><th>Category</th><th>Count</th><th>Status</th></tr></thead>
+        <thead><tr><th>Stem</th><th>English gloss</th><th>Latin gloss</th><th>Category</th><th>Count</th><th>Lexicon label</th></tr></thead>
         <tbody><tr><td><strong>al</strong></td><td>liquid/water (vessel context)</td><td><em>aqua</em></td><td>liquid</td><td class="num">1</td><td><span class="tag tag-confirmed">CONFIRMED</span></td></tr>
 </tbody></table>
     </section>
 
     <!-- Preparation Methods -->
     <section class="info-panel">
-      <h3>Preparation Methods</h3>
+      <h3>Proposed Preparation Methods</h3>
       <p class="text-muted">No preparation methods identified.</p>
     </section>
 
@@ -81,7 +85,7 @@
 
     <!-- Glagolitic Transcription -->
     <section class="info-panel glagolitic-section">
-  <h3>Glagolitic Transcription (5-Layer)</h3>
+  <h3>Candidate Glagolitic Rendering (5-Layer)</h3>
   <div class="view-toggle">
     <button class="active" data-view="glagolitic">5-Layer View</button>
     <button data-view="eva">EVA Only</button>
@@ -104,7 +108,7 @@
       <span class="layer-content">ⰑⰕⰰⰹⰏ ⰄⰀⰏ ⰀⰎⰀⰏ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">otaim dam alam</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -122,8 +126,9 @@
 
     <!-- SOP Chain -->
     <section class="info-panel">
-      <h3>SOP Chain (Related Folios)</h3>
-      <p class="text-muted mb-md">Folios sharing ingredients with F65R:</p>
+      <h3>Related Folios by Shared Stems</h3>
+      <p class="text-muted mb-md">Source records sharing candidate ingredient stems with F65R:</p>
+      <p class="text-muted">Shared stems measure overlap; they do not establish procedural order.</p>
       <div class="sop-chain">
         <a href="f111v.html" class="sop-link related">F111V (al)</a>
 <a href="f107r.html" class="sop-link related">F107R (al)</a>

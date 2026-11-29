@@ -1,7 +1,37 @@
 # V27 Ingredient Cross-Match Analysis
 
 > [!WARNING]
-> Legacy inherited transcription hypothesis. Image native OCR, translation, and provenance remain unconfirmed.
+> **29 November 2026 correction: the ingredient confirmation totals and
+> “triple provenance lock” are withdrawn.** This page preserves a superseded
+> February analysis. Use the [V27 source audit](../evidence_audit/V27_SOURCE_AUDIT.md)
+> for inspected source contexts and reproducible diagnostics.
+
+## Current correction
+
+The exact cited V27 OCR contains one `aloe` substring in **galoe**, which the
+scan reads **galee**, referring to galley work, p. 46. The two `rosa` substrings
+are a **Çereva** personal-name OCR error, p. 14, and monetary **gross.**, p. 19.
+Neither is a commodity attestation. The salt total **523** and silver total
+**28** add overlapping searches; the **72** `mel` substrings include unrelated
+words and names. These are substantive failures of the claimed screening.
+
+The historical **11 + 26 + 2 = 39** categories do not establish a verified
+34-ingredient sample or the stated **32/34** confirmation rate. The monograph
+is a research synthesis rather than a dated archival inventory; lexicon
+membership does not demonstrate an emitted reading. Current emissions are
+documented in the [November recipe audit](../compiler_audit/COMPILER_AUDIT_2026-11-23.md).
+The absence of a term from a selected lexicon cannot establish a pre-1450 date,
+and common medicinal ingredients do not by themselves identify a particular port.
+
+The [current source audit](../evidence_audit/V27_SOURCE_AUDIT.md) preserves
+positive, page-verified apothecary and physician records. The geographic and
+institutional attribution remains an open hypothesis; no provenance lock is
+established by the analysis below.
+
+## Historical analysis: 6 February 2026, superseded
+
+The body below retains its original counts and assertions as the record being
+corrected, not as current confirmation results.
 
 <!-- zfd-evidence-status
 evidence_status: legacy_eva_derived_hypothesis

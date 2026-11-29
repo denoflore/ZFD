@@ -1,4 +1,9 @@
 # 15th Century Croatian Proof Kit v1
+
+> [!IMPORTANT]
+> **Current corrigendum, 29 November 2026.** Historical proposed proof kit. The six nested language, region, genre and dating claims below have not each passed independent tests. Old corpus counts and suffix analyses cannot be carried into the corrected source selection. The current seven-dictionary comparison establishes no Croatian advantage; the current Croatian evidence dossier separates verifiable historical context from model assignments.
+>
+> [Current evidence audit](../evidence_audit/REPORT.md). The original historical text follows.
 ## Ragusan Pharmaceutical Register Identification
 
 **Target Claim:** The ZFD decoded layer behaves like early 15th century Ragusan Croatian in a pharmaceutical register.

@@ -4,10 +4,10 @@ Voynich Digital Edition - Data Pipeline
 Phase 1: Transform ZFD repository data into structured JSON for the edition.
 
 This script parses:
-- Recipe files (201 folios) -> folio_metadata.json
+- Current recipe files (244 source identifiers) -> folio_metadata.json
 - FOLIO_INDEX.md -> section_data.json
-- RECIPE_INDEX.md -> ingredient_index.json
-- Ingredient overlaps -> sop_graph.json
+- Complete canonical-source stem emissions -> ingredient_index.json
+- Candidate-stem overlaps -> sop_graph.json (similarity, not procedural order)
 """
 
 import json
@@ -432,10 +432,9 @@ def render_recipe_corpus_index(summary, source_ids):
 
 def build_sop_graph(folio_data: List[Dict[str, Any]]) -> Dict[str, Any]:
     """
-    Build the SOP dependency graph based on ingredient overlaps.
+    Build the historical SOP-named graph from candidate-stem overlaps.
 
-    This creates edges between folios that share ingredients,
-    weighted by the number of shared ingredients and their frequencies.
+    Edges record shared candidate stems and frequencies, not procedural order.
     """
     graph = {
         "nodes": [],
@@ -476,7 +475,7 @@ def build_sop_graph(folio_data: List[Dict[str, Any]]) -> Dict[str, Any]:
                 graph["edges"].append({
                     "source": fid1,
                     "target": fid2,
-                    "shared_ingredients": list(shared),
+                    "shared_ingredients": sorted(shared),
                     "overlap_count": len(shared),
                     "jaccard_similarity": round(jaccard, 3),
                     "frequency_score": freq1 + freq2
@@ -590,7 +589,7 @@ def main():
     print(f"  Saved: {corpus_index}")
 
     # Step 4: Build SOP graph
-    print("\n[4/5] Building SOP dependency graph...")
+    print("\n[4/5] Building candidate-stem overlap graph...")
     sop_graph = build_sop_graph(folio_data)
 
     sop_output = OUTPUT_DIR / "sop_graph.json"

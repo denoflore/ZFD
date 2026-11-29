@@ -1,126 +1,138 @@
 {
   "metadata": {
     "name": "Glagolitic Alphabet Reference",
-    "variant": "Angular (Croatian)",
-    "purpose": "OCR and EVA mapping for Voynich comparison",
-    "version": "1.0",
-    "date": "2026-02-03"
+    "variant": "Project subset of Glagolitic Unicode letters",
+    "purpose": "Candidate EVA rendering and comparison; not image recognition",
+    "version": "1.1",
+    "date": "2026-11-29",
+    "unicode_source": "https://www.unicode.org/charts/PDF/U2C00.pdf",
+    "reading_status": "EVA correspondences and phonetic/display values remain project hypotheses"
   },
   "characters": {
     "Ⰰ": {
       "unicode": "U+2C00",
-      "codepoint": 11264,
       "name": "Az",
       "sound": "/a/",
       "ipa": "a",
       "eva": "a",
       "croatian": "a",
       "type": "vowel",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER AZU",
+      "codepoint": 11264
     },
     "Ⰵ": {
       "unicode": "U+2C05",
-      "codepoint": 11269,
       "name": "Est",
       "sound": "/e/",
       "ipa": "e",
       "eva": "e",
       "croatian": "e",
       "type": "vowel",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER YESTU",
+      "codepoint": 11269
     },
     "Ⰹ": {
       "unicode": "U+2C09",
-      "codepoint": 11273,
       "name": "Izhe",
       "sound": "/i/",
       "ipa": "i",
       "eva": "i",
       "croatian": "i",
       "type": "vowel",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER IZHE",
+      "codepoint": 11273
     },
     "Ⱁ": {
       "unicode": "U+2C11",
-      "codepoint": 11281,
       "name": "On",
       "sound": "/o/",
       "ipa": "o",
       "eva": "o",
       "croatian": "o",
       "type": "vowel",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER ONU",
+      "codepoint": 11281
     },
     "Ⱆ": {
       "unicode": "U+2C16",
-      "codepoint": 11286,
       "name": "Uk",
       "sound": "/u/",
       "ipa": "u",
       "eva": null,
       "croatian": "u",
       "type": "vowel",
-      "frequency": "medium"
+      "frequency": "medium",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER UKU",
+      "codepoint": 11286
+    },
+    "Ⱑ": {
+      "unicode": "U+2C21",
+      "name": "Yat",
+      "sound": "historically variable",
+      "ipa": null,
+      "eva": null,
+      "croatian": "ě",
+      "type": "vowel",
+      "frequency": "medium",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER YATI",
+      "note": "Conventional transliteration only; no dialectal reflex inferred.",
+      "codepoint": 11297
     },
     "Ⱏ": {
       "unicode": "U+2C1F",
-      "codepoint": 11295,
-      "name": "Yat",
-      "sound": "/ja/",
-      "ipa": "ja",
-      "eva": null,
-      "croatian": "ja/je",
-      "type": "vowel",
-      "frequency": "medium"
-    },
-    "Ⱍ": {
-      "unicode": "U+2C1D",
-      "codepoint": 11293,
       "name": "Yer",
-      "sound": "/ɨ/",
-      "ipa": "ɨ",
+      "sound": "reduced vowel; historical value unresolved here",
+      "ipa": null,
       "eva": "y",
       "croatian": "i",
       "type": "vowel",
       "frequency": "high",
-      "note": "Reduced vowel, often written as y in EVA"
+      "note": "Project EVA y candidate; the display i is a model convention, not a measured phoneme.",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER YERU",
+      "codepoint": 11295
     },
     "Ⰱ": {
       "unicode": "U+2C01",
-      "codepoint": 11265,
       "name": "Buky",
       "sound": "/b/",
       "ipa": "b",
       "eva": null,
       "croatian": "b",
       "type": "consonant",
-      "frequency": "medium"
+      "frequency": "medium",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER BUKY",
+      "codepoint": 11265
     },
     "Ⰳ": {
       "unicode": "U+2C03",
-      "codepoint": 11267,
       "name": "Glagoli",
       "sound": "/g/",
       "ipa": "g",
       "eva": "g",
       "croatian": "g",
       "type": "consonant",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER GLAGOLI",
+      "codepoint": 11267
     },
     "Ⰴ": {
       "unicode": "U+2C04",
-      "codepoint": 11268,
       "name": "Dobro",
       "sound": "/d/",
       "ipa": "d",
       "eva": "d",
       "croatian": "d",
       "type": "consonant",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER DOBRO",
+      "codepoint": 11268
     },
-    "Ⰼ": {
-      "unicode": "U+2C0C",
-      "codepoint": 11276,
+    "Ⰽ": {
+      "unicode": "U+2C0D",
       "name": "Kako",
       "sound": "/k/",
       "ipa": "k",
@@ -128,11 +140,12 @@
       "croatian": "k",
       "type": "consonant",
       "frequency": "high",
-      "note": "Gallows character in EVA"
+      "note": "Gallows character in EVA",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER KAKO",
+      "codepoint": 11277
     },
     "Ⱂ": {
       "unicode": "U+2C12",
-      "codepoint": 11282,
       "name": "Pokoj",
       "sound": "/p/",
       "ipa": "p",
@@ -140,11 +153,12 @@
       "croatian": "p",
       "type": "consonant",
       "frequency": "medium",
-      "note": "Gallows character in EVA"
+      "note": "Gallows character in EVA",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER POKOJI",
+      "codepoint": 11282
     },
     "Ⱅ": {
       "unicode": "U+2C15",
-      "codepoint": 11285,
       "name": "Tvrdo",
       "sound": "/t/",
       "ipa": "t",
@@ -152,55 +166,60 @@
       "croatian": "t",
       "type": "consonant",
       "frequency": "high",
-      "note": "Gallows character in EVA"
+      "note": "Gallows character in EVA",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER TVRIDO",
+      "codepoint": 11285
     },
     "Ⰲ": {
       "unicode": "U+2C02",
-      "codepoint": 11266,
       "name": "Vede",
       "sound": "/v/",
       "ipa": "v",
       "eva": null,
       "croatian": "v",
       "type": "consonant",
-      "frequency": "medium"
+      "frequency": "medium",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER VEDE",
+      "codepoint": 11266
     },
     "Ⰶ": {
       "unicode": "U+2C06",
-      "codepoint": 11270,
       "name": "Zhivete",
       "sound": "/ʒ/",
       "ipa": "ʒ",
       "eva": null,
       "croatian": "ž",
       "type": "consonant",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER ZHIVETE",
+      "codepoint": 11270
     },
     "Ⰸ": {
       "unicode": "U+2C08",
-      "codepoint": 11272,
       "name": "Zemlja",
       "sound": "/z/",
       "ipa": "z",
       "eva": null,
       "croatian": "z",
       "type": "consonant",
-      "frequency": "medium"
+      "frequency": "medium",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER ZEMLJA",
+      "codepoint": 11272
     },
     "Ⱄ": {
       "unicode": "U+2C14",
-      "codepoint": 11284,
       "name": "Slovo",
       "sound": "/s/",
       "ipa": "s",
       "eva": "s",
       "croatian": "s",
       "type": "consonant",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER SLOVO",
+      "codepoint": 11284
     },
     "Ⱇ": {
       "unicode": "U+2C17",
-      "codepoint": 11287,
       "name": "Frt",
       "sound": "/f/",
       "ipa": "f",
@@ -208,11 +227,12 @@
       "croatian": "f",
       "type": "consonant",
       "frequency": "low",
-      "note": "Gallows character in EVA"
+      "note": "Gallows character in EVA",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER FRITU",
+      "codepoint": 11287
     },
     "Ⱈ": {
       "unicode": "U+2C18",
-      "codepoint": 11288,
       "name": "Xer",
       "sound": "/x/",
       "ipa": "x",
@@ -220,11 +240,12 @@
       "croatian": "h",
       "type": "consonant",
       "frequency": "medium",
-      "note": "Maps to EVA ch- prefix"
+      "note": "Maps to EVA ch- prefix",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER HERU",
+      "codepoint": 11288
     },
-    "Ⱊ": {
-      "unicode": "U+2C1A",
-      "codepoint": 11290,
+    "Ⱎ": {
+      "unicode": "U+2C1E",
       "name": "Sha",
       "sound": "/ʃ/",
       "ipa": "ʃ",
@@ -232,151 +253,156 @@
       "croatian": "š",
       "type": "consonant",
       "frequency": "medium",
-      "note": "Maps to EVA sh- prefix"
+      "note": "Maps to EVA sh- prefix",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER SHA",
+      "codepoint": 11294
     },
     "Ⰷ": {
       "unicode": "U+2C07",
-      "codepoint": 11271,
       "name": "Dzelo",
       "sound": "/dz/",
       "ipa": "dz",
       "eva": null,
       "croatian": "dz",
       "type": "consonant",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER DZELO",
+      "codepoint": 11271
     },
-    "Ⱉ": {
-      "unicode": "U+2C19",
-      "codepoint": 11289,
+    "Ⱌ": {
+      "unicode": "U+2C1C",
       "name": "Tsi",
       "sound": "/ts/",
       "ipa": "ts",
       "eva": "c",
       "croatian": "c",
       "type": "consonant",
-      "frequency": "medium"
+      "frequency": "medium",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER TSI",
+      "codepoint": 11292
     },
-    "Ⱋ": {
-      "unicode": "U+2C1B",
-      "codepoint": 11291,
+    "Ⱍ": {
+      "unicode": "U+2C1D",
       "name": "Chrv",
       "sound": "/tʃ/",
       "ipa": "tʃ",
       "eva": null,
       "croatian": "č",
       "type": "consonant",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER CHRIVI",
+      "codepoint": 11293
     },
-    "Ⱌ": {
-      "unicode": "U+2C1C",
-      "codepoint": 11292,
+    "Ⱋ": {
+      "unicode": "U+2C1B",
       "name": "Shta",
       "sound": "/ʃt/",
       "ipa": "ʃt",
       "eva": null,
       "croatian": "št",
       "type": "consonant",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER SHTA",
+      "codepoint": 11291
     },
-    "Ⰽ": {
-      "unicode": "U+2C0D",
-      "codepoint": 11277,
+    "Ⰾ": {
+      "unicode": "U+2C0E",
       "name": "Ljudie",
       "sound": "/l/",
       "ipa": "l",
       "eva": "l",
       "croatian": "l",
       "type": "consonant",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER LJUDIJE",
+      "codepoint": 11278
     },
-    "Ⰾ": {
-      "unicode": "U+2C0E",
-      "codepoint": 11278,
+    "Ⰿ": {
+      "unicode": "U+2C0F",
       "name": "Myslete",
       "sound": "/m/",
       "ipa": "m",
       "eva": "m",
       "croatian": "m",
       "type": "consonant",
-      "frequency": "medium"
+      "frequency": "medium",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER MYSLITE",
+      "codepoint": 11279
     },
-    "Ⰿ": {
-      "unicode": "U+2C0F",
-      "codepoint": 11279,
+    "Ⱀ": {
+      "unicode": "U+2C10",
       "name": "Nash",
       "sound": "/n/",
       "ipa": "n",
       "eva": "n",
       "croatian": "n",
       "type": "consonant",
-      "frequency": "high"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER NASHI",
+      "codepoint": 11280
     },
     "Ⱃ": {
       "unicode": "U+2C13",
-      "codepoint": 11283,
       "name": "Rtsi",
       "sound": "/r/",
       "ipa": "r",
       "eva": "r",
       "croatian": "r",
       "type": "consonant",
-      "frequency": "high"
-    },
-    "Ⰺ": {
-      "unicode": "U+2C0A",
-      "codepoint": 11274,
-      "name": "I",
-      "sound": "/i/",
-      "ipa": "i",
-      "eva": "i",
-      "croatian": "i",
-      "type": "vowel",
-      "frequency": "medium",
-      "note": "Variant of Izhe"
+      "frequency": "high",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER RITSI",
+      "codepoint": 11283
     },
     "Ⰻ": {
       "unicode": "U+2C0B",
-      "codepoint": 11275,
+      "name": "I",
+      "sound": "/i/",
+      "ipa": "i",
+      "eva": null,
+      "croatian": "i",
+      "type": "vowel",
+      "frequency": "medium",
+      "note": "Reference letter only; no separate EVA assignment selected.",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER I",
+      "codepoint": 11275
+    },
+    "Ⰼ": {
+      "unicode": "U+2C0C",
       "name": "Djerv",
-      "sound": "/dʒ/",
-      "ipa": "dʒ",
+      "sound": "historically variable",
+      "ipa": null,
       "eva": null,
       "croatian": "đ",
       "type": "consonant",
-      "frequency": "low"
-    },
-    "Ⱎ": {
-      "unicode": "U+2C1E",
-      "codepoint": 11294,
-      "name": "Yeri",
-      "sound": "/ɨ/",
-      "ipa": "ɨ",
-      "eva": "y",
-      "croatian": "i",
-      "type": "vowel",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER DJERVI",
+      "note": "Reference letter; đ is a project display convention, not a dated phonetic identification.",
+      "codepoint": 11276
     },
     "Ⱐ": {
       "unicode": "U+2C20",
-      "codepoint": 11296,
-      "name": "Yo",
-      "sound": "/jo/",
-      "ipa": "jo",
+      "name": "Yeri",
+      "sound": "/ɨ/",
+      "ipa": "ɨ",
       "eva": null,
-      "croatian": "jo",
+      "croatian": "i",
       "type": "vowel",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER YERI",
+      "note": "Reference letter only; no separate EVA assignment selected.",
+      "codepoint": 11296
     },
-    "Ⱑ": {
-      "unicode": "U+2C21",
-      "codepoint": 11297,
+    "Ⱓ": {
+      "unicode": "U+2C23",
       "name": "Yu",
       "sound": "/ju/",
       "ipa": "ju",
       "eva": null,
       "croatian": "ju",
       "type": "vowel",
-      "frequency": "low"
+      "frequency": "low",
+      "unicode_name": "GLAGOLITIC CAPITAL LETTER YU",
+      "codepoint": 11299
     }
   },
   "eva_mapping": {
@@ -384,25 +410,25 @@
     "e": "Ⰵ",
     "i": "Ⰹ",
     "o": "Ⱁ",
-    "y": "Ⱍ",
+    "y": "Ⱏ",
     "g": "Ⰳ",
     "d": "Ⰴ",
-    "k": "Ⰼ",
+    "k": "Ⰽ",
     "p": "Ⱂ",
     "t": "Ⱅ",
     "s": "Ⱄ",
     "f": "Ⱇ",
     "ch": "Ⱈ",
-    "sh": "Ⱊ",
-    "c": "Ⱉ",
-    "l": "Ⰽ",
-    "m": "Ⰾ",
-    "n": "Ⰿ",
+    "sh": "Ⱎ",
+    "c": "Ⱌ",
+    "l": "Ⰾ",
+    "m": "Ⰿ",
+    "n": "Ⱀ",
     "r": "Ⱃ"
   },
   "gallows_characters": {
     "k": {
-      "glagolitic": "Ⰼ",
+      "glagolitic": "Ⰽ",
       "name": "Kako",
       "note": "Commonly used gallows in Voynich"
     },
@@ -441,11 +467,11 @@
   },
   "statistics": {
     "total_characters": 32,
-    "vowels": 11,
-    "consonants": 21,
+    "vowels": 10,
+    "consonants": 22,
     "with_eva_mapping": 19,
-    "high_frequency": 11,
+    "high_frequency": 12,
     "medium_frequency": 11,
-    "low_frequency": 10
+    "low_frequency": 9
   }
 }

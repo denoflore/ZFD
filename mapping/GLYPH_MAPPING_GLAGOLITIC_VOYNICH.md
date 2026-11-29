@@ -4,6 +4,12 @@
 **Date:** February 1, 2026
 **Status:** PRELIMINARY - Requires validation
 
+> **Unicode correction, 29 November 2026:** Named Glagolitic letters and
+> codepoints below follow the [Unicode character chart](https://www.unicode.org/charts/PDF/U2C00.pdf).
+> EVA correspondences, sound assignments and confidence labels remain the
+> historical working hypotheses; a correct Unicode name does not validate
+> the corresponding manuscript reading.
+
 ---
 
 ## Overview
@@ -12,34 +18,34 @@ This document provides a preliminary mapping between Voynichese glyphs (EVA tran
 
 1. Behavioral paleographic analysis (positional, functional)
 2. Visual structural similarity 
-3. Known Glagolitic cursive abbreviation patterns
+3. Proposed comparisons with Glagolitic cursive abbreviation patterns
 4. Phonological plausibility for Croatian/Slavic substrate
 
 **CRITICAL CAVEAT:** These mappings are HYPOTHESES, not confirmed identifications. Each requires systematic validation against the corpus.
 
 ---
 
-## Tier 1: High-Confidence Mappings (Behavioral + Visual Alignment)
+## Tier 1: Historical Glyph Assignments
 
 ### 1.1 Gallows Characters → Glagolitic Tall Ascenders
 
 | EVA | Voynich Shape | Glagolitic Source | Sound | Confidence | Evidence |
 |-----|---------------|-------------------|-------|------------|----------|
-| k | Bench gallows (simple) | Ⰼ (Kako) cursive | /k/ | MEDIUM | Position-initial operator behavior |
-| t | Bench gallows (crossed) | Ⱅ (Tvrdo) cursive | /t/ | MEDIUM | Position-initial operator behavior |
+| k | Bench gallows (simple) | Ⰽ (Kako) cursive | /k/ | MEDIUM | Proposed shape correspondence |
+| t | Bench gallows (crossed) | Ⱅ (Tvrdo) cursive | /t/ | MEDIUM | Proposed shape correspondence |
 | f | Tall looped gallows | Ⱇ (Frьtъ) cursive | /f/ | LOW | Less common, structural match |
 | p | Tall plain gallows | Ⱂ (Pokoj) cursive | /p/ | LOW | Rare, needs validation |
 
-**Behavioral Note:** Gallows appear disproportionately at word-initial position in Voynichese, matching the "operator" function of prepositions and prefixes in Glagolitic texts.
+**Position correction:** In the historical [literal-character CSV](../analysis/positional_distribution.csv), `k`, `t`, `f` and `p` are predominantly medial: 89.88%, 85.31%, 72.71% and 65.50%, respectively. The former word-initial argument is withdrawn. These counts do not independently establish a grammatical function. All confidence labels in this document are uncalibrated historical model judgements.
 
 ### 1.2 Common Voynich Clusters → Glagolitic Consonant Clusters
 
 | EVA Cluster | Frequency | Proposed Glagolitic | Sound | Confidence |
 |-------------|-----------|---------------------|-------|------------|
 | ch- | Very high | Ⱈ (Xěrъ) | /x/ or /h/ | MEDIUM |
-| sh- | Very high | Ⱊ (Ša) | /ʃ/ | MEDIUM |
-| qo- | High | Ⰼ+Ⱁ ligature | /ko-/ | LOW |
-| cth- | Medium | Ⱉ (Cy) + Ⱅ (Tvrdo) | /ts/ + /t/ | LOW |
+| sh- | Very high | Ⱎ (Ša) | /ʃ/ | MEDIUM |
+| qo- | High | Ⰽ+Ⱁ ligature | /ko-/ | LOW |
+| cth- | Medium | Ⱌ (Cy) + Ⱅ (Tvrdo) | /ts/ + /t/ | LOW |
 
 ### 1.3 Vowel-Like Glyphs → Glagolitic Vowels
 
@@ -55,19 +61,19 @@ This document provides a preliminary mapping between Voynichese glyphs (EVA tran
 
 ## Tier 2: Morpheme-Based Mappings (From ZFD Analysis)
 
-These mappings derive from the morpheme system identified in prior ZFD work, now interpreted through Glagolitic phonology.
+These mappings preserve the morpheme assignments proposed in prior ZFD work. They are not independently identified words. This exploratory table differs from the executable legacy renderer, including its `cth` treatment; use the [implementation](../06_Pipelines/glagolitic_ocr/transliteration_engine.py) for actual output.
 
-### 2.1 Identified Prefixes (Operators)
+### 2.1 Proposed Prefixes (Operators)
 
 | ZFD Morpheme | Proposed Glagolitic | Croatian Parallel | Meaning/Function |
 |--------------|---------------------|-------------------|------------------|
 | qo- | ko- | Croatian "ko" (who) or prefix | Interrogative/relative |
-| ch- | h-/x- | Croatian "h" (into, for) | Directional/purposive |
-| sh- | š- | Croatian "š" (with) | Comitative |
-| da- | da- | Croatian "da" (that, to) | Subordinator/infinitive |
+| ch- | h-/x- | No dated Croatian function-word example supplied | Assigned directional/purposive meaning |
+| sh- | š- | Dialectal `š` = `s/sa`; medieval Ragusan use unestablished | Assigned comitative meaning |
+| da- | da- | Croatian `da`; exact grammar requires context | Assigned subordinator function |
 | o- | o- | Croatian "o" (about) | Topic marker |
 
-### 2.2 Identified Stems
+### 2.2 Proposed Stems
 
 | ZFD Morpheme | Proposed Glagolitic | Croatian Parallel | Possible Meaning |
 |--------------|---------------------|-------------------|------------------|
@@ -76,7 +82,7 @@ These mappings derive from the morpheme system identified in prior ZFD work, now
 | ol | -ol | Latin loan "-ol" | Oil/liquid (pharma) |
 | or | -or | Latin loan "-or" | Agent/substance |
 
-### 2.3 Identified Suffixes
+### 2.3 Proposed Suffixes
 
 | ZFD Morpheme | Proposed Glagolitic | Croatian Parallel | Function |
 |--------------|---------------------|-------------------|----------|
@@ -103,23 +109,23 @@ These mappings derive from the morpheme system identified in prior ZFD work, now
 | Ⰷ | U+2C07 | Dzělo | /dz/ | Unknown | Rare |
 | Ⰸ | U+2C08 | Zemlja | /z/ | Unknown | Possible 'z' variant |
 | Ⰹ | U+2C09 | Iže | /i/ | EVA 'i' | Tick mark |
-| Ⰺ | U+2C0A | I | /i/ | EVA 'ii' | Double tick |
-| Ⰻ | U+2C0B | Djervь | /ɟ/ | Unknown | Very rare |
-| Ⰼ | U+2C0C | Kako | /k/ | EVA 'k' gallows | HIGH confidence |
-| Ⰽ | U+2C0D | Ljudie | /l/ | EVA 'l' | Loop + stem |
-| Ⰾ | U+2C0E | Myslite | /m/ | Unknown | Tall form |
-| Ⰿ | U+2C0F | Našь | /n/ | EVA 'n' variant | Common |
-| Ⱀ | U+2C10 | Onъ | /o/ | EVA 'o' | Circle - CERTAIN |
-| Ⱁ | U+2C11 | Pokoj | /p/ | EVA 'p' gallows | Tall form |
-| Ⱂ | U+2C12 | Rьci | /r/ | EVA 'r' | Common stem |
-| Ⱃ | U+2C13 | Slovo | /s/ | EVA 's' | Descender |
-| Ⱄ | U+2C14 | Tvrdo | /t/ | EVA 't' gallows | HIGH confidence |
-| Ⱅ | U+2C15 | Ukъ | /u/ | EVA 'u' variant | May merge with 'o' |
-| Ⱆ | U+2C16 | Frьtъ | /f/ | EVA 'f' gallows | Looped tall |
-| Ⱇ | U+2C17 | Xěrъ | /x/ | EVA 'ch' | Aspirate cluster |
-| Ⱈ | U+2C18 | Cy | /ts/ | Unknown | Affricate |
-| Ⱉ | U+2C19 | Črьvь | /tʃ/ | EVA 'c' variant | Palatal |
-| Ⱊ | U+2C1A | Ša | /ʃ/ | EVA 'sh' | Sibilant cluster |
+| Ⰻ | U+2C0B | I | /i/ | EVA 'ii' | Double tick |
+| Ⰼ | U+2C0C | Djervь | /ɟ/ | Unknown | Very rare |
+| Ⰽ | U+2C0D | Kako | /k/ | EVA 'k' gallows | HIGH confidence |
+| Ⰾ | U+2C0E | Ljudie | /l/ | EVA 'l' | Loop + stem |
+| Ⰿ | U+2C0F | Myslite | /m/ | Unknown | Tall form |
+| Ⱀ | U+2C10 | Našь | /n/ | EVA 'n' variant | Common |
+| Ⱁ | U+2C11 | Onъ | /o/ | EVA 'o' | Circle - CERTAIN |
+| Ⱂ | U+2C12 | Pokoj | /p/ | EVA 'p' gallows | Tall form |
+| Ⱃ | U+2C13 | Rьci | /r/ | EVA 'r' | Common stem |
+| Ⱄ | U+2C14 | Slovo | /s/ | EVA 's' | Descender |
+| Ⱅ | U+2C15 | Tvrdo | /t/ | EVA 't' gallows | HIGH confidence |
+| Ⱆ | U+2C16 | Ukъ | /u/ | EVA 'u' variant | May merge with 'o' |
+| Ⱇ | U+2C17 | Frьtъ | /f/ | EVA 'f' gallows | Looped tall |
+| Ⱈ | U+2C18 | Xěrъ | /x/ | EVA 'ch' | Aspirate cluster |
+| Ⱌ | U+2C1C | Cy | /ts/ | Unknown | Affricate |
+| Ⱍ | U+2C1D | Črьvь | /tʃ/ | EVA 'c' variant | Palatal |
+| Ⱎ | U+2C1E | Ša | /ʃ/ | EVA 'sh' | Sibilant cluster |
 | Ⱋ | U+2C1B | Šta | /ʃt/ | Unknown | Cluster |
 
 ---

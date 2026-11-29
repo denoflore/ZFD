@@ -6,8 +6,8 @@ Converts EVA token sequences to five-layer interlinear output:
 1. EVA (input from IVTFF)
 2. Glagolitic Unicode
 3. Latin transliteration
-4. Croatian shorthand
-5. Expanded Croatian + English
+4. Proposed Croatian shorthand
+5. Proposed expansion with an English gloss
 
 Uses character_reference.py as foundation. Processes digraphs before singles.
 """
@@ -16,7 +16,7 @@ import re
 from typing import Dict, List, Optional, Tuple
 from dataclasses import dataclass
 
-# Import existing character reference (DO NOT MODIFY that file)
+# Shared character reference; Unicode identity is distinct from the EVA hypothesis.
 from character_reference import (
     GLAGOLITIC_ALPHABET,
     EVA_TO_GLAGOLITIC,
@@ -46,12 +46,12 @@ DIGRAPH_MAP = {
     # Compound gallows (3-char)
     'cth': 'ⰽⱅⱈ',   # k+t+h compound
     'cph': 'ⰽⱂⱈ',   # k+p+h compound
-    'ckh': 'ⰽⰼⱈ',   # k+k+h compound
+    'ckh': 'ⰽⰽⱈ',   # k+k+h compound
     'cfh': 'ⰽⱇⱈ',   # k+f+h compound
 
     # Standard digraphs (2-char)
     'ch': 'Ⱈ',      # U+2C18, Xer, /x/
-    'sh': 'Ⱊ',      # U+2C1A, Sha, /sh/
+    'sh': 'Ⱎ',      # U+2C1E, Sha, /sh/
     'ii': 'ⰹⰹ',     # doubled i
     'ee': 'ⰵⰵ',     # doubled e (rare)
     'ai': 'ⰰⰹ',     # a+i sequence
@@ -66,24 +66,26 @@ SINGLE_MAP = {
     'f': 'Ⱇ',   # U+2C17, Frt, /f/
     'g': 'Ⰳ',   # U+2C03, Glagoli, /g/
     'i': 'Ⰹ',   # U+2C09, Izhe, /i/
-    'k': 'Ⰼ',   # U+2C0C, Kako, /k/
-    'l': 'Ⰾ',   # U+2C0E, Ljudie, /l/  (note: using correct lowercase variant)
+    'k': 'Ⰽ',   # U+2C0D, Kako, /k/
+    'l': 'Ⰾ',   # U+2C0E, capital Ljudije, /l/
     'm': 'Ⰿ',   # U+2C0F, Myslete, /m/
     'n': 'Ⱀ',   # U+2C10, Nash, /n/
     'o': 'Ⱁ',   # U+2C11, On, /o/
     'p': 'Ⱂ',   # U+2C12, Pokoj, /p/
-    'q': 'ⰼⱁ',  # ko ligature (represents /ko/)
+    'q': 'ⰽⱁ',  # ko ligature (represents /ko/)
     'r': 'Ⱃ',   # U+2C13, Rtsi, /r/
     's': 'Ⱄ',   # U+2C14, Slovo, /s/
     't': 'Ⱅ',   # U+2C15, Tvrdo, /t/
-    'y': 'Ⱏ',   # U+2C1F, Yat, represents reduced vowel
+    'y': 'Ⱏ',   # U+2C1F, Yer; retained project y placeholder, not Yat
     'h': 'Ⱈ',   # U+2C18, maps to Xer when standalone
-    'c': 'Ⱉ',   # U+2C19, Tsi, /ts/ - standalone c before vowels
+    'c': 'Ⱌ',   # U+2C1C, Tsi, /ts/ - standalone c before vowels
     'x': 'Ⱈ',   # rare, maps to Xer
 }
 
 # =============================================================================
-# GLAGOLITIC TO LATIN TRANSLITERATION
+# GLAGOLITIC TO LATIN PROJECT READING CONVENTIONS
+# Unicode letter identities: https://www.unicode.org/charts/PDF/U2C00.pdf
+# Yat uses conventional ě; Yer retains the legacy project placeholder y.
 # =============================================================================
 
 GLAGOLITIC_TO_LATIN = {
@@ -98,9 +100,9 @@ GLAGOLITIC_TO_LATIN = {
     'Ⰸ': 'z', 'ⰸ': 'z',
     'Ⰹ': 'i', 'ⰹ': 'i',
     'Ⰺ': 'i', 'ⰺ': 'i',
-    'Ⰻ': 'đ', 'ⰻ': 'đ',
-    'Ⰼ': 'k', 'ⰼ': 'k',
-    'Ⰽ': 'l', 'ⰽ': 'l',
+    'Ⰻ': 'i', 'ⰻ': 'i',
+    'Ⰼ': 'đ', 'ⰼ': 'đ',
+    'Ⰽ': 'k', 'ⰽ': 'k',
     'Ⰾ': 'l', 'ⰾ': 'l',
     'Ⰿ': 'm', 'ⰿ': 'm',
     'Ⱀ': 'n', 'ⱀ': 'n',
@@ -112,23 +114,23 @@ GLAGOLITIC_TO_LATIN = {
     'Ⱆ': 'u', 'ⱆ': 'u',
     'Ⱇ': 'f', 'ⱇ': 'f',
     'Ⱈ': 'h', 'ⱈ': 'h',
-    'Ⱉ': 'c', 'ⱉ': 'c',
-    'Ⱊ': 'š', 'ⱊ': 'š',
-    'Ⱋ': 'č', 'ⱋ': 'č',
-    'Ⱌ': 'št', 'ⱌ': 'št',
-    'Ⱍ': 'y', 'ⱍ': 'y',
-    'Ⱎ': 'y', 'ⱎ': 'y',
+    # Otu and Pe have no selected project reading; pass them through.
+    'Ⱋ': 'št', 'ⱋ': 'št',
+    'Ⱌ': 'c', 'ⱌ': 'c',
+    'Ⱍ': 'č', 'ⱍ': 'č',
+    'Ⱎ': 'š', 'ⱎ': 'š',
     'Ⱏ': 'y', 'ⱏ': 'y',
-    'Ⱐ': 'jo', 'ⱐ': 'jo',
-    'Ⱑ': 'ju', 'ⱑ': 'ju',
+    'Ⱐ': 'y', 'ⱐ': 'y',
+    'Ⱑ': 'ě', 'ⱑ': 'ě',
+    'Ⱓ': 'ju', 'ⱓ': 'ju',
 }
 
 # =============================================================================
-# MORPHEME DATABASE (validated pharmaceutical terms)
+# MORPHEME DATABASE (historical candidate assignments, not adjudicated readings)
 # =============================================================================
 
 MORPHEMES = {
-    # Core validated morphemes from ZFD research
+    # Core model assignments from ZFD research
     'ol': ('ulje', 'oil'),
     'kost': ('kost', 'bone'),
     'ed': ('korijen', 'root/base'),
@@ -160,7 +162,7 @@ MORPHEMES = {
     'shoin': ('šuma', 'forest'),
 }
 
-# Prefix patterns (operators in pharmaceutical shorthand)
+# Prefix patterns (proposed operators in the model)
 PREFIXES = {
     'o': 'with/of',
     'qo': 'which/that',
@@ -440,10 +442,10 @@ def validate_engine():
     print("=" * 60)
 
     tests = [
-        ('qokol', 'ⰼⱁ', 'ko ligature for q'),
+        ('qokol', 'ⰽⱁ', 'ko ligature for q'),
         ('daiin', 'Ⰴ', 'contains canonical uppercase d mapping'),
         ('chtoiin', 'Ⱈ', 'ch digraph first'),
-        ('shedy', 'Ⱊ', 'sh digraph'),
+        ('shedy', 'Ⱎ', 'sh digraph'),
         ('cthody', 'ⰽⱅⱈ', 'cth compound gallows'),
     ]
 

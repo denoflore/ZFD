@@ -10,6 +10,7 @@
 *.yaml text eol=lf
 *.ps1 text eol=lf
 *.sh text eol=lf
+validation/evidence_audit/*.xml text eol=lf
 
 # Preserve the exact archived and shipping lexicon bytes on every platform.
 zfd_decoder/data/lexicon.csv -text

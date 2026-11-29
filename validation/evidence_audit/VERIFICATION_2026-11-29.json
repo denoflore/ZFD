@@ -1,0 +1,172 @@
+{
+  "review_date": "2026-11-29",
+  "recorded_at_eastern": "2026-11-29T01:16:09.894569-05:00",
+  "base_commit": "d69d806ea50a4c164c2597b5d4a6ccf22a0c5a5f",
+  "scope": "Source, software and output verification; not independent script, language, translation or provenance validation.",
+  "tests": {
+    "integrated": {
+      "receipt": "pytest_2026-11-29.xml",
+      "sha256": "972d361a44cc8ab0da99ab0fda15fa0569dd16df61312bf46bcd486bbacb6ce4",
+      "collected": 433,
+      "passed": 429,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 4,
+      "duration_seconds": 132.19,
+      "skip_details": [
+        {
+          "test": "tests.image_native.test_comparative_hand_review::test_review_output_rejects_windows_junction_escape",
+          "reason": "Windows junction boundary test"
+        },
+        {
+          "test": "tests.image_native.test_parity_corpus::test_cli_rejects_windows_junction_escape_from_allowed_output_root",
+          "reason": "Windows junction boundary test"
+        },
+        {
+          "test": "tests.image_native.test_segmentation_v2::test_real_cartesian_fragments_obey_continuity_and_expose_rejections",
+          "reason": "requires acquired Yale image 1006076"
+        },
+        {
+          "test": "tests.image_native.test_segmentation_v2::test_radial_page_is_flagged_for_layout_review_without_external_model",
+          "reason": "requires acquired Yale image 1006187"
+        }
+      ]
+    },
+    "edition_followup_after_final_sorting_and_label_edits": {
+      "receipt": "pytest_edition_2026-11-29.xml",
+      "sha256": "022b68c3b9905fee1df897311e92c4ead5199481e8de7b000c08fb2110e195de",
+      "collected": 17,
+      "passed": 17,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 2.367,
+      "skip_details": []
+    }
+  },
+  "compiler_audit": {
+    "command": "python validation/compiler_audit/audit_current_corpus.py --output /tmp/zfd-current-audit.json",
+    "canonical": {
+      "loci": 244,
+      "stats": {
+        "total_words": 48379,
+        "fully_resolved": 30954,
+        "partially_resolved": 15624,
+        "unknown": 1801,
+        "latin_detected": 6216
+      },
+      "resolved": 46578,
+      "resolved_pct": 96.27731040327414,
+      "verification": {
+        "decoded_twice": 244,
+        "repeat_mismatches": [],
+        "compared_with_committed": 244,
+        "committed_mismatches": []
+      }
+    },
+    "preferred_lsi": {
+      "loci": 226,
+      "stats": {
+        "total_words": 36959,
+        "fully_resolved": 23686,
+        "partially_resolved": 11882,
+        "unknown": 1391,
+        "latin_detected": 4701
+      },
+      "resolved": 35568,
+      "resolved_pct": 96.2363700316567
+    },
+    "canonical_input_hashes_match_base": true
+  },
+  "language_audit": {
+    "command": "python validation/evidence_audit/audit_language_specificity.py --output /tmp/zfd-language-audit.json",
+    "numeric_source_dictionary_and_diagnostic_fields_reproduced_exactly": true,
+    "receipt": "LANGUAGE_AUDIT_2026-11-29.json",
+    "sha256": "4af0faf4092efaa1bda16aaa0be980e1da31263deda6d629ac369e7691a8ca69",
+    "metadata_note": "Operator-prefix serialization now preserves length priority with alphabetical tie breaks; run timestamps naturally differ. No result or candidate rule was changed."
+  },
+  "documentary_audit": {
+    "command": "python validation/evidence_audit/v27_source_audit.py --fetch --output /tmp/zfd-v27-audit.json",
+    "fresh_download_receipt_exactly_equal": true,
+    "receipt": "v27_source_audit.json",
+    "sha256": "381affa9790644be402131e883d501faeccf5ccf3dc9464cad7654e1ff48083f"
+  },
+  "phase5_input_hashes_verified": true,
+  "glagolitic_regeneration": {
+    "command": "python 06_Pipelines/glagolitic_ocr/run_corpus.py --validate",
+    "json_source_identifiers": 225,
+    "markdown_source_identifiers": 225,
+    "lines": 5216,
+    "words": 37026,
+    "all_eva_line_and_word_inputs_and_statistics_equal_base": true
+  },
+  "edition": {
+    "commands": [
+      "python voynich-edition/scripts/build_data.py",
+      "python voynich-edition/scripts/build_site.py"
+    ],
+    "source_identifiers": 244,
+    "stem_forms": 68,
+    "stem_occurrences": 29181,
+    "source_tokens": 48379,
+    "graph_nodes": 244,
+    "graph_edges": 29325,
+    "graph_values_equal_base_after_normalizing_shared_stem_lists": true,
+    "cross_process_graph_serialization": {
+      "hash_seeds": [
+        1,
+        17
+      ],
+      "canonical_graph_sha256": "864a54028cfb81bc138c60c660d607863f38e049d4e8a76f7e467f491d067e90",
+      "match": true
+    },
+    "html_checks": {
+      "html_pages": 245,
+      "local_links_and_resources_checked": 7093,
+      "errors": [],
+      "replacement_characters": 0
+    }
+  },
+  "preserved_from_base": {
+    "paths": [
+      "translations/recipes",
+      "translations/PIPELINE_SUMMARY_v3.json",
+      "translations/RECIPE_CORPUS_INDEX.md",
+      "voynich_data/raw_eva",
+      "02_Transcriptions",
+      "zfd_decoder/data",
+      "08_Final_Proofs/Master_Key",
+      "validation/blind_decode_test/results_v3",
+      "validation/transcription_robustness/robustness_results.json",
+      "validation/transcription_robustness/layer_stratified_results.json",
+      "validation/decoy_language_test/decoy_results.json",
+      "validation/results/phase5_results.json"
+    ],
+    "changed_paths": []
+  },
+  "current_changed_python_sha256": {
+    "06_Pipelines/glagolitic_ocr/character_reference.py": "bcb12f59b45f4b87c35fbc6726ac089dea1d33b5586e1fd849c9827953b194b3",
+    "06_Pipelines/glagolitic_ocr/transliteration_engine.py": "6212af18825b6994029784e4c52710b685fba4d09e28bdb9beb7661a875612b4",
+    "06_Pipelines/tests/test_glagolitic_legacy_integration.py": "f244c11a5028778b9846b534b403dc75501968911891060b3fc0556d01be66c0",
+    "06_Pipelines/tests/test_historical_string_filter.py": "4eec42a9a1730c3243e0e8717f29b8873a85447880edfc6c86decdf4ebfe6e95",
+    "scripts/glagolitic_validation.py": "5783751e45ee0133c3dd2113287a9ff1b74388ed66dd3f5552f52b2e40b532c0",
+    "validation/evidence_audit/audit_language_specificity.py": "a68d8f004b0bf7def3bddc286f245d36bd7fd12a05c72623351b66d53f69d3ce",
+    "validation/evidence_audit/test_language_specificity.py": "d3baa032d6e8eb1398decd7c233af254246f0c87fad813a5d59b98faccce583a",
+    "validation/evidence_audit/test_phase5_source_selection.py": "c3f0668fb3d93d98d50d50152519ed552f7d27f008eb47bf52727ed23969af65",
+    "validation/evidence_audit/v27_source_audit.py": "3acba762790e17e243f7104dd837cfd32ecf25e5a1382a7d51736d5705b47a15",
+    "validation/phase5_pharma.py": "8714504e770aa67fca5d99322acae5b070b5e2f29605818e6450c3e0d1319c38",
+    "voynich-edition/scripts/build_data.py": "80924efb4295a2570950fb56fbbc83e33a3423d4f3bcff2f05a1dce6a7e610e6",
+    "voynich-edition/scripts/build_site.py": "7620096d33ef72a73a536610443b696124aaef8233bc868a1228d20bf8abaa87"
+  },
+  "publication_boundary": {
+    "command": "python -m zfd_image_native validate-publication-boundary --repository-root .",
+    "ok": true,
+    "issues": [],
+    "scope": "Checks required status annotations; does not certify scientific claims."
+  },
+  "documentation_checks": {
+    "changed_markdown_local_links_checked": 306,
+    "missing": [],
+    "replacement_characters": 0
+  }
+}

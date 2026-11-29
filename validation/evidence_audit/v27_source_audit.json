@@ -1,0 +1,1211 @@
+{
+  "audit_version": "2026-11-29.v1",
+  "source": {
+    "url": "https://archive.org/download/monumentaspecta09unkngoog/monumentaspecta09unkngoog_djvu.txt",
+    "sha256": "084c15ad7cb411ca0ddd5d56c67f9c2a2c58cd821f90781d78de32cd2e157bf9",
+    "byte_count": 1031397,
+    "unicode_characters": 1026174,
+    "whitespace_token_count": 159950,
+    "scope": "Complete unmodified downloaded OCR, including modern front matter and printed index.",
+    "pdf_used_for_manual_review": {
+      "url": "https://archive.org/download/monumentaspecta09unkngoog/monumentaspecta09unkngoog.pdf",
+      "sha256": "2870cb6702a60aa04b4b44e6d3cab0319334c128f026b19188fe473c7e4bd4a9",
+      "page_count": 383
+    }
+  },
+  "methods": {
+    "substring": "Case-insensitive literal occurrences, no spelling normalization.",
+    "whole_token": "Unicode regex word boundaries around the displayed form; punctuation can separate corrupt OCR, so this is not semantic validation.",
+    "distinct_start_positions": "Union of character start offsets across displayed forms; identifies nested searches counted more than once.",
+    "contexts": "Character offsets are zero-based Unicode-string offsets in the pinned UTF-8 source; whitespace is collapsed only in displayed snippets.",
+    "classification": "Human contextual readings of listed scanned pages. The script reproduces retrieval and attaches these explicit annotations; it does not automatically classify Latin.",
+    "interpretation": "No result here estimates commodity abundance, import volume, complete manuscript absence, or source-language identity."
+  },
+  "bibliographic_review": {
+    "volume": "Monumenta Ragusina, Libri Reformationum, tomus III, A. 1359–1364; MSHSM volume XXVII",
+    "publication_place_and_year": "Zagrabiae, 1895",
+    "title_scan": "https://archive.org/details/monumentaspecta09unkngoog/page/n7/mode/1up",
+    "series_title_scan": "https://archive.org/details/monumentaspecta09unkngoog/page/n6/mode/1up",
+    "preface_scan": "https://archive.org/details/monumentaspecta09unkngoog/page/n9/mode/1up",
+    "preface_date": "1895-12-10",
+    "preface_attribution": "The Academy's board says it asked Josip Gelcich to proofread against the original and supplement passages. It does not present all three series editors as this volume's joint editors.",
+    "ocr_warning": "The series-title OCR says 1896 and the volume-title OCR says 1805; both scanned title pages read 1895."
+  },
+  "search_counts": {
+    "salt": {
+      "forms": [
+        {
+          "literal": "sal",
+          "substring_occurrences": 403,
+          "whole_token_regex": "\\bsal\\b",
+          "whole_token_occurrences": 17,
+          "containing_whitespace_tokens": {
+            ".saliuariorum": 1,
+            "ambassali^,": 1,
+            "ambassaloruni": 1,
+            "casal": 1,
+            "casale": 4,
+            "casali": 1,
+            "casali.": 1,
+            "casalis": 1,
+            "casalis,": 1,
+            "cassal": 1,
+            "chasale": 2,
+            "chasale,": 1,
+            "chasale.": 1,
+            "cliasale.": 1,
+            "cliusali": 1,
+            "cnsale": 1,
+            "ctiasale,": 1,
+            "easale": 1,
+            "i-hasali,": 1,
+            "ilesalariol": 1,
+            "sal": 12,
+            "sal&riaiidi": 1,
+            "sal,": 1,
+            "sal-": 1,
+            "sal.": 2,
+            "sala": 1,
+            "sala-": 1,
+            "salado": 1,
+            "salaiio": 1,
+            "salariado.": 1,
+            "salariando": 1,
+            "salariare": 1,
+            "salariato": 1,
+            "salariatos": 1,
+            "salarii": 4,
+            "salarii.": 1,
+            "salarii^,": 1,
+            "salariiim": 1,
+            "salariiim.": 1,
+            "salario": 57,
+            "salario,": 9,
+            "salario.": 1,
+            "salario|": 1,
+            "salariu.": 1,
+            "salariuin": 1,
+            "salarium": 17,
+            "salarium,": 3,
+            "salarlo": 1,
+            "salata": 1,
+            "salate": 1,
+            "salati": 1,
+            "salc": 1,
+            "sale": 31,
+            "sale,": 2,
+            "sale.": 2,
+            "sale^": 1,
+            "saleia": 1,
+            "salein": 1,
+            "saleiuo,": 1,
+            "salem": 17,
+            "salem,": 2,
+            "salem.": 3,
+            "salemo": 1,
+            "salenariorum": 1,
+            "sali": 1,
+            "sali-": 4,
+            "salia": 1,
+            "salidarum": 1,
+            "salif^": 1,
+            "saliidar": 1,
+            "saliide": 1,
+            "saliiiariis,": 1,
+            "salina>ii:": 1,
+            "salinarara": 1,
+            "salinarii": 7,
+            "salinarii.": 1,
+            "salinariis": 1,
+            "salinarij": 1,
+            "salinarins,": 1,
+            "salinario,": 1,
+            "salinarioa": 1,
+            "salinariomm": 1,
+            "salinariorum": 1,
+            "salinarios.": 1,
+            "salinarius": 1,
+            "salinarius,": 1,
+            "salinarius.": 1,
+            "salinarti": 1,
+            "salinartits": 1,
+            "salinarum": 4,
+            "salinarum.": 3,
+            "salinaruni": 1,
+            "salinas": 5,
+            "saline,": 1,
+            "salinhriorum": 1,
+            "salinis": 3,
+            "salinis.": 2,
+            "salioarii": 1,
+            "salioariorum": 1,
+            "salioarium.": 1,
+            "salir": 1,
+            "salirraciionem": 1,
+            "salis": 32,
+            "salis,": 6,
+            "salis.": 4,
+            "salisfactum.": 1,
+            "saliuarum": 1,
+            "saliuas": 2,
+            "sall-": 1,
+            "sallario": 1,
+            "salma": 1,
+            "salma;": 1,
+            "salmas": 2,
+            "salme": 2,
+            "salms.": 1,
+            "salo": 1,
+            "salo.": 1,
+            "salru": 1,
+            "salso": 1,
+            "saltem": 2,
+            "saludar": 1,
+            "saludare": 1,
+            "salude": 1,
+            "saludo": 1,
+            "salulem": 2,
+            "saluriu": 1,
+            "salut&tione": 1,
+            "salutaciode,": 1,
+            "salutacione": 3,
+            "salutacionem": 1,
+            "salutaeion**": 1,
+            "salutandum": 2,
+            "salutare": 2,
+            "salutari": 1,
+            "salutatione": 2,
+            "salute": 3,
+            "salute,": 2,
+            "salutem": 6,
+            "salutem.": 1,
+            "salut«m": 1,
+            "salva": 1,
+            "salva,": 1,
+            "salvamento": 3,
+            "salvanduni.": 1,
+            "salvare": 2,
+            "salvauduui": 1,
+            "salvino": 1,
+            "salvinus": 1,
+            "salvo": 18,
+            "salyoartis": 1,
+            "univcrsally": 1,
+            "vassalloruiu": 1,
+            "vusalh": 1
+          }
+        },
+        {
+          "literal": "sale",
+          "substring_occurrences": 75,
+          "whole_token_regex": "\\bsale\\b",
+          "whole_token_occurrences": 36,
+          "containing_whitespace_tokens": {
+            "casale": 4,
+            "chasale": 2,
+            "chasale,": 1,
+            "chasale.": 1,
+            "cliasale.": 1,
+            "cnsale": 1,
+            "ctiasale,": 1,
+            "easale": 1,
+            "sale": 31,
+            "sale,": 2,
+            "sale.": 2,
+            "sale^": 1,
+            "saleia": 1,
+            "salein": 1,
+            "saleiuo,": 1,
+            "salem": 17,
+            "salem,": 2,
+            "salem.": 3,
+            "salemo": 1,
+            "salenariorum": 1
+          }
+        },
+        {
+          "literal": "salis",
+          "substring_occurrences": 45,
+          "whole_token_regex": "\\bsalis\\b",
+          "whole_token_occurrences": 42,
+          "containing_whitespace_tokens": {
+            "casalis": 1,
+            "casalis,": 1,
+            "salis": 32,
+            "salis,": 6,
+            "salis.": 4,
+            "salisfactum.": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 523,
+      "distinct_start_positions": 403
+    },
+    "water": {
+      "forms": [
+        {
+          "literal": "aqua",
+          "substring_occurrences": 67,
+          "whole_token_regex": "\\baqua\\b",
+          "whole_token_occurrences": 45,
+          "containing_whitespace_tokens": {
+            "aqua": 44,
+            "aqua,": 1,
+            "aquaiii": 1,
+            "aquam": 4,
+            "aquam,": 4,
+            "aquanim.": 2,
+            "aquara": 1,
+            "aquariini.": 1,
+            "aquarom.": 1,
+            "aquarum.": 1,
+            "cloaquarn": 1,
+            "jaquarii.": 1,
+            "piaqua": 2,
+            "plaqua": 3
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 67,
+      "distinct_start_positions": 67
+    },
+    "honey": {
+      "forms": [
+        {
+          "literal": "mel",
+          "substring_occurrences": 72,
+          "whole_token_regex": "\\bmel\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "(,'aramella": 1,
+            "caramela": 1,
+            "comelemo": 2,
+            "meleda": 2,
+            "meleda.": 1,
+            "meliiis": 2,
+            "melila": 1,
+            "melile.": 1,
+            "melionhus,": 1,
+            "melior": 1,
+            "meliorem": 7,
+            "meliori": 8,
+            "melioribus": 2,
+            "melioribus.": 1,
+            "melit&": 1,
+            "melita": 4,
+            "melita,": 1,
+            "melitam,": 1,
+            "melitam.": 1,
+            "melite": 3,
+            "melitt,": 1,
+            "meliu!!": 1,
+            "melius": 18,
+            "melius,": 2,
+            "melius.": 1,
+            "melius;": 1,
+            "meljub": 1,
+            "melter": 1,
+            "semel": 2,
+            "simelio": 1,
+            "«emel": 1
+          }
+        },
+        {
+          "literal": "melle",
+          "substring_occurrences": 0,
+          "whole_token_regex": "\\bmelle\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {}
+        }
+      ],
+      "sum_of_separate_substring_counts": 72,
+      "distinct_start_positions": 72
+    },
+    "wine": {
+      "forms": [
+        {
+          "literal": "vinum",
+          "substring_occurrences": 42,
+          "whole_token_regex": "\\bvinum\\b",
+          "whole_token_occurrences": 39,
+          "containing_whitespace_tokens": {
+            "savinum": 3,
+            "vinum": 30,
+            "vinum,": 4,
+            "vinum.": 4,
+            "vinum.«": 1
+          }
+        },
+        {
+          "literal": "vino",
+          "substring_occurrences": 21,
+          "whole_token_regex": "\\bvino\\b",
+          "whole_token_occurrences": 16,
+          "containing_whitespace_tokens": {
+            "salvino": 1,
+            "savino": 3,
+            "t^avino": 1,
+            "vino": 9,
+            "vino,": 4,
+            "vino.": 3
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 63,
+      "distinct_start_positions": 63
+    },
+    "wax": {
+      "forms": [
+        {
+          "literal": "cera",
+          "substring_occurrences": 20,
+          "whole_token_regex": "\\bcera\\b",
+          "whole_token_occurrences": 1,
+          "containing_whitespace_tokens": {
+            "carceratam": 1,
+            "carcerato": 1,
+            "carceratorium": 1,
+            "carceratos": 1,
+            "carceratum": 1,
+            "cera,": 1,
+            "ceram": 1,
+            "decerabris": 1,
+            "decerabris),": 1,
+            "earceratos": 1,
+            "facera": 1,
+            "faceraj": 1,
+            "fecerat": 2,
+            "incarceratiis": 1,
+            "invicera": 2,
+            "reducera": 1,
+            "sincera.": 1,
+            "siocera": 1
+          }
+        },
+        {
+          "literal": "cerae",
+          "substring_occurrences": 0,
+          "whole_token_regex": "\\bcerae\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {}
+        }
+      ],
+      "sum_of_separate_substring_counts": 20,
+      "distinct_start_positions": 20
+    },
+    "oil": {
+      "forms": [
+        {
+          "literal": "oleum",
+          "substring_occurrences": 8,
+          "whole_token_regex": "\\boleum\\b",
+          "whole_token_occurrences": 7,
+          "containing_whitespace_tokens": {
+            "coleum": 1,
+            "oleum": 5,
+            "oleum,": 2
+          }
+        },
+        {
+          "literal": "oleo",
+          "substring_occurrences": 3,
+          "whole_token_regex": "\\boleo\\b",
+          "whole_token_occurrences": 1,
+          "containing_whitespace_tokens": {
+            "oleo": 1,
+            "tjoleoter,": 1,
+            "voleoiio": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 11,
+      "distinct_start_positions": 11
+    },
+    "pepper": {
+      "forms": [
+        {
+          "literal": "piper",
+          "substring_occurrences": 2,
+          "whole_token_regex": "\\bpiper\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "piperata.": 1,
+            "pipere": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 2,
+      "distinct_start_positions": 2
+    },
+    "iron_displayed_forms": {
+      "forms": [
+        {
+          "literal": "ferrum",
+          "substring_occurrences": 1,
+          "whole_token_regex": "\\bferrum\\b",
+          "whole_token_occurrences": 1,
+          "containing_whitespace_tokens": {
+            "ferrum.": 1
+          }
+        },
+        {
+          "literal": "ferro",
+          "substring_occurrences": 4,
+          "whole_token_regex": "\\bferro\\b",
+          "whole_token_occurrences": 4,
+          "containing_whitespace_tokens": {
+            "ferro": 2,
+            "ferro.": 2
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 5,
+      "distinct_start_positions": 5
+    },
+    "silver": {
+      "forms": [
+        {
+          "literal": "argentum",
+          "substring_occurrences": 6,
+          "whole_token_regex": "\\bargentum\\b",
+          "whole_token_occurrences": 6,
+          "containing_whitespace_tokens": {
+            "argentum": 5,
+            "argentum,": 1
+          }
+        },
+        {
+          "literal": "argent",
+          "substring_occurrences": 22,
+          "whole_token_regex": "\\bargent\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "argenti": 7,
+            "argenti,": 2,
+            "argentl.": 1,
+            "argento": 4,
+            "argento.": 1,
+            "argentum": 5,
+            "argentum,": 1,
+            "argentuni": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 28,
+      "distinct_start_positions": 22
+    },
+    "rose": {
+      "forms": [
+        {
+          "literal": "rosa",
+          "substring_occurrences": 2,
+          "whole_token_regex": "\\brosa\\b",
+          "whole_token_occurrences": 1,
+          "containing_whitespace_tokens": {
+            "(,>rosa": 1,
+            "grosa.": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 2,
+      "distinct_start_positions": 2
+    },
+    "aloe": {
+      "forms": [
+        {
+          "literal": "aloe",
+          "substring_occurrences": 1,
+          "whole_token_regex": "\\baloe\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "galoe": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 1,
+      "distinct_start_positions": 1
+    },
+    "west_direction": {
+      "forms": [
+        {
+          "literal": "ponente",
+          "substring_occurrences": 83,
+          "whole_token_regex": "\\bponente\\b",
+          "whole_token_occurrences": 53,
+          "containing_whitespace_tokens": {
+            "ponente": 47,
+            "ponente,": 5,
+            "ponente.": 1,
+            "ponentein": 2,
+            "ponentem": 16,
+            "ponentem,": 4,
+            "ponentem.": 5,
+            "ponenteni,": 1,
+            "ponentera": 1,
+            "ponentetu": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 83,
+      "distinct_start_positions": 83
+    },
+    "east_direction": {
+      "forms": [
+        {
+          "literal": "levante",
+          "substring_occurrences": 53,
+          "whole_token_regex": "\\blevante\\b",
+          "whole_token_occurrences": 45,
+          "containing_whitespace_tokens": {
+            "levante": 45,
+            "levanteim,": 1,
+            "levantem": 6,
+            "levantem,": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 53,
+      "distinct_start_positions": 53
+    },
+    "navigation_root": {
+      "forms": [
+        {
+          "literal": "navig",
+          "substring_occurrences": 52,
+          "whole_token_regex": "\\bnavig\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "navigare": 2,
+            "navigia": 10,
+            "navigia.": 1,
+            "navigiiiiii,": 1,
+            "navigiiim": 1,
+            "navigiis": 3,
+            "navigiis,": 3,
+            "navigiis.": 1,
+            "navigiis:": 1,
+            "naviginm": 2,
+            "navigio": 4,
+            "navigio.": 1,
+            "navigiom": 1,
+            "navigiu": 1,
+            "navigiuin": 1,
+            "navigium": 17,
+            "navigiura": 1,
+            "navigto": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 52,
+      "distinct_start_positions": 52
+    },
+    "merchant_root": {
+      "forms": [
+        {
+          "literal": "mercat",
+          "substring_occurrences": 50,
+          "whole_token_regex": "\\bmercat\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "mercatiodibus": 1,
+            "mercationes": 2,
+            "mercatioueh,": 1,
+            "mercato": 1,
+            "mercato'": 1,
+            "mercato-": 1,
+            "mercatonim,": 1,
+            "mercatonun": 1,
+            "mercator": 2,
+            "mercatorc'": 1,
+            "mercatorem": 1,
+            "mercatorera": 1,
+            "mercatores": 7,
+            "mercatores,": 1,
+            "mercatores.": 1,
+            "mercatorex": 1,
+            "mercatori": 3,
+            "mercatoribi^": 1,
+            "mercatoribiis": 2,
+            "mercatoribnii.": 1,
+            "mercatoribus": 11,
+            "mercatoribus,": 1,
+            "mercatoribus.": 1,
+            "mercatorilius.": 1,
+            "mercatorom": 1,
+            "mercatortim.": 1,
+            "mercatorum": 1,
+            "mercatorum.": 1,
+            "mercatum": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 50,
+      "distinct_start_positions": 50
+    },
+    "venetian_root": {
+      "forms": [
+        {
+          "literal": "veneti",
+          "substring_occurrences": 10,
+          "whole_token_regex": "\\bveneti\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "venetia": 1,
+            "venetiaa": 1,
+            "venetiarum": 1,
+            "venetias": 2,
+            "venetias.": 1,
+            "venetiis,": 1,
+            "venetis": 2,
+            "venetis,": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 10,
+      "distinct_start_positions": 10
+    },
+    "customs": {
+      "forms": [
+        {
+          "literal": "dohana",
+          "substring_occurrences": 8,
+          "whole_token_regex": "\\bdohana\\b",
+          "whole_token_occurrences": 5,
+          "containing_whitespace_tokens": {
+            "dohana": 5,
+            "dohanam": 3
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 8,
+      "distinct_start_positions": 8
+    },
+    "duty": {
+      "forms": [
+        {
+          "literal": "gabella",
+          "substring_occurrences": 7,
+          "whole_token_regex": "\\bgabella\\b",
+          "whole_token_occurrences": 6,
+          "containing_whitespace_tokens": {
+            "gabella": 5,
+            "gabella,": 1,
+            "gabellam": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 7,
+      "distinct_start_positions": 7
+    },
+    "pound_fragment": {
+      "forms": [
+        {
+          "literal": "libra",
+          "substring_occurrences": 20,
+          "whole_token_regex": "\\blibra\\b",
+          "whole_token_occurrences": 4,
+          "containing_whitespace_tokens": {
+            "libra": 3,
+            "libra.": 1,
+            "librab": 1,
+            "libraiu.": 1,
+            "librakies": 1,
+            "libram": 1,
+            "libram,": 1,
+            "librandum": 1,
+            "libraries": 2,
+            "librarum": 3,
+            "library": 2,
+            "libras": 3
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 20,
+      "distinct_start_positions": 20
+    },
+    "ounce_fragment": {
+      "forms": [
+        {
+          "literal": "uncia",
+          "substring_occurrences": 6,
+          "whole_token_regex": "\\buncia\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "denunciare": 1,
+            "deuunciandum": 1,
+            "inbtunciam": 1,
+            "nunciandum,": 1,
+            "nunciandum.": 1,
+            "renunciaus": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 6,
+      "distinct_start_positions": 6
+    },
+    "care_fragment": {
+      "forms": [
+        {
+          "literal": "cura",
+          "substring_occurrences": 107,
+          "whole_token_regex": "\\bcura\\b",
+          "whole_token_occurrences": 33,
+          "containing_whitespace_tokens": {
+            "assecurans": 1,
+            "assecuraret": 1,
+            "cuicuraqot": 1,
+            "cura": 33,
+            "curador": 1,
+            "curam": 2,
+            "curanda,": 1,
+            "curator": 1,
+            "curatorem": 1,
+            "curaturi,": 1,
+            "curatus,": 1,
+            "curavtt": 1,
+            "iocura,": 1,
+            "picurarici,": 1,
+            "picuraro": 1,
+            "procura": 3,
+            "procura,": 1,
+            "procura-": 1,
+            "procurador": 2,
+            "procuralorilms": 1,
+            "procurando,": 1,
+            "procurandum": 1,
+            "procurar": 1,
+            "procurarc": 1,
+            "procurare": 1,
+            "procurare,": 1,
+            "procuraro": 1,
+            "procurator": 10,
+            "procuratorcm": 1,
+            "procuratore": 1,
+            "procuratorec": 1,
+            "procuratorem": 2,
+            "procuratores": 8,
+            "procuratores.": 1,
+            "procuratori": 2,
+            "procuratori,": 2,
+            "procuratori.'s": 1,
+            "procuratoribua": 1,
+            "procuratoribus": 3,
+            "procuratorihus": 1,
+            "procuratoris": 1,
+            "procuratorum": 1,
+            "procuratorus": 1,
+            "procuratu-": 1,
+            "procuratum": 1,
+            "procuraudum": 1,
+            "prucuratorem,": 1,
+            "securaraente": 1,
+            "securas": 1,
+            "vobiscura": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 107,
+      "distinct_start_positions": 107
+    },
+    "francisc_fragment": {
+      "forms": [
+        {
+          "literal": "francisc",
+          "substring_occurrences": 17,
+          "whole_token_regex": "\\bfrancisc\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "francischino": 1,
+            "francisci": 6,
+            "francisco": 4,
+            "franciscum": 3,
+            "franciscus": 3
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 17,
+      "distinct_start_positions": 17
+    },
+    "stagnum": {
+      "forms": [
+        {
+          "literal": "stagnum",
+          "substring_occurrences": 58,
+          "whole_token_regex": "\\bstagnum\\b",
+          "whole_token_occurrences": 58,
+          "containing_whitespace_tokens": {
+            "stagnum": 41,
+            "stagnum'": 1,
+            "stagnum,": 9,
+            "stagnum.": 6,
+            "stagnum;": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 58,
+      "distinct_start_positions": 58
+    },
+    "apothecary_root": {
+      "forms": [
+        {
+          "literal": "speciari",
+          "substring_occurrences": 4,
+          "whole_token_regex": "\\bspeciari\\b",
+          "whole_token_occurrences": 0,
+          "containing_whitespace_tokens": {
+            "speciarii": 2,
+            "speciarii;": 1,
+            "speciarius": 1
+          }
+        }
+      ],
+      "sum_of_separate_substring_counts": 4,
+      "distinct_start_positions": 4
+    }
+  },
+  "all_rare_root_matches": [
+    {
+      "search": "aloe",
+      "start_character": 133078,
+      "end_character": 133082,
+      "matched_ocr": "aloe",
+      "context_ocr": "et siue lic^ncia aperiro non [lossint. Item captum fuit, quod dentur omni mcnse do dohana [iiitiori pro laborcrio galoe officialibus deputatis ypcrperoa xxs. EoiiBM DiB. TutoribuH faeredura Junii Nicoli^c de Martinussio in mi- nori eons",
+      "printed_page": 46,
+      "scan_leaf_index": 56,
+      "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n56/mode/1up",
+      "record_date_if_established": "1360-10-01",
+      "manual_scan_transcription": "pro laborerio galee",
+      "manual_classification": "rejected_as_aloe",
+      "manual_review_note": "OCR reads galoe; printed text reads galee in a payment for galley work."
+    },
+    {
+      "search": "rosa",
+      "start_character": 40183,
+      "end_character": 40187,
+      "matched_ocr": "rosa",
+      "context_ocr": "a doana J maior, doaiia fiiii et daaari saliDarum Stagni pt^r Mariuo de Buna, sot 1 Mariiio de Men(;u et (,!ive de (,>rosa UHque ad intenim satisfaeionem du- j (■atorum diio mille, quos ipsi aoceperuut rautuo Rupra et dederunt comuai ] ad e",
+      "printed_page": 14,
+      "scan_leaf_index": 24,
+      "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n24/mode/1up",
+      "record_date_if_established": null,
+      "manual_scan_transcription": "Çive de Çereva",
+      "manual_classification": "rejected_as_rose",
+      "manual_review_note": "OCR corrupts a personal name in a financial record; the scan reads Çereva."
+    },
+    {
+      "search": "rosa",
+      "start_character": 55974,
+      "end_character": 55978,
+      "matched_ocr": "rosa",
+      "context_ocr": "aana de non laborando. Item quod qnilibet faber non possit aeeipere de uno choserio ad inci- tndum viles. novo plus grosa. tribns. Et ai ipsum reaptabit, aeeipiat a grosso iino infra; et qui contra fecerit solvat pro pena sicut dietuin est",
+      "printed_page": 19,
+      "scan_leaf_index": 29,
+      "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n29/mode/1up",
+      "record_date_if_established": "1359-12-28",
+      "manual_scan_transcription": "novo plus gross. tribus",
+      "manual_classification": "rejected_as_rose",
+      "manual_review_note": "OCR groSa/grosa is printed gross., a monetary abbreviation in a blacksmith price rule."
+    },
+    {
+      "search": "piper",
+      "start_character": 155373,
+      "end_character": 155378,
+      "matched_ocr": "piper",
+      "context_ocr": "ia, limones ot citroaes. Scactulas de Qi^imbe ' 54 1360. DuodeiiHs iiii guaDloruin pictorum. Liljms xx ili; piperata. ' Liitrfts 110 de (luplirila pro donando Slaria h de licubUB. quibus videbitui-. Staria u amigdolorura. Libras",
+      "printed_page": 54,
+      "scan_leaf_index": 64,
+      "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n64/mode/1up",
+      "record_date_if_established": null,
+      "manual_scan_transcription": "Libras xx de piperata",
+      "manual_classification": "piperata_context_only",
+      "manual_review_note": "Printed piperata in a gift/provision list; keep distinct from a direct plain-pepper count."
+    },
+    {
+      "search": "piper",
+      "start_character": 740184,
+      "end_character": 740189,
+      "matched_ocr": "piper",
+      "context_ocr": "atoruni hall. xkh. Priina pari' ent do eundo ad luajiis consilium ad raciendum i donum comiti Vojslavo de candelotis, pipere ct i^afrano (eassum). ISecunda pars est de faciendo ietiid donitiu in ixto consilio. Prima pars est de donando coni",
+      "printed_page": 261,
+      "scan_leaf_index": 271,
+      "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n271/mode/1up",
+      "record_date_if_established": "1363-05-04",
+      "manual_scan_transcription": "de candelotis, pipere et çafrano (cassum)",
+      "manual_classification": "pepper_mentioned_in_rejected_proposal",
+      "manual_review_note": "Printed pipere with candles and saffron in a proposed gift to Count Vojslav; the named proposal is marked cassum."
+    }
+  ],
+  "positive_professional_records": {
+    "apothecary_root_hits": [
+      {
+        "start_character": 926397,
+        "end_character": 926406,
+        "matched_ocr": "speciarii",
+        "context_ocr": "ire versus montem usque ad viam communis, ubi sunt facte t- Et (|Uod abinde supra sit eommunis. Possessio Francisci speciarii; (posscssio) Angeli de Maxi. Summatum fuit per maiorem partem x iudicum, quod possessio Fran- cisci speciarii et (po",
+        "printed_page": 328,
+        "scan_leaf_index": 338,
+        "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n338/mode/1up"
+      },
+      {
+        "start_character": 926510,
+        "end_character": 926519,
+        "matched_ocr": "speciarii",
+        "context_ocr": "ncisci speciarii; (posscssio) Angeli de Maxi. Summatum fuit per maiorem partem x iudicum, quod possessio Fran- cisci speciarii et (possessio) Angeli de Maxi debeant ire versus montem usque ad vium, secuiiduni quam vadunt t a Levante ad Ponentem.",
+        "printed_page": 328,
+        "scan_leaf_index": 338,
+        "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n338/mode/1up"
+      },
+      {
+        "start_character": 936804,
+        "end_character": 936814,
+        "matched_ocr": "speciarius",
+        "context_ocr": "Per questo desen de andar una via del casal de Vole a 1 a(}ua de passo 1. Pasche (ie Rissa parteni . . Paulucius speciarius partmi Magister Johannes de Asculis partem Filii ultime uxoris Misse tra- gurini partem Marinus de Kadona part",
+        "printed_page": 332,
+        "scan_leaf_index": 342,
+        "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n342/mode/1up"
+      },
+      {
+        "start_character": 938558,
+        "end_character": 938567,
+        "matched_ocr": "speciarii",
+        "context_ocr": "iia viva, die JVlarinii& de Tomasitio ciim Tra- trihus partem t Maroe de Vol^^igna . . . ■. Vi Blasius FraDcisci speciarii partem Andruspus de SiesBa partem „ Pale de raulego partein . , „ Tnodorns de Gisla . . . . , Uareus de Balia",
+        "printed_page": 333,
+        "scan_leaf_index": 343,
+        "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n343/mode/1up"
+      }
+    ],
+    "interpretation": "The four root hits include Francisci twice in one property entry, Paulucius, and a Blasius Francisci entry. They are not four independent apothecary establishments.",
+    "surgical_physician_recruitment": [
+      {
+        "start_character": 13276,
+        "end_character": 13291,
+        "matched_ocr": "medico cirogico",
+        "context_ocr": "dicto maiori eoosilio, ut predictum est eoogregato, in quo fueruut consiliarii ucti, captum et relormatiim fuit de dando arbitrium domino rectori et parvo cousilio, posse mittere pro uno medico cirogico, (juo eis videbitur cum ilio salario, pnetis et coodictio- nibim que videbnntur eis, eommittendo istud servieium nostris mereatoribua extra Hagusium existentibus, noo mletendo sindieum bi",
+        "printed_page": 4,
+        "scan_leaf_index": 14,
+        "scan_url": "https://archive.org/details/monumentaspecta09unkngoog/page/n14/mode/1up",
+        "manual_record_date": "1359-08-07",
+        "manual_classification": "council_authorizes_recruitment_of_surgical_physician"
+      }
+    ]
+  },
+  "diagnostic_contexts": {
+    "non_honey_melius": [
+      {
+        "start_character": 15179,
+        "end_character": 15185,
+        "matched_ocr": "melius",
+        "context_ocr": "t el finutam, de t Fftali de GoadnU, <tuad ipse debeat et possit promitten eomJti Vojakn ■b fperpem tum iurerias qium melius poteril, fwieodo ool)iaeun paee, et qsod deb«at si posst redueero ipenm eomitera ad nos rel ad marinim. Dn XI KKiisi"
+      },
+      {
+        "start_character": 46844,
+        "end_character": 46850,
+        "matched_ocr": "melius",
+        "context_ocr": "matiim per omnes quod plaeitum tjuod lit cura Buya, deffiniri possit cum porotis per illos iuclices, qui iverunt, quam melius possunt. Blaxius de Grede, Martolus de Volt;e in minori consilio sono i etc. congregato facti iuerunt ad standum ad"
+      }
+    ],
+    "non_ounce_all_uncia": [
+      {
+        "start_character": 108702,
+        "end_character": 108707,
+        "matched_ocr": "uncia",
+        "context_ocr": "arcbi- LcptPOOpatiis |ier dominura reftorem ser lohanem Nicole de Gondola ct lamin eousilium preceptum fult ad inBtunciam et refiuisieionem vica- (ornm dieti archiepiscopatus, quod pro solvendo colleetam tangentem hJ«piacopatui domino c"
+      },
+      {
+        "start_character": 111175,
+        "end_character": 111180,
+        "matched_ocr": "uncia",
+        "context_ocr": "tum fuit et hrmatum, quod advoeatores comunis deboant esse procuratores et syu- dicos comunis Ragusii, ad agendum, deuunciandum et aceertandum do- minus Andream de Scrigus corain dominis vicariis archiepiscopatus de hiis, que Gommisit coutra"
+      },
+      {
+        "start_character": 480578,
+        "end_character": 480583,
+        "matched_ocr": "uncia",
+        "context_ocr": "neus, et perp. i alii nobili homines, et illis de populo gross. Tiii. £t capitanei teneantur omni die aute prandium denunciare domino rButori si sui horaines venerint vel non ad custodiara sub pena perp. i, pro quoHbot et quaiibet vice. Et fl"
+      },
+      {
+        "start_character": 675520,
+        "end_character": 675525,
+        "matched_ocr": "uncia",
+        "context_ocr": "ti Kagusine, ut infra terminum xv dieruni a prcsentaeione literarum dieti domini nostri regis ipsis fienda. in antea nunciandum, omnla ipsorum sigilla auteDtica vobis deberent inittere in civitate Jadre, apponenda carte seu raembrane lige seu"
+      },
+      {
+        "start_character": 687350,
+        "end_character": 687355,
+        "matched_ocr": "uncia",
+        "context_ocr": "oia^ lilio Marislave de Sega, lU infra lerminum unius monsis, a prcsentacioad ipsarum Uterarum ipsi liuita. in antea nunciandum. ipse Volo personallte , rel per suum legiptimiim procuratorem debeat Ragusii iudicio eoQparen responsurus dicto"
+      },
+      {
+        "start_character": 847424,
+        "end_character": 847429,
+        "matched_ocr": "uncia",
+        "context_ocr": "aa dare et solvere dicto Martino ducatots auri sxxt. Et sit de pre- senti viagio, e( si ultra dictum terminiim etc. renunciaus etc. petenu et requirens a nobis, quatenuts debemus te facere citan Et idclrco tibi pre- cipiendo mandamiis, qiiate"
+      }
+    ],
+    "non_weight_modern_library": [
+      {
+        "start_character": 82,
+        "end_character": 89,
+        "matched_ocr": "library",
+        "context_ocr": "Google This is a digital copy of a book that was prcscrvod for gcncrations on library shclvcs bcforc it was carcfully scanncd by Googlc as part of a projcct to make the world's books discoverablc onlinc."
+      },
+      {
+        "start_character": 793,
+        "end_character": 800,
+        "matched_ocr": "library",
+        "context_ocr": "sent in the original volume will appear in this flle - a reminder of this book's long journcy from thc publishcr to a library and fmally to you. Usage guidelines Googlc is proud to partncr with libraries to digitize public domain materials a"
+      },
+      {
+        "start_character": 873,
+        "end_character": 882,
+        "matched_ocr": "libraries",
+        "context_ocr": "long journcy from thc publishcr to a library and fmally to you. Usage guidelines Googlc is proud to partncr with libraries to digitize public domain materials and make them widely accessible. Public domain books belong to thc public and wc a"
+      },
+      {
+        "start_character": 3503,
+        "end_character": 3512,
+        "matched_ocr": "LIBRARIES",
+        "context_ocr": "CTION mTcO^SVLT SUL CATALOG FOR LOCATION ZAGRABIAE 1805. lt.M!IA l^lltKllBM HOClRrATIS STANFORD UNIVERSITY LIBRARIES Stacks .... NOV 6 1981 PRIPOMENAK. O^&j treci svezak „MoDuiuenta Kagusina\" dolazi dosta kasno iza drugoga izd"
+      }
+    ],
+    "francisc_all_hits": [
+      {
+        "start_character": 7889,
+        "end_character": 7897,
+        "matched_ocr": "Francisc",
+        "context_ocr": "d hoc electum, dicti tres in loco s lito fuerunt accecati, ita quod lucein ocutoriim totaliter amiserunt preseat&l me Francisco de Placeacia notario et Cure vicario, et multitudine ho-^f minum copiosa. Itetn in dicto miiiori consilio captum et"
+      },
+      {
+        "start_character": 147793,
+        "end_character": 147801,
+        "matched_ocr": "Francisc",
+        "context_ocr": "agusil et facore omnes fac ciones reales et persoiiales sicut quilibet alius Bagaseus. Item in dicto eonsilio dictus Franciscus factus fuit seribanus | atiper bnrchosio, cuius est patronus Maroe iilius Pripge de Oalamota vo-1 cata SaiR-ta Mari"
+      },
+      {
+        "start_character": 250033,
+        "end_character": 250041,
+        "matched_ocr": "Francisc",
+        "context_ocr": "dicto maiori conailiu, in quo inlerrueruDt consilinrli 1 Lxxv, captum fuit et iirmatum per omnes, de daiido tieenciam Francischino J cancoltario, ad eundum ad indulgenciam sancti Francisci de Assisio, prol TOto quod fecit adimplendo. non dclucr"
+      },
+      {
+        "start_character": 250095,
+        "end_character": 250103,
+        "matched_ocr": "Francisc",
+        "context_ocr": "v, captum fuit et iirmatum per omnes, de daiido tieenciam Francischino J cancoltario, ad eundum ad indulgenciam sancti Francisci de Assisio, prol TOto quod fecit adimplendo. non dclucrando soldum pro lempore, quo eritJ abscns de Bagusio. D» FR"
+      },
+      {
+        "start_character": 529177,
+        "end_character": 529185,
+        "matched_ocr": "Francisc",
+        "context_ocr": "enoia per i presentes (juod die n instaDtis meusis apriliB de mane nobilis ot eircum- spetitus vir magister Fbilippus Francisci de Jadra, castellanus veater de Alniisio, post primas vestras litteras nobis die immediate preteritu assi- gnatas, a"
+      },
+      {
+        "start_character": 604814,
+        "end_character": 604822,
+        "matched_ocr": "Francisc",
+        "context_ocr": "um sei dierum. Et si ngn lieret concordia ad illum terminuui, quod teneamus restituere Gradoe in maoibus ser PhiJippi Francisci de Jadra arebavislori ei nuacio domini bani et ad boc specialiter destinato vivum aut mortuum prout erit. Gt si aufu"
+      },
+      {
+        "start_character": 611966,
+        "end_character": 611974,
+        "matched_ocr": "Francisc",
+        "context_ocr": "e- 1 runl de ligno Dalmisii et de hominibus ladie, quoritm i retinuenmt. Capt. pcr omnes. Prima pars est de ponendo Franciscum scribanum galee in carceribus J propter verba, que dixit illis a barcha Veneciarum (cassim). Secunda pars est de m"
+      },
+      {
+        "start_character": 620275,
+        "end_character": 620283,
+        "matched_ocr": "Francisc",
+        "context_ocr": "re Gradoe fratrem Senehi et I ipHum tenere per ducatos vmc am-i. Et obligare comune et omuia ejus 1 bona ser Phylippo Francisci de Jadra. vice ot nomine magDilici domini 1 domini bani Dalmacie et CroacJe, de dando et soivendo dictos ducatos ' v"
+      },
+      {
+        "start_character": 625619,
+        "end_character": 625627,
+        "matched_ocr": "Francisc",
+        "context_ocr": "it esse ponderis librarum sei pro 1 ducatis L. Item dietum eonsiliura luit confcxuni reeepisse a Magislro PhiIippo4 Francisci de Jadra furnimentum ununi argenti pro equo pro ducatis oxLvit|-f in pignore tali paeto, qiiod infra duos menses proi"
+      },
+      {
+        "start_character": 641454,
+        "end_character": 641462,
+        "matched_ocr": "Francisc",
+        "context_ocr": "Valoiia. Capt. per oinncs. Prtma para est de dando licenciam Martolo de Voii;e extrabendi mlli- aria ixrii Gasej, et Francisco do Boda<;a miltaria tria Eoivendo dacium pro miliario perp. v. — Capl. per lxiiv. Consiliarii: Ser Blasius de Babal"
+      },
+      {
+        "start_character": 726846,
+        "end_character": 726854,
+        "matched_ocr": "Francisc",
+        "context_ocr": "int faeere (ieri doraQm estra muros debeant facere fieri | eitra munim secundum. Dicta' die denuneiatura fuit per me Franciscum et Milgostum pre- | conem domine abbatiaee. DiK XXVII HAitcii ball. nxx. Prima pars est de respondendo amliaxia-"
+      },
+      {
+        "start_character": 766591,
+        "end_character": 766599,
+        "matched_ocr": "Francisc",
+        "context_ocr": "omoi 1 anno ipea ecelesia, usque ad terminum supradiclum. Capt per omnfi. Prima pars est, quod fiat solucio domiiio Francisco Georgio de ven-< dieione salis eomunis, quod procuratores saneti Blasii possiut vendere in ] L comercio salis mill"
+      },
+      {
+        "start_character": 774795,
+        "end_character": 774803,
+        "matched_ocr": "Francisc",
+        "context_ocr": "u- nmt^J I I I Prima pars est de faciendo graciam Franeisco Cancelario. quod posait . ire ad sancluni Franciscum de ABissio, non lucraudo sulduin de tempore quo Btabit extra. Capt. per (ynmea. I DiR xxvii justi. Ser Micliael de"
+      },
+      {
+        "start_character": 836984,
+        "end_character": 836992,
+        "matched_ocr": "Francisc",
+        "context_ocr": "dusiando in alguna parte. Lett. Comm. Lev, 1361-SO. fol. 50. DiE XX sBPTRifBBis. Kegistrum littere destinate domino Francisco de Georgio. Amice carissime grata salutacione premissa. Quia Marinum Stephani latorem presencium nostrum civem dilec"
+      },
+      {
+        "start_character": 926387,
+        "end_character": 926395,
+        "matched_ocr": "Francisc",
+        "context_ocr": "d liebeat ire versus montem usque ad viam communis, ubi sunt facte t- Et (|Uod abinde supra sit eommunis. Possessio Francisci speciarii; (posscssio) Angeli de Maxi. Summatum fuit per maiorem partem x iudicum, quod possessio Fran- cisci speci"
+      },
+      {
+        "start_character": 995750,
+        "end_character": 995758,
+        "matched_ocr": "Francisc",
+        "context_ocr": "i 77. — Andreas 45. 274. 276. 282. — Andreas (Andre) Jacobi 12. — Andrusco 150. — Andrus cuscus Jacobi 217. — Franciscus 248. 270. 296. — Georgius 292-294. — Georgius Jacobi 9. 12. 15. 48. 50. b9. 92. 120. 125. 180. 25.^. 281. 287."
+      },
+      {
+        "start_character": 996852,
+        "end_character": 996860,
+        "matched_ocr": "Francisc",
+        "context_ocr": ". 118. 265. 288. 289. — Unuci^o 312. — Vita 13. 20. 62. 189. 203. 206. 207. 219. 240. 254. 288. 292. de Georgio Franciscus Coraes Jadre 296. Georgius antibarensis 65. — de Vladimiro 66. Gerardus de Ravena phisicus 39. 78. Gerba Bog"
+      }
+    ],
+    "place_name_stagnum_examples": [
+      {
+        "start_character": 12708,
+        "end_character": 12715,
+        "matched_ocr": "Stagnum",
+        "context_ocr": "e punient. Et sic fuit sibi seriptom. Item in dieto minori eonsilio et additione predicta eaptum fuit quod mittantur Stagnum tabule o et trayeselli si portelete uon sunt, et clavi oecessarii. DiB Tii HENBis Anausn. In maiori et generali cons"
+      },
+      {
+        "start_character": 33786,
+        "end_character": 33793,
+        "matched_ocr": "Stagnum",
+        "context_ocr": "DtOTi HINBI8. Item in dieto consilio captum fuit dotur Junio I de 81avi;e pcrperos t ex uo (^aod ipse fuit destiuatus Stagnum pluribus [ ridbus. Adsit principio Virijo Maria imo. A. D. MIIICLVIIII. Indiclione XII die XXVII Himsis Septeinhr"
+      },
+      {
+        "start_character": 138021,
+        "end_character": 138028,
+        "matched_ocr": "Stagnum",
+        "context_ocr": "nem. Iteni in eodem maiori eonsilio eaptum et firmatum fuit per oinnes ipsos eonsiliarios. quod nullum navigium yens Stagnum ad car- iraniliim do sale^ habens savornam im\\ audeat intrare intus mastinam cam <li«ta savorna, sub pena perpen»rum"
+      }
+    ],
+    "property_boundary_directions": [
+      {
+        "start_character": 909594,
+        "end_character": 909615,
+        "matched_ocr": "a Levante ad Ponentem",
+        "context_ocr": "illonim de Gmpsicb i eitendere debeat versus montem usque ad lapides in quibus sunt t BOolM pite; et quod debeat ire a Levante ad Ponentem recedendo a lapi(ie, c|tir est in possessione Cherve de Grede in quo est t< usqtie ad viam eoia miinis, secundum (jii"
+      },
+      {
+        "start_character": 926617,
+        "end_character": 926638,
+        "matched_ocr": "a Levante ad Ponentem",
+        "context_ocr": "Fran- cisci speciarii et (possessio) Angeli de Maxi debeant ire versus montem usque ad vium, secuiiduni quam vadunt t a Levante ad Ponentem. Et ((uod abinde supra sit communis. Kt omnes alie possessiones. que sunt abinde in aiitea, versus Ponentein nsque ad"
+      }
+    ]
+  },
+  "verdict": "February aggregate searches are not verified commodity counts. Rare aloe and rose claims are false positives in the exact cited OCR. Positive professional and selected commodity references survive only with their individual contexts."
+}

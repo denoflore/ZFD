@@ -50,8 +50,10 @@
       <!-- Text content -->
       <div class="text-content">
         <section class="interlinear-section">
-          <h2>Interlinear Decode</h2>
-          <p class="text-muted">4-layer format: Voynichese (EVA) > Croatian > Expanded > English</p>
+          <h2>Candidate Interlinear Reading</h2>
+          <p class="text-muted">Model layers: inherited EVA > proposed Croatian > expansion > English gloss.
+            Letter assignments and meanings remain unadjudicated. See the
+            <a href="https://github.com/denoflore/ZFD/blob/main/validation/evidence_audit/REPORT.md">current evidence audit</a>.</p>
           <div class="interlinear-block">
   <div class="line"><span class="label eva">EVA:</span> poshody qokodar seodaiin qotaldscheey saiindy</div>
   <div class="line"><span class="label cro">CRO:</span> pošody kostodar seodaiin kotaldšheey saiindy</div>
@@ -124,9 +126,11 @@
 
     <!-- Ingredients -->
     <section class="info-panel">
-      <h3>Ingredients Identified</h3>
+      <h3>Candidate Ingredients</h3>
+      <p class="text-muted">Glosses and status labels are inherited from the model's lexicon.
+        A label such as “confirmed” is not independent manuscript validation.</p>
       <table class="data-table">
-        <thead><tr><th>Stem</th><th>English</th><th>Latin</th><th>Category</th><th>Count</th><th>Status</th></tr></thead>
+        <thead><tr><th>Stem</th><th>English gloss</th><th>Latin gloss</th><th>Category</th><th>Count</th><th>Lexicon label</th></tr></thead>
         <tbody><tr><td><strong>st</strong></td><td>Stand / place / position</td><td><em>stare</em></td><td>general</td><td class="num">14</td><td><span class="tag tag-confirmed">CANDIDATE</span></td></tr>
 <tr><td><strong>y</strong></td><td>and/with</td><td><em>et</em></td><td>grammar</td><td class="num">13</td><td><span class="tag tag-confirmed">CANDIDATE</span></td></tr>
 <tr><td><strong>od</strong></td><td>stalk/stem</td><td><em>caulis</em></td><td>plant_part</td><td class="num">5</td><td><span class="tag tag-confirmed">CONFIRMED</span></td></tr>
@@ -138,7 +142,7 @@
 
     <!-- Preparation Methods -->
     <section class="info-panel">
-      <h3>Preparation Methods</h3>
+      <h3>Proposed Preparation Methods</h3>
       <p class="text-muted">No preparation methods identified.</p>
     </section>
 
@@ -146,7 +150,7 @@
 
     <!-- Glagolitic Transcription -->
     <section class="info-panel glagolitic-section">
-  <h3>Glagolitic Transcription (5-Layer)</h3>
+  <h3>Candidate Glagolitic Rendering (5-Layer)</h3>
   <div class="view-toggle">
     <button class="active" data-view="glagolitic">5-Layer View</button>
     <button data-view="eva">EVA Only</button>
@@ -166,10 +170,10 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰒⰑⰚⰑⰄⰟ ⰼⱁⰑⰌⰑⰄⰀⰓ ⰔⰅⰑⰄⰰⰹⰉⰐ ⰼⱁⰑⰕⰀⰎⰄⰔⰘⰵⰵⰟ ⰔⰰⰹⰉⰐⰄⰟ</span>
+      <span class="layer-content">ⰒⰑⰞⰑⰄⰟ ⰽⱁⰑⰍⰑⰄⰀⰓ ⰔⰅⰑⰄⰰⰹⰉⰐ ⰽⱁⰑⰕⰀⰎⰄⰔⰘⰵⰵⰟ ⰔⰰⰹⰉⰐⰄⰟ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">pošody kookodar seodaiin kootaldsheey saiindy</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -191,11 +195,11 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰄⰚⰑⰄⰟ ⰽⰼⱈⰑⰄⰟ ⰼⱁⰑⰌⰑⰎ ⰄⰟⰌⰰⰹⰉⰐ ⰘⰟⰼⱁⰑⰌⰅⰟ ⰄⰰⰹⰉⰐ ⰽⱅⱈⰟ</span>
+      <span class="layer-content">ⰄⰞⰑⰄⰟ ⰽⰽⱈⰑⰄⰟ ⰽⱁⰑⰍⰑⰎ ⰄⰟⰍⰰⰹⰉⰐ ⰘⰟⰽⱁⰑⰍⰅⰟ ⰄⰰⰹⰉⰐ ⰽⱅⱈⰟ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
-      <span class="layer-content">dšody lkhody kookol dykaiin hykookey daiin lthy</span>
+      <span class="layer-label">Latin-script transliteration</span>
+      <span class="layer-content">dšody kkhody kookol dykaiin hykookey daiin kthy</span>
     </div>
     <div class="layer-row layer-croatian">
       <span class="layer-label">Croatian</span>
@@ -203,7 +207,7 @@
     </div>
     <div class="layer-row layer-english">
       <span class="layer-label">Expanded Croatian</span>
-      <span class="layer-content">dšod lkhod k dykai hykooke dati lth</span>
+      <span class="layer-content">dšod kkhod k dykai hykooke dati kth</span>
     </div>
   </div>
 </div><div class="transcription-line">
@@ -216,11 +220,11 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰕⰘⰑⰄⰟ ⰽⱅⱈⰟ ⰘⰽⰼⱈⰅⰟ ⰼⱁⰑⰄ ⰟⰕⰘⰑⰄⰟⰄⰘⰑⰎ ⰔⰰⰹⰉⰐ ⰟⰕⰀⰏ</span>
+      <span class="layer-content">ⰕⰘⰑⰄⰟ ⰽⱅⱈⰟ ⰘⰽⰽⱈⰅⰟ ⰽⱁⰑⰄ ⰟⰕⰘⰑⰄⰟⰄⰘⰑⰎ ⰔⰰⰹⰉⰐ ⰟⰕⰀⰏ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
-      <span class="layer-content">thody lthy hlkhey kood ythodydhol saiin ytam</span>
+      <span class="layer-label">Latin-script transliteration</span>
+      <span class="layer-content">thody kthy hkkhey kood ythodydhol saiin ytam</span>
     </div>
     <div class="layer-row layer-croatian">
       <span class="layer-label">Croatian</span>
@@ -228,7 +232,7 @@
     </div>
     <div class="layer-row layer-english">
       <span class="layer-label">Expanded Croatian</span>
-      <span class="layer-content">thod lth hlkhe d thodydh sai tam</span>
+      <span class="layer-content">thod kth hkkhe d thodydh sai tam</span>
     </div>
   </div>
 </div><div class="transcription-line">
@@ -241,10 +245,10 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰑⰕⰰⰹⰉⰐ ⰼⱁⰑⰄⰀⰎ ⰟⰕⰀⰎ ⰘⰅⰑⰄⰀⰓ ⰔⰑⰄⰟⰑⰕⰅⰑ ⰄⰰⰹⰉⰐ ⰚⰑⰌⰑⰃ</span>
+      <span class="layer-content">ⰑⰕⰰⰹⰉⰐ ⰽⱁⰑⰄⰀⰎ ⰟⰕⰀⰎ ⰘⰅⰑⰄⰀⰓ ⰔⰑⰄⰟⰑⰕⰅⰑ ⰄⰰⰹⰉⰐ ⰞⰑⰍⰑⰃ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">otaiin koodal ytal heodar sodyoteo daiin šokog</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -266,11 +270,11 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰕⰑⰄⰰⰹⰉⰐ ⰟⰕⰑⰄⰟ ⰼⱁⰑⰌⰑⰎ ⰚⰑⰄⰑⰎ ⰼⱁⰑⰽⰼⱈⰟⰟⰌⰑⰎ ⰑⰕⰰⰹⰉⰐ ⰄⰀⰓ Ⱏ</span>
+      <span class="layer-content">ⰕⰑⰄⰰⰹⰉⰐ ⰟⰕⰑⰄⰟ ⰽⱁⰑⰍⰑⰎ ⰞⰑⰄⰑⰎ ⰽⱁⰑⰽⰽⱈⰟⰟⰍⰑⰎ ⰑⰕⰰⰹⰉⰐ ⰄⰀⰓ Ⱏ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
-      <span class="layer-content">todaiin ytody kookol šodol koolkhyykol otaiin dar y</span>
+      <span class="layer-label">Latin-script transliteration</span>
+      <span class="layer-content">todaiin ytody kookol šodol kookkhyykol otaiin dar y</span>
     </div>
     <div class="layer-row layer-croatian">
       <span class="layer-label">Croatian</span>
@@ -278,7 +282,7 @@
     </div>
     <div class="layer-row layer-english">
       <span class="layer-label">Expanded Croatian</span>
-      <span class="layer-content">todai tod k šod lkhyyk tai r y</span>
+      <span class="layer-content">todai tod k šod kkhyyk tai r y</span>
     </div>
   </div>
 </div><div class="transcription-line">
@@ -291,11 +295,11 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰑⰌⰑⰓ ⰽⱅⱈⰅⰑⰄⰟ ⰼⱁⰑⰽⱂⱈⰟ ⰼⱁⰑⰌⰑⰎ ⰼⱁⰑⰕⰰⰹⰉⰐⰑⰕⰟⰌⰑⰎ ⰘⰑⰎ ⰄⰰⰹⰉⰐ</span>
+      <span class="layer-content">ⰑⰍⰑⰓ ⰽⱅⱈⰅⰑⰄⰟ ⰽⱁⰑⰽⱂⱈⰟ ⰽⱁⰑⰍⰑⰎ ⰽⱁⰑⰕⰰⰹⰉⰐⰑⰕⰟⰍⰑⰎ ⰘⰑⰎ ⰄⰰⰹⰉⰐ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
-      <span class="layer-content">okor ltheody koolphy kookol kootaiinotykol hol daiin</span>
+      <span class="layer-label">Latin-script transliteration</span>
+      <span class="layer-content">okor ktheody kookphy kookol kootaiinotykol hol daiin</span>
     </div>
     <div class="layer-row layer-croatian">
       <span class="layer-label">Croatian</span>
@@ -303,7 +307,7 @@
     </div>
     <div class="layer-row layer-english">
       <span class="layer-label">Expanded Croatian</span>
-      <span class="layer-content">k ltheod kupiti k taiinotyk žuč dati</span>
+      <span class="layer-content">k ktheod kupiti k taiinotyk žuč dati</span>
     </div>
   </div>
 </div><div class="transcription-line">
@@ -316,11 +320,11 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰼⱁⰑⰕⰑⰎ ⰘⰑⰄⰰⰹⰉⰐ ⰼⱁⰑⰌⰘⰅⰑⰄⰟ ⰘⰑ Ⱃ ⰘⰑⰄⰟⰽⱅⱈⰑⰎ Ⱄ ⰑⰎⰘⰵⰵⰕⰟ</span>
+      <span class="layer-content">ⰽⱁⰑⰕⰑⰎ ⰘⰑⰄⰰⰹⰉⰐ ⰽⱁⰑⰍⰘⰅⰑⰄⰟ ⰘⰑ Ⱃ ⰘⰑⰄⰟⰽⱅⱈⰑⰎ Ⱄ ⰑⰎⰘⰵⰵⰕⰟ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
-      <span class="layer-content">kootol hodaiin kookheody ho r hodylthol s olheety</span>
+      <span class="layer-label">Latin-script transliteration</span>
+      <span class="layer-content">kootol hodaiin kookheody ho r hodykthol s olheety</span>
     </div>
     <div class="layer-row layer-croatian">
       <span class="layer-label">Croatian</span>
@@ -328,7 +332,7 @@
     </div>
     <div class="layer-row layer-english">
       <span class="layer-label">Expanded Croatian</span>
-      <span class="layer-content">t hodai kheod čuvati r hodylth s lheet</span>
+      <span class="layer-content">t hodai kheod čuvati r hodykth s lheet</span>
     </div>
   </div>
 </div><div class="transcription-line">
@@ -341,10 +345,10 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰑⰎⰌⰵⰵⰑⰄⰟ ⰼⱁⰑⰌⰀⰎ ⰼⱁⰑⰄⰰⰹⰉⰐ ⰟⰌⰘⰑⰓ ⰟⰗⰀⰎ</span>
+      <span class="layer-content">ⰑⰎⰍⰵⰵⰑⰄⰟ ⰽⱁⰑⰍⰀⰎ ⰽⱁⰑⰄⰰⰹⰉⰐ ⰟⰍⰘⰑⰓ ⰟⰗⰀⰎ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">olkeeody kookal koodaiin ykhor yfal</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -366,11 +370,11 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰄⰰⰹⰉⰐ ⰽⰼⱈⰑⰎ ⰚⰰⰹⰐ ⰕⰘⰑⰎⰑⰎ</span>
+      <span class="layer-content">ⰄⰰⰹⰉⰐ ⰽⰽⱈⰑⰎ ⰞⰰⰹⰐ ⰕⰘⰑⰎⰑⰎ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
-      <span class="layer-content">daiin lkhol šain tholol</span>
+      <span class="layer-label">Latin-script transliteration</span>
+      <span class="layer-content">daiin kkhol šain tholol</span>
     </div>
     <div class="layer-row layer-croatian">
       <span class="layer-label">Croatian</span>
@@ -378,7 +382,7 @@
     </div>
     <div class="layer-row layer-english">
       <span class="layer-label">Expanded Croatian</span>
-      <span class="layer-content">dati lkh ša thol</span>
+      <span class="layer-content">dati kkh ša thol</span>
     </div>
   </div>
 </div><div class="transcription-line">
@@ -391,10 +395,10 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰟⰌⰅⰑⰎ ⰚⰅⰑ ⰼⱁⰑⰌⰑⰄⰟ ⰗⰑⰎⰄ</span>
+      <span class="layer-content">ⰟⰍⰅⰑⰎ ⰞⰅⰑ ⰽⱁⰑⰍⰑⰄⰟ ⰗⰑⰎⰄ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">ykeol šeo kookody fold</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -416,10 +420,10 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰟⰘⰅⰑⰌⰟ ⰚⰵⰵⰟ ⰟⰌⰵⰵⰟ ⰘⰅⰟ</span>
+      <span class="layer-content">ⰟⰘⰅⰑⰍⰟ ⰞⰵⰵⰟ ⰟⰍⰵⰵⰟ ⰘⰅⰟ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">yheoky šeey ykeey hey</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -441,11 +445,11 @@
     </div>
     <div class="layer-row layer-glagolitic">
       <span class="layer-label">Glagolitic</span>
-      <span class="layer-content">ⰑⰘⰑⰽⰼⱈⰟ ⰄⰰⰹⰉⰐ ⰘⰑⰽⰼⱈⰅⰟ</span>
+      <span class="layer-content">ⰑⰘⰑⰽⰽⱈⰟ ⰄⰰⰹⰉⰐ ⰘⰑⰽⰽⱈⰅⰟ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
-      <span class="layer-content">oholkhy daiin holkhey</span>
+      <span class="layer-label">Latin-script transliteration</span>
+      <span class="layer-content">ohokkhy daiin hokkhey</span>
     </div>
     <div class="layer-row layer-croatian">
       <span class="layer-label">Croatian</span>
@@ -453,7 +457,7 @@
     </div>
     <div class="layer-row layer-english">
       <span class="layer-label">Expanded Croatian</span>
-      <span class="layer-content">holkh dati holkhe</span>
+      <span class="layer-content">hokkh dati hokkhe</span>
     </div>
   </div>
 </div><div class="transcription-line">
@@ -469,7 +473,7 @@
       <span class="layer-content">ⰄⰰⰹⰉⰐ ⰘⰅⰑⰎ ⰘⰅⰑⰄⰰⰹⰐ</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">daiin heol heodain</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -487,14 +491,15 @@
 
     <!-- SOP Chain -->
     <section class="info-panel">
-      <h3>SOP Chain (Related Folios)</h3>
-      <p class="text-muted mb-md">Folios sharing ingredients with F51V:</p>
+      <h3>Related Folios by Shared Stems</h3>
+      <p class="text-muted mb-md">Source records sharing candidate ingredient stems with F51V:</p>
+      <p class="text-muted">Shared stems measure overlap; they do not establish procedural order.</p>
       <div class="sop-chain">
-        <a href="f111r.html" class="sop-link related">F111R (st, al, od)</a>
-<a href="f86v.html" class="sop-link related">F86V (st, al, od)</a>
-<a href="f108v.html" class="sop-link related">F108V (st, al, od)</a>
-<a href="f107v.html" class="sop-link related">F107V (st, al, od)</a>
-<a href="f107r.html" class="sop-link related">F107R (st, al, od)</a>
+        <a href="f111r.html" class="sop-link related">F111R (al, ctrr, od)</a>
+<a href="f86v.html" class="sop-link related">F86V (al, ctrr, od)</a>
+<a href="f108v.html" class="sop-link related">F108V (al, ctrr, od)</a>
+<a href="f107v.html" class="sop-link related">F107V (al, ctrr, od)</a>
+<a href="f107r.html" class="sop-link related">F107R (al, ctrr, od)</a>
 
       </div>
     </section>

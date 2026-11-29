@@ -50,8 +50,10 @@
       <!-- Text content -->
       <div class="text-content">
         <section class="interlinear-section">
-          <h2>Interlinear Decode</h2>
-          <p class="text-muted">4-layer format: Voynichese (EVA) > Croatian > Expanded > English</p>
+          <h2>Candidate Interlinear Reading</h2>
+          <p class="text-muted">Model layers: inherited EVA > proposed Croatian > expansion > English gloss.
+            Letter assignments and meanings remain unadjudicated. See the
+            <a href="https://github.com/denoflore/ZFD/blob/main/validation/evidence_audit/REPORT.md">current evidence audit</a>.</p>
           <div class="interlinear-block">
   <div class="line"><span class="label eva">EVA:</span> okchshy</div>
   <div class="line"><span class="label cro">CRO:</span> osthšy</div>
@@ -364,9 +366,11 @@
 
     <!-- Ingredients -->
     <section class="info-panel">
-      <h3>Ingredients Identified</h3>
+      <h3>Candidate Ingredients</h3>
+      <p class="text-muted">Glosses and status labels are inherited from the model's lexicon.
+        A label such as “confirmed” is not independent manuscript validation.</p>
       <table class="data-table">
-        <thead><tr><th>Stem</th><th>English</th><th>Latin</th><th>Category</th><th>Count</th><th>Status</th></tr></thead>
+        <thead><tr><th>Stem</th><th>English gloss</th><th>Latin gloss</th><th>Category</th><th>Count</th><th>Lexicon label</th></tr></thead>
         <tbody><tr><td><strong>st</strong></td><td>Stand / place / position</td><td><em>stare</em></td><td>general</td><td class="num">55</td><td><span class="tag tag-confirmed">CANDIDATE</span></td></tr>
 <tr><td><strong>ol</strong></td><td>oil</td><td><em>oleum</em></td><td>ingredient</td><td class="num">32</td><td><span class="tag tag-confirmed">CANDIDATE</span></td></tr>
 <tr><td><strong>y</strong></td><td>and/with</td><td><em>et</em></td><td>grammar</td><td class="num">30</td><td><span class="tag tag-confirmed">CANDIDATE</span></td></tr>
@@ -384,7 +388,7 @@
 
     <!-- Preparation Methods -->
     <section class="info-panel">
-      <h3>Preparation Methods</h3>
+      <h3>Proposed Preparation Methods</h3>
       <p class="text-muted">No preparation methods identified.</p>
     </section>
 
@@ -395,14 +399,15 @@
 
     <!-- SOP Chain -->
     <section class="info-panel">
-      <h3>SOP Chain (Related Folios)</h3>
-      <p class="text-muted mb-md">Folios sharing ingredients with F89R:</p>
+      <h3>Related Folios by Shared Stems</h3>
+      <p class="text-muted mb-md">Source records sharing candidate ingredient stems with F89R:</p>
+      <p class="text-muted">Shared stems measure overlap; they do not establish procedural order.</p>
       <div class="sop-chain">
-        <a href="f86v.html" class="sop-link related">F86V (k, st, al)</a>
-<a href="f108v.html" class="sop-link related">F108V (k, st, al)</a>
-<a href="f107v.html" class="sop-link related">F107V (k, st, al)</a>
-<a href="f108r.html" class="sop-link related">F108R (k, st, al)</a>
-<a href="f107r.html" class="sop-link related">F107R (k, st, al)</a>
+        <a href="f86v.html" class="sop-link related">F86V (al, ar, ctrr)</a>
+<a href="f108v.html" class="sop-link related">F108V (al, ar, ctrr)</a>
+<a href="f107v.html" class="sop-link related">F107V (al, ar, ctrr)</a>
+<a href="f108r.html" class="sop-link related">F108R (al, ar, ctrr)</a>
+<a href="f107r.html" class="sop-link related">F107R (al, ar, ctrr)</a>
 
       </div>
     </section>

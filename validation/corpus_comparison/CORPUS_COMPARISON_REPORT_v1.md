@@ -1,4 +1,9 @@
 # ZFD Corpus Comparison Report v1
+
+> [!IMPORTANT]
+> **Current corrigendum, 29 November 2026.** Historical exploratory comparison. Its reported corpus sizes, register mappings and language/provenance conclusions are not independently validated current measurements. The displayed comparison-corpus rows sum to 925,156 words, not the approximately 961,000 headline. The V27 source check also withdraws the earlier commodity aggregates. Use the current source-aware language audit and dated medical comparanda before making language-specific claims.
+>
+> [Current evidence audit](../evidence_audit/REPORT.md). The original historical text follows.
 ## Dundo Maroje + Ragusan Corpora Morphological Analysis
 **Date:** 2026-02-04
 **Analyst:** Claudette (Claude Opus 4.5)

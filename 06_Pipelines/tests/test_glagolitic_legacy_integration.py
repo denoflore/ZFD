@@ -28,12 +28,71 @@ def legacy(monkeypatch):
     # case, so root collection can safely include the other decoder suites.
     monkeypatch.syspath_prepend(str(ROOT))
     monkeypatch.syspath_prepend(str(LEGACY))
-    load_module('character_reference', LEGACY / 'character_reference.py', monkeypatch)
-    load_module('transliteration_engine', LEGACY / 'transliteration_engine.py', monkeypatch)
+    reference = load_module('character_reference', LEGACY / 'character_reference.py', monkeypatch)
+    engine = load_module('transliteration_engine', LEGACY / 'transliteration_engine.py', monkeypatch)
     corpus = load_module('legacy_corpus_integration', LEGACY / 'run_corpus.py', monkeypatch)
     site = load_module('legacy_edition_site', ROOT / 'voynich-edition' / 'scripts' / 'build_site.py', monkeypatch)
     data = load_module('legacy_edition_data', ROOT / 'voynich-edition' / 'scripts' / 'build_data.py', monkeypatch)
-    return SimpleNamespace(corpus=corpus, site=site, data=data)
+    return SimpleNamespace(corpus=corpus, site=site, data=data, reference=reference, engine=engine)
+
+
+def test_glagolitic_letters_follow_unicode_identity_in_every_reference(legacy):
+    # Letter identities come from the Unicode Glagolitic chart, independently
+    # of the proposed EVA correspondence. A self-consistent wrong map fails.
+    import unicodedata
+    expected = {
+        'Az': 'AZU', 'Est': 'YESTU', 'Izhe': 'IZHE', 'On': 'ONU',
+        'Uk': 'UKU', 'Yat': 'YATI', 'Yer': 'YERU', 'Buky': 'BUKY',
+        'Glagoli': 'GLAGOLI', 'Dobro': 'DOBRO', 'Kako': 'KAKO',
+        'Pokoj': 'POKOJI', 'Tvrdo': 'TVRIDO', 'Vede': 'VEDE',
+        'Zhivete': 'ZHIVETE', 'Zemlja': 'ZEMLJA', 'Slovo': 'SLOVO',
+        'Frt': 'FRITU', 'Xer': 'HERU', 'Sha': 'SHA', 'Dzelo': 'DZELO',
+        'Tsi': 'TSI', 'Chrv': 'CHRIVI', 'Shta': 'SHTA',
+        'Ljudie': 'LJUDIJE', 'Myslete': 'MYSLITE', 'Nash': 'NASHI',
+        'Rtsi': 'RITSI', 'I': 'I', 'Djerv': 'DJERVI', 'Yeri': 'YERI',
+        'Yu': 'YU',
+    }
+    saved = json.loads((LEGACY / 'data' / 'glagolitic_alphabet.json').read_text(encoding='utf-8'))
+    reference = legacy.reference.GLAGOLITIC_ALPHABET
+    assert set(saved['characters']) == set(reference)
+    for char, data in reference.items():
+        actual = unicodedata.name(char)
+        assert actual == 'GLAGOLITIC CAPITAL LETTER ' + expected[data['name']]
+        assert data['unicode'] == f'U+{ord(char):04X}'
+        assert data['unicode_name'] == actual
+        assert saved['characters'][char] == dict(data, codepoint=ord(char))
+    assert saved['eva_mapping'] == legacy.reference.EVA_TO_GLAGOLITIC
+    assert saved['statistics']['total_characters'] == len(reference)
+
+
+def test_glagolitic_renderer_uses_named_letters_without_alias_collisions(legacy):
+    import unicodedata
+    expected = {
+        'k': 'KAKO', 'l': 'LJUDIJE', 'm': 'MYSLITE', 'n': 'NASHI',
+        'o': 'ONU', 'r': 'RITSI', 's': 'SLOVO', 't': 'TVRIDO',
+        'c': 'TSI', 'sh': 'SHA', 'y': 'YERU', 'i': 'IZHE',
+    }
+    engine = legacy.engine.TransliterationEngine()
+    for eva, name in expected.items():
+        rendered, unknown, score = engine.eva_to_glagolitic(eva)
+        assert unknown == [] and score == 1.0
+        assert unicodedata.name(rendered) == 'GLAGOLITIC CAPITAL LETTER ' + name
+        assert legacy.reference.get_char_by_eva(eva) == rendered
+    selected = [data['eva'] for data in legacy.reference.GLAGOLITIC_ALPHABET.values()
+                if data['eva'] is not None]
+    assert len(selected) == len(set(selected))
+
+
+def test_glagolitic_round_trip_preserves_intended_named_letter_values(legacy):
+    engine = legacy.engine.TransliterationEngine()
+    # In particular, actual Kako must never reverse to l and Sha to y.
+    assert engine.glagolitic_to_latin('ⰍⰎⰏⰐⰜⰝⰞⰛⰟⰡⰣ') == 'klmncčšštyěju'
+    assert engine.glagolitic_to_latin('ⰽⰾⰿⱀⱌⱍⱎⱋⱏⱑⱓ') == 'klmncčšštyěju'
+    for eva, latin in [('kosti', 'kosti'), ('shol', 'šol'), ('cth', 'kth'),
+                       ('cph', 'kph'), ('ckh', 'kkh'), ('cfh', 'kfh')]:
+        word = engine.transliterate_word(eva)
+        assert word.latin == latin
+        assert word.unmapped == []
 
 
 def run_cli(script, *args):

@@ -21,21 +21,22 @@ The 28 November branch integration preserves the current candidate edition and s
 
 Computational linguistics, statistical text analysis, geometric palaeography, historical corpus comparison and economic-documentary research on Beinecke MS 408.
 
-**Research status:** Implemented, reproducible candidate decipherment with ongoing linguistic, palaeographic and historical validation. Initial pre-release: August 2025. Latest integrated computational audit: 23 November 2026.
+**Research status:** Implemented, reproducible candidate decipherment with ongoing linguistic, palaeographic and historical validation. Initial pre-release: August 2025. Recipe/compiler audit: 23 November 2026. Latest language, source and rendering audit: **29 November 2026**.
 
 ## Abstract
 
 ZFD investigates whether Voynichese can be represented as a position-sensitive shorthand system derived from the Croatian Glagolitic scribal tradition, with Slavic grammatical structures and Latin pharmaceutical vocabulary. The proposed functional reading is an apothecary and procedural register. The repository makes this hypothesis testable through explicit character mappings, morphological parsers, aligned readings, comparison corpora, negative controls and inspectable folio-level outputs.
 
-A complementary investigation compares the proposed readings against the historical economy of the Adriatic, especially Ragusan government, customs and trade records. These sources offer a materially different test from internal word statistics: whether candidate substances, technical vocabulary, professional roles and supply infrastructure are attested in the historical setting proposed for the manuscript. Earlier comparative results and the latest emitted-stem audit are presented separately.
+A complementary investigation compares the proposed readings against the historical economy of the Adriatic, especially Ragusan government, customs and trade records. These sources offer a materially different test from internal word statistics: whether candidate substances, technical vocabulary, professional roles and supply infrastructure are attested in the historical setting proposed for the manuscript. The 29 November source check rejects the earlier aggregate commodity counts, including the supposed aloe and rose attestations. Page-verified medical records remain useful historical context. A separate, directly relevant comparison is now identified in dated Croatian Glagolitic medical-recipe manuscripts.
 
 The research distinguishes transcription, morphological coverage, linguistic identity, semantic interpretation, material availability and geographical attribution. Each requires its own evidence. The present results establish a reproducible research programme and motivate further testing of the proposed interpretation.
 
-[Complete research paper](papers/ZFD_COMPLETE_PAPER.pdf) · [Methodology](METHODOLOGY.md) · [Integrated audit](validation/compiler_audit/INTEGRATION_2026-11-23.md) · [Machine-readable results](validation/compiler_audit/RESULTS_2026-11-23.json) · [Historical commodity study](validation/corpus_comparison/V27_TRIPLE_PROVENANCE_LOCK_REPORT.md)
+[Historical research paper, with superseded claims](papers/ZFD_COMPLETE_PAPER.pdf) · [Methodology](METHODOLOGY.md) · [Integrated audit](validation/compiler_audit/INTEGRATION_2026-11-23.md) · [Machine-readable results](validation/compiler_audit/RESULTS_2026-11-23.json) · [Current evidence audit](validation/evidence_audit/REPORT.md) · [Source-checked historical records](validation/evidence_audit/V27_SOURCE_AUDIT.md)
 
 ## Contents
 
 - [Research questions and methodology](#research-questions-and-methodology)
+- [Dated Croatian medical comparanda](#dated-croatian-medical-comparanda)
 - [Geometric and behavioural palaeography](#geometric-and-behavioural-palaeography)
 - [Functional transcription model](#functional-transcription-model)
 - [Validation results](#validation-results)
@@ -67,6 +68,22 @@ The project documents falsification criteria, successive mapping revisions, posi
 A stronger test than isolated word recognition is whether a fixed model yields previously unseen, contextually coherent and independently assessable readings, while competing language, genre and geographical explanations are given comparable opportunities to succeed. This is the basis for the remaining validation work.
 
 <a id="why-glagolitic-the-evidence"></a>
+## Dated Croatian medical comparanda
+
+An independently published 2024 study by Marija-Ana Dürrigl and Stella Fatović-Ferenčić identifies medical recipes in Croatian Glagolitic miscellanies. Its manuscript descriptions on pp. 22–23 provide unusually direct comparison targets for the proposed genre:
+
+| Witness | Reported date and language/script features | Comparison value |
+|---|---|---|
+| HAZU IV d 56 | Fourteenth century; Čakavian Croatian with occasional Church Slavonic features; semi-uncial | A dated Croatian medical-recipe witness in a semi-uncial hand |
+| HAZU IV d 55 | Fifteenth century; varied formal and cursive writing, with Latin-script additions | A comparison for practical recipes across script and language layers |
+| Žgombićev zbornik, HAZU VII 30 | Mid-sixteenth century, with medical additions | A later control for persistence and change of the recipe tradition |
+
+The first two witnesses are associated with the Novi Vinodolski area. They establish that the relevant Croatian medical genre exists, while also showing why Croatian language and Ragusan provenance require separate tests. They have **not** yet been acquired as an adjudicated training set or compared blindly with MS 408. Similar genre alone cannot identify a language or a manuscript's origin.
+
+The study also supplies a specific bilingual medical locus: **IV d 56, f. 10r–v**, reproduced on printed p. 27 and note 29, explicitly contrasts Latin `cilidonie` with Croatian `rosopastь` and includes preparation instructions. This is an independently published comparison passage for a mixed medical register. No corresponding Voynich reading is established by this audit.
+
+Sources and an explicit comparison protocol: [medical comparanda dossier](docs/CROATIAN_MEDICAL_COMPARANDA.md); [original article](https://hrcak.srce.hr/325727), *Slovo* 74 (2024), 17–43, [DOI 10.31745/s.74.5](https://doi.org/10.31745/s.74.5).
+
 ## Geometric and behavioural palaeography
 
 <p align="center">
@@ -80,7 +97,9 @@ The comparative exemplars include Hrvoje's Missal (c. 1404), the Vinodol Code (1
 
 The February physical hand study reports inspection of more than 40 gallows instances, 15 `aiin` tokens and over 70 baseline-character samples across five sections. It records internal structure in `aiin`, neighbouring stroke fusion, and ambiguity between i/n/r/l forms at the available resolution. No standard abbreviation marks were observed on the sampled gallows; the specific cluster-abbreviation hypothesis remained physically ambiguous. Stroke fusion can be consistent with practiced writing without independently proving author identity, linguistic identity or intent.
 
-Sources: [behavioural palaeographic study](papers/VOYNICH_GLAGOLITIC_PALEOGRAPHIC_ANALYSIS.md), [script comparison](WHY_GLAGOLITIC.md), [glyph correspondence map](mapping/GLYPH_MAPPING_GLAGOLITIC_VOYNICH.md), [palaeographic transcription specification](09_CC_Instructions/PALEOGRAPHIC_TRANSCRIPTION_SPEC.md), [geometric test implementation](validation/phase4_geometric.py) and [geometric results](validation/results/phase4_geometric_results.json).
+The 29 November audit also corrects the legacy renderer's Unicode assignments: Kako, Sha, Tsi, Chrivi, Shta, Yat and Yu had several wrong code points or reverse mappings. Correct display characters are necessary for inspectable output, but cannot validate a Voynich-to-Glagolitic correspondence. The prior eight-test proof and unsupported attribution of a specialist's opinion are withdrawn in the current [script review](WHY_GLAGOLITIC.md).
+
+Sources: [physical gallows study](transcription/hand_sheet/01_GALLOWS_STUDY.md), [behavioural palaeographic study](papers/VOYNICH_GLAGOLITIC_PALEOGRAPHIC_ANALYSIS.md), [script comparison](WHY_GLAGOLITIC.md), [glyph correspondence map](mapping/GLYPH_MAPPING_GLAGOLITIC_VOYNICH.md), [palaeographic transcription specification](09_CC_Instructions/PALEOGRAPHIC_TRANSCRIPTION_SPEC.md), [geometric test implementation](validation/phase4_geometric.py) and [geometric results](validation/results/phase4_geometric_results.json).
 
 <a id="the-key-three-layer-shorthand-system"></a>
 ## Functional transcription model
@@ -93,7 +112,7 @@ Yale scan → EVA source → ZFD orthography → morphological decomposition
                          [operator] + [stem / abbreviation] + [suffix]
 ```
 
-The [character map](mapping/FINAL_CHARACTER_MAP_v1.md) specifies candidate correspondences; the [historical methodology](METHODOLOGY.md) records examples including the proposed medial gallows expansions and the bone-related `kost` interpretation. These are model assignments, not independent confirmations of the corresponding phonemes.
+The [working character map](mapping/FINAL_CHARACTER_MAP_v1.md) records candidate correspondences, medial gallows expansions and lexical targets including the bone-related `kost` interpretation. The [current methodology](METHODOLOGY.md) defines the processing and evaluation boundaries. The mappings are model assignments, not independent confirmations of the corresponding phonemes.
 
 The repository maintains three distinct processing implementations:
 
@@ -114,8 +133,8 @@ The outputs distinguish exact, stem/suffix, partial, compound and unresolved rea
 | Transcription compiler versus project hand anchors | 621 / 735 = **84.4898%** | Five anchors, all 129 rows, no skipped rows; the anchors informed the rules and are not independent held-out translations |
 | Recipe decoder, canonical source union | 46,578 / 48,379 = **96.2773%** | Combined full/partial parser-score coverage, including overlapping sources |
 | Recipe decoder, preferred-LSI comparison | 35,568 / 36,959 = **96.2364%** | One preferred transcription per line, across 226 LSI identifiers |
-| Blind-decode, frozen CSV configuration | **5/5** folios | Discrimination against the three declared baselines |
-| Blind-decode, shipping CSV configuration | **4/5** folios | The f23v comparison fails the declared z-score gate |
+| Blind-decode, frozen CSV configuration | **5/5** folios | Pass original per-comparison gates against the three baselines; not familywise significance |
+| Blind-decode, shipping CSV configuration | **4/5** folios | f23v fails the original z-score gate; not a semantic-accuracy measure |
 | Committed recipe output | **244 / 244** files | Byte-identical regeneration, including whole-page aliases and panels |
 | Reader completion tests (23 November audit) | **97 passed** | Software regression and output checks, not independent semantic validation |
 
@@ -149,6 +168,10 @@ The v3 test pins each CSV lexicon by SHA-256 and explicitly enables or disables 
 
 These are unweighted means across five folios. The ordering real > character-shuffled > synthetic EVA > random Latin holds on every folio under both configurations. Under the shipping configuration, f23v versus character shuffling has z = 1.53 and empirical p = 0.0323. The declared rule requires both z ≥1.645 and p <0.05, so that folio is labelled WEAK. The permissive shipping configuration also matches many null tokens; absolute coverage alone is insufficient evidence.
 
+The quantity called “coherence” is a weighted combination of recognised stems, operator-type diversity, model-assigned gloss categories and assigned confidence. It is a **bag-of-token score**: the new diagnostic permutes token order and reproduces the original score exactly in all ten folio/configuration cases. It therefore does not measure sentence syntax or ordered procedural meaning.
+
+Each baseline has only 30 null draws, so the minimum plus-one empirical p-value is 1/31 = 0.032258, stored as 0.0323. A subsequent Holm diagnostic rejects none of the 15 comparisons within either configuration, or the combined 30. This is a post hoc multiplicity check, not a change to the archived decision rule. The coarse p-value resolution and absence of adjusted rejection do not establish equivalence with the controls. See the [new audit and diagnostic receipt](validation/evidence_audit/REPORT.md).
+
 [Current report and per-folio tables](validation/blind_decode_test/results_v3/V3_DUAL_CONFIG_REPORT.md) · [Machine-readable receipt](validation/blind_decode_test/results_v3/v3_dual_config_results.json)
 
 ### Transcription robustness: non-discriminating
@@ -177,15 +200,29 @@ The operator diagonal ratio is 3.03 on real text versus 12.92 on shuffled glyphs
 
 ### Decoy-language comparison
 
-The June 2026 Tier 1 test holds the EVA-to-phoneme key fixed, excludes the ZFD lexicon, and compares all 6,385 word types across 201 folios against Croatian, Slovenian, Czech, Slovak, Polish, Italian and Latin dictionaries under identical rules. Each language is calibrated against its own character-shuffled null.
+The 29 November audit corrects the June input omissions without refitting the phoneme key or candidate-specific preprocessing. Its primary selection uses the shared reader adapter: **37,892 tokens, 8,079 types and 5,221 selected records across 226 preferred-LSI identifiers**. Its raw-source sensitivity selection has **43,246 tokens and 8,386 types across 201 files**. The old raw tokenizer omitted 7,435 retained occurrences and 2,001 types; one old-only `opal` occurrence came from an angle-bracket comment. The Latin loader also skipped a genuine first entry in its headerless input.
 
-**Result: no Croatian advantage at this resolution.** All seven languages lift 3.5–4.9× over their nulls with overlapping confidence intervals; Croatian is 4.07 [3.06–5.56], and Latin is nominally highest at 4.93. The uniform lift shows that character ordering matters to this dictionary-matching procedure. It does not by itself exclude every constructed text or identify a source language. The proposed Tier 2 refit across candidate languages remains future work.
+The `prefix4` rule matches an exact stored entry, or the **entire decoded candidate**, at least four characters long, as a prefix of a stored entry. It does not simply compare the first four letters. Each language uses the same decoded candidates and is calibrated against its own character-shuffled matches.
 
-[Decoy-language report](validation/decoy_language_test/DECOY_TEST_REPORT.md)
+| Dictionary | Real token-weighted match rate | Shuffled match rate | Real/null lift | Conditional 95% interval |
+|---|---:|---:|---:|---|
+| Croatian | 22.5747% | 6.0136% | 3.7539 | 2.7104–5.5138 |
+| Slovenian | 26.3063% | 8.1125% | 3.2427 | 2.4469–4.3291 |
+| Czech | 34.6036% | 10.9390% | 3.1633 | 2.5133–4.0064 |
+| Slovak | 31.7112% | 9.8825% | 3.2088 | 2.4942–4.0992 |
+| Polish | 38.6150% | 10.2977% | 3.7499 | 2.9580–4.8528 |
+| Italian | 24.8971% | 6.4684% | 3.8490 | 2.8612–5.3926 |
+| Latin | 21.0994% | 3.7158% | 5.6783 | 3.8165–8.1527 |
+
+**No Croatian advantage is established.** All six paired Croatian-minus-control lift intervals include zero in the primary selection. Exact-entry matching and the raw-source sensitivity do not establish Croatian superiority over the full comparison set either.
+
+These exploratory intervals use 500 paired word-type bootstrap resamples with the original token frequencies attached. They hold three null shuffles per type fixed, use the same resampled types across languages and do not measure variation across manuscript hands or pages. Dictionary size and form coverage differ: the comparison uses unexpanded Hunspell entries for six languages and a Latin stem list, with legacy ASCII folding. There is no matched Old Croatian dialect corpus or equally refitted competitor model. The intervals are conditional on these inputs; they are not probabilities of language identity.
+
+[Audit and limitations](validation/evidence_audit/REPORT.md) · [Exact results and input hashes](validation/evidence_audit/LANGUAGE_AUDIT_2026-11-29.json) · [June historical comparison](validation/decoy_language_test/DECOY_TEST_REPORT.md)
 
 ### Semantic falsification and the bone-related reading
 
-The historical protocol asks whether the proposed Croatian `kost` (bone) reading clusters in the pharmaceutical sections. The November decoder emits `kost` 20 times in the canonical extraction and 15 in preferred LSI; the separate `ost` form is emitted 3,599 and 2,618 times respectively. Latin-field detections, substring matches and stem emissions are distinct measurements. The November count audit does not recompute the historical clustering test. A new test should freeze its exact forms, section assignments, denominator and null comparison before calculating significance.
+The historical protocol asks whether the proposed Croatian `kost` (bone) reading clusters in the pharmaceutical sections. The November decoder emits `kost` 20 times in the canonical extraction and 15 in preferred LSI; the separate `ost` form is emitted 3,599 and 2,618 times respectively. Latin-field detections, substring matches and stem emissions are distinct measurements. The November count audit does not recompute the historical clustering test. The separate Phase 5 audit corrects the f100–f102 range selection and exact folio-side joins; its old al/ar semantic heuristic still fails and lacks balanced, adjudicated image controls. A new test should freeze its exact forms, section assignments, denominator and null comparison before calculating significance.
 
 The [Latin pharmaceutical vocabulary study](analysis/LATIN_PHARMACEUTICAL_VOCABULARY.md) and [worked folio cases](05_Case_Studies/CASE_STUDIES.md) retain the candidate semantic readings. For current exact output, use the folio records rather than historical counts from a different parser.
 
@@ -220,92 +257,70 @@ Additional comparisons include Beinecke MS 650 (15th-century Latin pharmaceutica
 
 The [temporal and register study](validation/corpus_comparison/REMAINING_ANALYSES_REPORT_v1.md) reports zero detected Italian loanwords under its ZFD selection and also zero in the 1540s Vetranović comparator. Absence under this test is therefore not a sufficient chronological cutoff. The same report identifies limitations in direct jat diagnosis, including EVA ambiguities and contaminated matches. The radiocarbon date of the parchment is separate evidence.
 
-See also [statistics](STATISTICS.md), [Croatian proof kit](validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md) and [CATMuS comparison](validation/catmus_report.md).
+See also [statistics](STATISTICS.md), [current Croatian evidence dossier](validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md) and [CATMuS comparison](validation/catmus_report.md).
 
 ## Historical comparison method
 
 ### Comparative trade, customs and import records
 
-The historical-economic investigation asks a narrower and independently testable question: **could the proposed pharmaceutical vocabulary describe materials and practices available in the relevant medieval Adriatic economy, and does the joint distribution distinguish Ragusa from alternative settings?**
+The documentary question is whether proposed materials and practices occur in a plausible historical setting, and whether a properly controlled comparison could distinguish Ragusa from other settings. The present evidence does not establish that geographical distinction.
 
-The principal primary-source corpus is *Monumenta spectantia historiam Slavorum meridionalium*, vol. XXVII, *Monumenta Ragusina: Libri Reformationum*, tomus III, covering 1359–1364 (Zagreb, 1895/1896 edition, editors Joannes Tkalčić, Petrus Budmani and Josephus Gelcich as recorded in the project's source description). This is a collection of governmental administrative records, not a pharmaceutical manual. It predates the manuscript's 1404–1438 radiocarbon parchment interval by decades and provides evidence of the preceding trade and regulatory environment.
+The principal source is *Monumenta spectantia historiam Slavorum meridionalium*, vol. XXVII, *Monumenta Ragusina: Libri Reformationum*, tomus III, **1359–1364**, Zagreb, **1895**. Both scanned title pages read 1895; OCR corrupts their dates. The preface, dated 10 December 1895, credits Josip Gelcich with proofreading against the original and supplementing passages. Names associated with the wider series should not be presented as three joint editors of this particular volume.
 
-The February commodity study applies Latin root and inflectional matching to the digitized records, extracting context windows of 80 characters on either side for semantic screening. It reports a 60-term commodity and infrastructure extraction. The source is independently accessible as [Internet Archive edition/OCR](https://archive.org/details/monumentaspecta09unkngoog) and [downloadable OCR text](https://archive.org/download/monumentaspecta09unkngoog/monumentaspecta09unkngoog_djvu.txt). The related [Liber Statutorum comparison](validation/corpus_comparison/REMAINING_ANALYSES_REPORT_v1.md) provides a regulatory corpus whose historical starting date is 1272; its compiled text should not be treated as a single-year import register.
-
-These sources distinguish four questions: the occurrence of a commodity name, its administrative or commercial context, evidence of a specific import transaction, and the actual presence of a corresponding reading in MS 408. A word count is not a cargo count, import volume or number of unique transactions. The V27 report gives 156,914 words, whereas the earlier extraction reports 158,612; use the denominators and matching conventions of each source report until their tokenization is reconciled.
+The audit pins the [exact OCR](https://archive.org/download/monumentaspecta09unkngoog/monumentaspecta09unkngoog_djvu.txt) at 1,031,397 bytes, SHA-256 `084c15ad7cb411ca0ddd5d56c67f9c2a2c58cd821f90781d78de32cd2e157bf9`. Its **159,950 raw whitespace tokens** include modern front matter and the index. That inventory does not validate either earlier historical-corpus denominator, 156,914 or 158,612, without the missing preprocessing.
 
 ### Direct commodity concordance
 
-The following table compares the February V27 aggregate term counts with the November preferred-LSI emitted-stem counts. The latter are generated under one specific active lexicon; zero means no emission of the listed form(s) in that run, not a demonstration that the substance is absent from the manuscript. The statutory counts are the earlier report's narrower searches and are not normalized to the V27 aggregate root definitions.
+The earlier V27 aggregate table is **withdrawn as commodity evidence**. Reproducing a substring search does not verify the historical sense of its matches. The source audit finds:
 
-| Material | V27 Latin search | V27 mentions | Statutory comparison* | Preferred-LSI emitted form | Emissions |
-|---|---|---:|---:|---|---:|
-| Salt | sal/sale/salis | 523 | 482 | sal | 9 |
-| Water | aqua | 67 | 66 | ar; aq | 997; 0 |
-| Honey | mel/melle | 72 | 73 | mel | 0 |
-| Wine | vinum/vino | 63 | 106 | vin | 0 |
-| Wax | cera/cerae | 20 | 64 | cer; cera | 0; 0 |
-| Oil | oleum/oleo | 11 | not reported | ol | 2,726 |
-| Pepper | piper | 2 | not reported | pip; piper | 0; 0 |
-| Iron | ferrum/ferro | 22 | not reported | fer | 0 |
-| Silver | argentum/argent- | 28 | not reported | arg | 2 |
-| Rose | rosa | 2 | 2 | ros | 4 |
-| Aloe | aloe | 1 | not reported | aloe; aloin | 3; 0 |
+| Previous interpretation | What the pinned source actually shows |
+|---|---|
+| 523 salt mentions | `sal` 403 + `sale` 75 + `salis` 45 double-count nested matches; the strings also occur in salaries, greetings and other unrelated words |
+| 72 honey mentions | `mel` substrings include `melius`, `meliorem` and `Melita`; no whole `mel` or `melle` token is found by this particular diagnostic |
+| 28 silver mentions | Six `argentum` matches are counted again in the 22 `argent` matches |
+| One aloe attestation | OCR `galoe`; the print reads `galee` in galley-work payments, p. 46 / scan n56 |
+| Two rose attestations | A personal-name corruption, p. 14 / n24, and `gross.` monetary wording, p. 19 / n29 |
+| Two pepper-root mentions used as commodity matches | One `piperata` entry; one `pipere` reference in a gift proposal marked `cassum`, p. 261 / n271 |
+| Route and weight counts | Direction words also mark local property boundaries; `uncia` occurs inside unrelated words; `libra` includes modern “library” front matter |
 
-*Earlier Liber Statutorum extraction, as reported in the February remaining analyses; counts are search results, not a matched normalization or measure of commodity abundance.*
+Oil, wine and wax have real references, but their earlier aggregate searches also contain unrelated matches. Failed OCR searches cannot establish complete historical absence. The [source audit](validation/evidence_audit/V27_SOURCE_AUDIT.md) supplies all rare hits, printed pages, scans, exact search rules, classification notes and a reproducible JSON receipt.
 
-Generic oil and water forms are frequent in the model but not geographically specific. Rose and aloe are more particular candidates, yet their occurrence alone is not unique to Ragusa. Pepper, wax, honey, wine and iron are important negative comparisons: an earlier lexicon-level correspondence does not imply an actual current stem emission. The table records the missing matches rather than substituting related terms or presumed recipes.
+The recipe decoder's emitted candidates remain a separate, reproducible inventory:
 
-The [November machine-readable receipt](validation/compiler_audit/RESULTS_2026-11-23.json) contains the emitted form, count and per-locus breakdown. It provides a separate Latin-match field, which must not be added to stem counts without an explicit overlap definition.
+| Assigned candidate | Preferred-LSI form(s) | Emissions |
+|---|---|---:|
+| Salt | sal | 9 |
+| Water | ar; aq | 997; 0 |
+| Oil | ol | 2,726 |
+| Bone-related forms | kost; ost | 15; 2,618 |
+| Resin candidate | stor | 108 |
+| Rose candidate | ros | 4 |
+| Aloe candidate | aloe; aloin | 3; 0 |
+| Honey, wine, wax, pepper and iron candidates | mel; vin; cer/cera; pip/piper; fer | 0 for each listed form |
+| Silver candidate | arg | 2 |
+
+These are assigned model outputs, not independently translated words. Their counts come from the [recipe audit](validation/compiler_audit/RESULTS_2026-11-23.json). The failed aloe/rose archival searches cannot be paired with those outputs to create an independent concordance. Statutory totals from the earlier *Liber Statutorum* extraction also remain unvalidated until the same contextual audit is performed.
 
 ### Supply routes, professional infrastructure and regulation
 
-| Documentary search | V27 mentions | Reported historical interpretation |
-|---|---:|---|
-| ponente | 83 | Western Mediterranean trade vocabulary |
-| levante | 53 | Eastern Mediterranean trade vocabulary |
-| navig- | 52 | Navigation, shipping and related regulation |
-| mercat- | 50 | Merchants and market activity |
-| venetia/veneti | 10 | Venetian relations |
-| dohana | 8 | Customs administration |
-| gabella | 7 | Duties or taxation |
-| libra | 20 | Weight-related vocabulary |
-| uncia | 6 | Weight-related vocabulary |
-| speciari- | 4 | Apothecaries/spice dealers |
-| medic- | 8 | Physicians and related medical roles |
+Specific records supply firmer historical evidence than the withdrawn aggregate counts:
 
-The February report identifies the named apothecaries Francisci speciarii and Paulucius speciarius in property records and physician recruitment in Council material. Such entries are evidence of a pharmaceutical and medical professional environment; they are not ownership marks in MS 408.
-
-The reported western and eastern route vocabulary, customs offices, duties and weights support investigation of supply infrastructure. They do not individually attest every exotic substance proposed in the model.
-
-The broader February comparison separates candidate materials by likely supply class:
-
-| Supply class | Candidate substances | Evidence boundary |
+| Source record | Verified content | Scope |
 |---|---|---|
-| Common bases and regulated materials | Salt, water, honey, wine, oil, wax | Frequent or historically documented commodities with low geographical specificity |
-| Eastern Mediterranean and long-distance trade candidates | Storax, myrrh, frankincense, galbanum, mastic, camphor, ginger, cinnamon, anise, coriander | Historical source report proposes route compatibility; individual import transactions are not established by route counts |
-| Locally obtainable botanical candidates | Sage, mint, rosemary, lavender, fennel, rue, hyssop, mallow, wormwood, elder, plantain, verbena | Local availability is an alternative to import; a missing administrative mention does not prove cultivation or manuscript presence |
-| Mineral and metal candidates | Alum, copper, sulfur, lime, iron, silver | Bulk trade and pharmaceutical use require separate contextual evidence |
+| [7 August 1359, p. 4 / n14](https://archive.org/details/monumentaspecta09unkngoog/page/n14/mode/1up) | Council authorizes recruitment of `uno medico cirogico` and negotiation of salary and terms through merchants outside Ragusa | Municipal medical recruitment decision |
+| [1363 section, p. 328 / n338](https://archive.org/details/monumentaspecta09unkngoog/page/n338/mode/1up) | Property decision headed `Possessio Francisci speciarii` | A named apothecary/spice dealer; heading and body repeat the same person |
+| [p. 332 / n342](https://archive.org/details/monumentaspecta09unkngoog/page/n342/mode/1up) | `Paulucius speciarius` in property shares | A second named practitioner |
+| [p. 333 / n343](https://archive.org/details/monumentaspecta09unkngoog/page/n343/mode/1up) | `Blasius Francisci speciarii` | A related personal-name entry, not a fourth independent pharmacy |
 
-The earlier report's anise search returned 39 `anis` hits, screened as personal-name contexts rather than spice attestations. This is an important example of why lexical matching alone is insufficient. The audited current decoder emits `stor` 108 times across 72 preferred-LSI identifiers (132 across 82 identifiers in the overlapping canonical union). This is a potentially valuable resin candidate, not a direct V27 storax import attestation or a confirmed theriac formula.
+The [official Mala braća museum account](https://malabraca.com/muzej/) describes approximately 2,000 recipes, pharmaceutical instructions and notes. It identifies pharmacopoeias, travellers, Ragusan captains and physicians as recipe sources, and Venice as a substantial source of drugs. It also reports the loss of much early documentation in the 1667 fire. These are independently inspectable statements about the institution. They do not date every extant recipe, establish exclusive Ragusan ingredients or connect MS 408 with the pharmacy.
 
 ### Three-source comparison: documentary, institutional and manuscript evidence
 
-The February study, historically titled **V27 Triple Provenance Lock**, compared V27 commodity terms, a compiled Franciscan pharmacy ingredient inventory, and the proposed ZFD lexicon. It reported 11 three-source correspondences. The original report is preserved, including its broader historical counts and proposed local/import classification.
+The February “Triple Provenance Lock” combined substring counts, an assembled pharmacy ingredient list and the proposed decoder lexicon. Its rare aloe/rose matches fail source review; the pharmacy list is not a dated, page-level archival inventory; and the decoder's ingredient meanings are assignments within the model. The old 11-match and 32/34 confirmation claims therefore do not provide an independent provenance test.
 
-Its matching protocol is principally inventory-based, not an independent held-out translation test. The reported 34 pharmacy ingredients, 39 two-or-more-source correspondences and 32/34 confirmation summary also require reconciliation before a single aggregate confirmation percentage can be treated as established. The November emitted-form concordance above is the current computational comparison. Modern pharmacy products and historical institutional descriptions also have different temporal scopes.
+A defensible future comparison would record each source date, page, original text, commodity sense and transaction type; deduplicate repeated references; sample equivalent alternative-port sources; and freeze the decoder before evaluating held-out readings. It would test complete combinations and procedures, including missing or contradictory matches. Those requirements are proposed work, not a completed source-specificity result.
 
-A stronger geographical and chronological test would:
-
-1. Establish source edition, date, page or record ID, original Latin text, morphological search pattern, and commodity sense for each archival hit.
-2. Separate actual import, export, customs tariff, local production, general commodity reference and personal-name or unrelated uses.
-3. Compare Ragusa with dated, similarly sampled Adriatic and Mediterranean archival corpora, including Venetian and other regional alternatives; control for genre, common medieval commodities and differing OCR quality.
-4. Freeze the decoding map and comparison vocabulary before held-out evaluation; assess joint material combinations, preparation vocabulary, counts, dates and uncertainty against matched alternative models.
-5. Publish the transaction/context annotations, source denominators, exact emitted folio records, comparison procedure and adverse cases.
-
-The present documentary evidence establishes a useful historical comparison programme. The discriminative power of rare joint commodity combinations against other ports remains to be measured; it cannot be assumed from the existence of trade routes.
-
-**Source material:** [February V27 commodity report](validation/corpus_comparison/V27_TRIPLE_PROVENANCE_LOCK_REPORT.md), [ingredient cross-match](validation/corpus_comparison/V27_INGREDIENT_CROSSMATCH.md), [statutory and temporal comparison](validation/corpus_comparison/REMAINING_ANALYSES_REPORT_v1.md), [Franciscan pharmacy monograph](10_Supplementary/Ljekarna_Male_Brace_Monograph.md), [current recipe audit](validation/compiler_audit/COMPILER_AUDIT_2026-11-23.md).
+The historical reports remain explicitly labelled records of earlier work: [V27 report](validation/corpus_comparison/V27_TRIPLE_PROVENANCE_LOCK_REPORT.md), [ingredient cross-match](validation/corpus_comparison/V27_INGREDIENT_CROSSMATCH.md), [statutory study](validation/corpus_comparison/REMAINING_ANALYSES_REPORT_v1.md). The current authority is the [29 November source audit](validation/evidence_audit/V27_SOURCE_AUDIT.md).
 
 ### The Ingredient Match
 
@@ -378,7 +393,8 @@ For the distinct CSV-pipeline control experiments:
 python validation/blind_decode_test/run_test_v3.py
 python validation/transcription_robustness/run_robustness.py
 python validation/transcription_robustness/run_layer_stratified.py
-python validation/decoy_language_test/run_decoy_test.py
+python validation/evidence_audit/audit_language_specificity.py --output /tmp/zfd-language-audit.json
+python validation/evidence_audit/v27_source_audit.py --fetch --output /tmp/zfd-v27-audit.json
 ```
 
 [Integration receipts](validation/compiler_audit/INTEGRATION_2026-11-23.md) · [Reader completion and test receipts](validation/folio_reader/COMPLETION_2026-11-23.md) · [Transcription methodology](transcription/METHODOLOGY.md) · [Version history](CHANGELOG.md)
@@ -403,7 +419,7 @@ The shipping CSV remains 212 rows / 208 distinct forms. The older folio branch's
 
 | Research material | Source |
 |---|---|
-| Complete paper and supplementary material | [Paper PDF](papers/ZFD_COMPLETE_PAPER.pdf) · [Markdown](papers/ZFD_COMPLETE_PAPER.md) · [Supplement PDF](papers/ZFD_SUPPLEMENTARY_MATERIALS.pdf) · [Supplement Markdown](papers/ZFD_SUPPLEMENTARY_MATERIALS.md) |
+| Historical paper and supplementary material; see current audit for superseded claims | [Paper PDF](papers/ZFD_COMPLETE_PAPER.pdf) · [Markdown](papers/ZFD_COMPLETE_PAPER.md) · [Supplement PDF](papers/ZFD_SUPPLEMENTARY_MATERIALS.pdf) · [Supplement Markdown](papers/ZFD_SUPPLEMENTARY_MATERIALS.md) |
 | Method and controls | [Methodology](METHODOLOGY.md) · [January validation](VALIDATION_RESULTS_JAN2026.md) · [November integration](validation/compiler_audit/INTEGRATION_2026-11-23.md) |
 | Mapping and palaeography | [Final character map](mapping/FINAL_CHARACTER_MAP_v1.md) · [Glyph correspondences](mapping/GLYPH_MAPPING_GLAGOLITIC_VOYNICH.md) · [Palaeographic paper](papers/VOYNICH_GLAGOLITIC_PALEOGRAPHIC_ANALYSIS.pdf) |
 | Comparison corpora | [Corpus study](validation/corpus_comparison/CORPUS_COMPARISON_REPORT_v1.md) · [Historical commodity extraction](validation/corpus_comparison/V27_TRIPLE_PROVENANCE_LOCK_REPORT.md) · [Remaining analyses](validation/corpus_comparison/REMAINING_ANALYSES_REPORT_v1.md) |
@@ -412,7 +428,8 @@ The shipping CSV remains 212 rows / 208 distinct forms. The older folio branch's
 | Getting started | [Guide](GETTING_STARTED.md) · [FAQ](FAQ.md) · [Reader](zfd_decoder/README.md) |
 | Historical and bibliographic context | [Franciscan pharmacy monograph](10_Supplementary/Ljekarna_Male_Brace_Monograph.md) · [Bibliography](BIBLIOGRAPHY.md) · [Changelog](CHANGELOG.md) |
 
-## Historical provenance from Ragusa to Yale
+<a id="historical-provenance-from-ragusa-to-yale"></a>
+## Historical provenance and the Ragusan hypothesis
 
 <p align="center">
 <img src="images/f1r_title_page.jpg" width="400" alt="Beinecke MS 408 folio 1r.">
@@ -448,8 +465,9 @@ The 1667 Dubrovnik earthquake and subsequent monastery fire destroyed much of th
 | August 25, 2026 | Canonical lexicon v3 regeneration of 244 recipe files, including whole-page and panel representations; verification suite |
 | November 21, 2026 | Transcription compiler audit and corpus regeneration proposed in PR #8 |
 | November 23, 2026 | Integrated the compiler fixes; corrected report denominators; repaired shared EVA tokenization; reran controls; added recipe source accounting and pharmacy product concordance |
+| November 29, 2026 | Corrected Glagolitic Unicode output and language-test input omissions; withdrew false V27 commodity attestations; documented dated Croatian medical comparanda and statistical limitations |
 
-The chronology records the development and dissemination of the hypothesis, not independent peer-review acceptance. Earlier documents retain their original measurements and interpretations; consult the latest integrated audit for the current software and validation status. Exact version-by-version history with preserved corrections and negative results: [CHANGELOG.md](CHANGELOG.md).
+The chronology records the development and dissemination of the hypothesis, not independent peer-review acceptance. Earlier documents retain their original measurements and interpretations under explicit historical labels; consult the [29 November evidence audit](validation/evidence_audit/REPORT.md) and linked compiler audit for current results. Exact version-by-version history with preserved corrections and negative results: [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

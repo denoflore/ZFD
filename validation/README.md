@@ -1,70 +1,30 @@
-# ZFD Validation Suite
+# ZFD validation and evidence
 
-This directory contains validation tools and tests for the Zuger Functional Decipherment (ZFD) of the Voynich Manuscript.
+Run current checks from the repository root using the environment described in [README](../README.md#clean-windows-setup).
 
-## Contents
+## Current entry points
 
-### Validation Tools
-
-- **annotation_builder.py** - Build and update folio annotations
-- **catmus_validator.py** - Validate against CATMuS medieval Croatian corpus
-- **image_adjacent.py** - Image-text adjacency analysis
-- **zfd_loader.py** - Load and parse ZFD decode outputs
-
-### Validation Phases
-
-- **phase4_geometric.py** - Geometric pattern analysis
-- **phase4_upper_canopy.py** - Upper canopy text analysis
-- **phase5_pharma.py** - Pharmaceutical vocabulary validation
-- **phase6_operators.py** - Operator frequency analysis
-- **phase7_parser.py** - Parser validation
-- **phase8_recipes.py** - Recipe structure analysis
-- **phase9_summary.py** - Summary generation
-- **phase9_translator.py** - Translation validation
-
-### Falsification Tests
-
-- **[blind_decode_test/](blind_decode_test/)** - **Blind Decode Falsification Test**
-  - Addresses the "degrees of freedom" criticism
-  - Compares real decodes vs shuffled baselines
-  - Run with: `python blind_decode_test/run_test.py`
-
-### Data Files
-
-- **folio_annotations.json** - Annotated folio data
-- **folio_images.json** - Image-text correlations
-
-### Reports
-
-- **catmus_report.md** - CATMuS validation results
-- **od_validation_report.md** - Operator detection validation
-- **visual_annotation_log.md** - Visual annotation process
-
-### Results
-
-- **results/** - JSON output files from validation runs
-
-## Running Validation
+| Surface | Purpose |
+|---|---|
+| [29 November evidence audit](evidence_audit/REPORT.md) | Corrected language comparison, source checking, Unicode repairs and verification |
+| [Croatian evidence dossier](PROOF_KIT_RAGUSAN_CROATIAN_v1.md) | Linguistic argument and diagnostic tests still needed |
+| [Compiler/recipe audit](compiler_audit/INTEGRATION_2026-11-23.md) | Source accounting, parse-score definitions and exact generated outputs |
+| [Folio reader audit](folio_reader/COMPLETION_2026-11-23.md) | Reader completion and export checks |
+| [V3 fixed-parser controls](blind_decode_test/results_v3/V3_DUAL_CONFIG_REPORT.md) | Historical per-comparison results; interpret with the new evidence audit |
+| [Image-native status](../docs/PROVENANCE_STATUS.md) | Recognition, gold-set and translation state |
+| [Integration receipt](integration/INTEGRATION_2026-11-28.md) | Branch integration and software verification |
 
 ```bash
-# Run all validation phases
-python run_all.py
-
-# Run specific phase
-python phase5_pharma.py
-
-# Run blind decode falsification test
-python blind_decode_test/run_test.py
-python blind_decode_test/run_test.py --quick  # 10 iterations
+python -m pytest -q -p no:cacheprovider
+python 06_Pipelines/regenerate_corpus.py --check
+python validation/compiler_audit/audit_current_corpus.py --output /tmp/zfd-recipe-audit.json
+python validation/folio_reader/audit_reader.py --output /tmp/zfd-reader-audit.json
+python validation/evidence_audit/audit_language_specificity.py --help
+python validation/evidence_audit/v27_source_audit.py --help
 ```
 
-## Key Validation Results
+## Historical exploratory analyses
 
-| Metric | Result |
-|--------|--------|
-| Token coverage | 92.1% |
-| CATMuS stem match | 68.6% |
-| Phonotactic validity | 100% |
-| Spatial correlation | p < 0.001 |
+The numbered `phase*.py` tools, `run_all.py`, CATMuS report, visual annotations and older result snapshots document earlier experiments. They use different inputs and scoring conventions. They are not a combined proof of language or semantic translation. In particular, the CATMuS comparison is not an independently established medieval Croatian corpus validation.
 
-See [VALIDATION_RESULTS_JAN2026.md](../VALIDATION_RESULTS_JAN2026.md) for complete results.
+The current [statistics guide](../STATISTICS.md) supersedes the former coverage, phonotactic and spatial-correlation headlines. Preserved reports contain their original observations and claims; the dated evidence audit records corrections rather than silently changing historical result files.

@@ -1,5 +1,10 @@
 # Glagolitic OCR Pipeline - Phases 2-6 (Phase 1 COMPLETE)
 
+> Historical implementation instructions. Unicode examples were corrected on
+> 29 November 2026 against the [official chart](https://www.unicode.org/charts/PDF/U2C00.pdf).
+> Current source and regression tests take precedence over historical counts.
+> This EVA-derived renderer does not perform image recognition.
+
 ## EXECUTION PATTERN
 
 **Follow this iterative pattern:**
@@ -18,10 +23,10 @@
 
 **Phase 1 is COMPLETE.** The following files already exist in `06_Pipelines/glagolitic_ocr/`:
 - `glagolitic_ocr.py` (420 lines) - Main pipeline with GlagoliticOCR class, template matching, image processing orchestration
-- `character_reference.py` (490 lines) - 33 Glagolitic chars, 21 EVA-mapped, transliteration functions
+- `character_reference.py` (490 lines) - 32 reference letters, 19 unique EVA assignments, transliteration functions
 - `image_processor.py` (331 lines) - ManuscriptImageProcessor: threshold, deskew, line segmentation
 - `glyph_extractor.py` (345 lines) - GlyphExtractor: contour-based character extraction
-- `data/glagolitic_alphabet.json` - Complete alphabet reference
+- `data/glagolitic_alphabet.json` - Project reference subset with Unicode identities
 - `data/folio_iiif_map.json` - 210 Beinecke IIIF folio-to-image-ID mappings
 
 **Your job: Build Phases 2-6 on top of Phase 1.**
@@ -127,19 +132,19 @@ The `folio_iiif_map.json` has the complete mapping. Load it, don't re-derive it.
 ```python
 DIGRAPH_MAP = {
     'ch': 'Ⱈ',    # U+2C18, Xer, /x/
-    'sh': 'Ⱊ',    # U+2C1A, Sha, /sh/
+    'sh': 'Ⱎ',    # U+2C1E, Sha, /sh/
     'cth': 'ⰽⱅⱈ', # compound gallows
     'cph': 'ⰽⱂⱈ', # compound gallows
-    'ckh': 'ⰽⰼⱈ', # compound gallows
+    'ckh': 'ⰽⰽⱈ', # compound gallows
     'cfh': 'ⰽⱇⱈ', # compound gallows
     'ii': 'ⰹⰹ',   # doubled i
 }
 
 SINGLE_MAP = {
     'a': 'Ⰰ', 'd': 'Ⰴ', 'e': 'Ⰵ', 'f': 'Ⱇ',
-    'g': 'Ⰳ', 'i': 'Ⰹ', 'k': 'Ⰼ', 'l': 'Ⰾ',
+    'g': 'Ⰳ', 'i': 'Ⰹ', 'k': 'Ⰽ', 'l': 'Ⰾ',
     'm': 'Ⰿ', 'n': 'Ⱀ', 'o': 'Ⱁ', 'p': 'Ⱂ',
-    'q': 'ⰼⱁ',  # ko ligature
+    'q': 'ⰽⱁ',  # ko ligature
     'r': 'Ⱃ', 's': 'Ⱄ', 't': 'Ⱅ', 'y': 'Ⱏ',
 }
 ```
@@ -177,10 +182,10 @@ def transliterate_folio(folio_data: dict) -> dict:
 ```
 
 **Validation:**
-- [ ] `transliterate_word("qokol")` returns Glagolitic containing `ⰼⱁ` (ko ligature for q)
-- [ ] `transliterate_word("daiin")` returns Glagolitic `ⰴⰰⰹⰹⱀ`
+- [ ] `transliterate_word("qokol")` returns Glagolitic containing `ⰽⱁ` (ko ligature for q)
+- [ ] `transliterate_word("daiin")` returns Glagolitic `ⰄⰰⰹⰹⰐ`
 - [ ] `transliterate_word("chtoiin")` starts with Ⱈ (ch digraph handled before c+h)
-- [ ] `transliterate_word("shedy")` starts with Ⱊ (sh digraph)
+- [ ] `transliterate_word("shedy")` starts with Ⱎ (sh digraph)
 - [ ] Unknown chars produce `[?X]` markers, not crashes
 - [ ] All 5 layers populated for every word
 - [ ] Print 3 test words with full 5-layer output
@@ -336,13 +341,13 @@ e   -> Ⰵ -> U+2C05 -> e
 f   -> Ⱇ -> U+2C17 -> f
 g   -> Ⰳ -> U+2C03 -> g
 i   -> Ⰹ -> U+2C09 -> i
-k   -> Ⰼ -> U+2C0C -> k
+k   -> Ⰽ -> U+2C0D -> k
 l   -> Ⰾ -> U+2C0E -> l
 m   -> Ⰿ -> U+2C0F -> m
 n   -> Ⱀ -> U+2C10 -> n
 o   -> Ⱁ -> U+2C11 -> o
 p   -> Ⱂ -> U+2C12 -> p
-q   -> ⰼⱁ -> ligature -> ko
+q   -> ⰽⱁ -> ligature -> ko
 r   -> Ⱃ -> U+2C13 -> r
 s   -> Ⱄ -> U+2C14 -> s
 t   -> Ⱅ -> U+2C15 -> t
@@ -350,5 +355,5 @@ y   -> Ⱏ -> U+2C1F -> y
 
 DIGRAPHS (process FIRST):
 ch  -> Ⱈ -> U+2C18 -> h/x
-sh  -> Ⱊ -> U+2C1A -> sh
+sh  -> Ⱎ -> U+2C1E -> sh
 ```

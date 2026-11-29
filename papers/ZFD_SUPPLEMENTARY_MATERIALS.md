@@ -1,5 +1,10 @@
 # ZFD Supplementary Materials
 
+> [!IMPORTANT]
+> **Current corrigendum, 29 November 2026.** Historical supplement to the February preprint. Its mapping examples, numerical summaries, native-speaker commentary and AI reviews do not establish independently adjudicated translation. Unicode tables, language-test inputs and historical commodity claims have since been corrected. Use the current audit and mapping for new analysis; the unchanged supplementary PDF remains an earlier version.
+>
+> [Current evidence audit](../validation/evidence_audit/REPORT.md). The original historical text follows.
+
 > [!WARNING]
 > Legacy inherited transcription hypothesis. Image native OCR, translation, and provenance remain unconfirmed.
 

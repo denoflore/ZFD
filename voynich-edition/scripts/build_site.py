@@ -146,7 +146,7 @@ def render_glagolitic_line(line_data: Dict) -> str:
       <span class="layer-content">{html_escape(layers.get('glagolitic', ''))}</span>
     </div>
     <div class="layer-row layer-latin">
-      <span class="layer-label">Latin</span>
+      <span class="layer-label">Latin-script transliteration</span>
       <span class="layer-content">{html_escape(layers.get('latin', ''))}</span>
     </div>
     <div class="layer-row layer-croatian">
@@ -162,7 +162,7 @@ def render_glagolitic_line(line_data: Dict) -> str:
 
 
 def render_glagolitic_section(glag_data: Dict) -> str:
-    """Render complete Glagolitic transcription section with toggle."""
+    """Render the candidate Glagolitic mapping section with a view toggle."""
     if not glag_data or not glag_data.get('lines'):
         return ''
 
@@ -175,7 +175,7 @@ def render_glagolitic_section(glag_data: Dict) -> str:
     high = stats.get('high_confidence', 0)
 
     return f'''<section class="info-panel glagolitic-section">
-  <h3>Glagolitic Transcription (5-Layer)</h3>
+  <h3>Candidate Glagolitic Rendering (5-Layer)</h3>
   <div class="view-toggle">
     <button class="active" data-view="glagolitic">5-Layer View</button>
     <button data-view="eva">EVA Only</button>
@@ -212,10 +212,10 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
     # Build ingredients section HTML
     if ingredients_rows:
         ingredients_section = '''<table class="data-table">
-        <thead><tr><th>Stem</th><th>English</th><th>Latin</th><th>Category</th><th>Count</th><th>Status</th></tr></thead>
+        <thead><tr><th>Stem</th><th>English gloss</th><th>Latin gloss</th><th>Category</th><th>Count</th><th>Lexicon label</th></tr></thead>
         <tbody>''' + ingredients_rows + '</tbody></table>'
     else:
-        ingredients_section = '<p class="text-muted">No ingredients identified.</p>'
+        ingredients_section = '<p class="text-muted">No candidate ingredients listed by this parse.</p>'
 
     # Build methods table
     methods_rows = ""
@@ -323,8 +323,10 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
       <!-- Text content -->
       <div class="text-content">
         <section class="interlinear-section">
-          <h2>Interlinear Decode</h2>
-          <p class="text-muted">4-layer format: Voynichese (EVA) > Croatian > Expanded > English</p>
+          <h2>Candidate Interlinear Reading</h2>
+          <p class="text-muted">Model layers: inherited EVA > proposed Croatian > expansion > English gloss.
+            Letter assignments and meanings remain unadjudicated. See the
+            <a href="https://github.com/denoflore/ZFD/blob/main/validation/evidence_audit/REPORT.md">current evidence audit</a>.</p>
           {interlinear_html}
         </section>
       </div>
@@ -332,13 +334,15 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
 
     <!-- Ingredients -->
     <section class="info-panel">
-      <h3>Ingredients Identified</h3>
+      <h3>Candidate Ingredients</h3>
+      <p class="text-muted">Glosses and status labels are inherited from the model's lexicon.
+        A label such as “confirmed” is not independent manuscript validation.</p>
       {ingredients_section}
     </section>
 
     <!-- Preparation Methods -->
     <section class="info-panel">
-      <h3>Preparation Methods</h3>
+      <h3>Proposed Preparation Methods</h3>
       {methods_section}
     </section>
 
@@ -349,8 +353,9 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
 
     <!-- SOP Chain -->
     <section class="info-panel">
-      <h3>SOP Chain (Related Folios)</h3>
-      <p class="text-muted mb-md">Folios sharing ingredients with {folio_upper}:</p>
+      <h3>Related Folios by Shared Stems</h3>
+      <p class="text-muted mb-md">Source records sharing candidate ingredient stems with {folio_upper}:</p>
+      <p class="text-muted">Shared stems measure overlap; they do not establish procedural order.</p>
       <div class="sop-chain">
         {related_html}
       </div>
@@ -516,7 +521,7 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
   <header class="page-header">
     <div class="container">
       <h1>Voynich Digital Edition</h1>
-      <p class="subtitle">The Zuger Functional Decipherment - An Annotated Pharmaceutical Manual</p>
+      <p class="subtitle">The Zuger Functional Decipherment: candidate pharmaceutical readings</p>
     </div>
   </header>
 
@@ -528,7 +533,7 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
         This digital edition presents the ZFD model's proposed
         <strong>Ragusan pharmaceutical and procedural reading</strong> of the Voynich Manuscript,
         with interlinear readings, candidate ingredient analysis, and cross-references
-        to related preparations. Source identifiers can include overlapping page and panel readings.
+        to source records with shared candidate stems. Source identifiers can include overlapping page and panel readings.
       </p>
       <p>
         <strong>{folio_count} source identifiers</strong> | <strong>{ing_count} emitted stems</strong> |
@@ -585,7 +590,7 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
             <th>Section</th>
             <th>Parser score</th>
             <th>Words</th>
-            <th>Top Ingredients</th>
+            <th>Leading Candidate Ingredients</th>
           </tr>
         </thead>
         <tbody>
@@ -598,7 +603,9 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
   <footer class="page-footer">
     <div class="container">
       <p>Voynich Digital Edition - <a href="https://github.com/denoflore/ZFD">ZFD Project</a></p>
-      <p class="text-muted">"No one fabricates 179 pages of bone poultice instructions for a prank."</p>
+      <p class="text-muted">Readings are model outputs. Consult the
+        <a href="https://github.com/denoflore/ZFD/blob/main/validation/evidence_audit/REPORT.md">current evidence audit</a>
+        for source corrections, language controls and unresolved questions.</p>
       <p class="text-muted">Based on the Zuger Functional Decipherment.
         Code and methodology: MIT. Croatian transliterations and English translations:
         &copy; 2026 Christopher G. Zuger, all rights reserved.
