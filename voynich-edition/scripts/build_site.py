@@ -455,15 +455,26 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
 </div>
 '''
 
-    # Top ingredients
-    top_ingredients = ingredient_index.get("ingredients", [])[:10]
+    # Complete canonical emitted-stem index, including source concordance.
+    indexed_stems = ingredient_index.get("ingredients", [])
+    source_search_terms = {}
     ingredients_html = ""
-    for ing in top_ingredients:
-        ingredients_html += f'''<tr>
+    for ing in indexed_stems:
+        source_counts = ing.get('by_source', {})
+        source_links = ' '.join(
+            f'<a href="folios/{html_escape(source_id)}.html">{html_escape(source_id.upper())}</a> ({count})'
+            for source_id, count in source_counts.items()
+        )
+        search_terms = ' '.join(str(ing.get(key, '')) for key in ('stem', 'english', 'latin', 'category'))
+        for source_id in source_counts:
+            source_search_terms.setdefault(source_id, []).append(search_terms)
+        ingredients_html += f'''<tr class="ingredient-row">
   <td><strong>{html_escape(ing.get("stem", ""))}</strong></td>
   <td>{html_escape(ing.get("english", ""))}</td>
   <td><em>{html_escape(ing.get("latin", ""))}</em></td>
+  <td>{html_escape(ing.get("category", ""))}</td>
   <td class="num">{ing.get("total_mentions", 0):,}</td>
+  <td><details><summary>{len(source_counts)} source identifiers</summary>{source_links}</details></td>
 </tr>'''
 
     # Statistics
@@ -478,7 +489,8 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
         fwords = f.get("words_total", 0)
         fings = ", ".join([i["stem"] for i in f.get("ingredients", [])[:4]])
         conf_class = get_confidence_class(fconf)
-        folio_rows += f'''<tr class="folio-row" data-folio="{fid}" data-section="{fsec}">
+        search_terms = html_escape(' '.join(source_search_terms.get(fid, [])))
+        folio_rows += f'''<tr class="folio-row" data-folio="{fid}" data-section="{fsec}" data-search="{search_terms}">
             <td class="folio-id"><a href="folios/{fid}.html">{fid.upper()}</a></td>
             <td>{fsec}</td>
             <td><span class="confidence-badge {conf_class}">{fconf}%</span></td>
@@ -488,8 +500,9 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
 
     # Summary stats
     folio_count = len(all_folios)
-    ing_count = summary.get("unique_ingredients_identified", 13)
-    mention_count = summary.get("total_ingredient_mentions", 0)
+    ing_count = summary.get("unique_emitted_stems", 0)
+    mention_count = summary.get("emitted_stem_occurrences", 0)
+    token_count = summary.get("source_tokens", 0)
 
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -518,14 +531,14 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
         to related preparations. Source identifiers can include overlapping page and panel readings.
       </p>
       <p>
-        <strong>{folio_count} source identifiers</strong> | <strong>{ing_count} candidate ingredients</strong> |
-        <strong>{mention_count:,} mentions</strong>
+        <strong>{folio_count} source identifiers</strong> | <strong>{ing_count} emitted stems</strong> |
+        <strong>{mention_count:,} stem occurrences</strong> in <strong>{token_count:,} decoded source tokens</strong>
       </p>
     </section>
 
     <!-- Search -->
     <section class="search-box">
-      <input type="text" id="search" placeholder="Search folios, ingredients, or Croatian terms..." onkeyup="filterFolios()">
+      <input type="text" id="search" placeholder="Search source identifiers, stems, or terms..." onkeyup="filterFolios()">
     </section>
 
     <!-- Sections -->
@@ -536,16 +549,22 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
       </div>
     </section>
 
-    <!-- Top Ingredients -->
+    <!-- Complete emitted-stem index -->
     <section class="info-panel">
-      <h3>Top Ingredients Across All Folios</h3>
+      <h3>Emitted Stems and Candidate Ingredients</h3>
+      <p class="text-muted">Counts cover every emitted stem in the canonical recipe-source union,
+        including overlapping whole-page and panel readings. They are not sums of the abbreviated
+        per-folio ingredient tables. Categories include non-ingredient stems; an emitted form does
+        not establish an ingredient or a translation. Search filters this complete index and the source table.</p>
       <table class="data-table">
         <thead>
           <tr>
             <th>Stem</th>
             <th>English</th>
             <th>Latin</th>
-            <th>Total Mentions</th>
+            <th>Category</th>
+            <th>Emitted Occurrences</th>
+            <th>Source Concordance</th>
           </tr>
         </thead>
         <tbody>
@@ -590,10 +609,10 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
   <script>
     function filterFolios() {{
       const query = document.getElementById('search').value.toLowerCase();
-      const rows = document.querySelectorAll('.folio-row');
+      const rows = document.querySelectorAll('.folio-row, .ingredient-row');
 
       rows.forEach(row => {{
-        const text = row.textContent.toLowerCase();
+        const text = (row.textContent + ' ' + (row.dataset.search || '')).toLowerCase();
         row.style.display = text.includes(query) ? '' : 'none';
       }});
     }}

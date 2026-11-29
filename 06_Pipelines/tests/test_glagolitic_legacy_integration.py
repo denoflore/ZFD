@@ -187,3 +187,62 @@ def test_static_folio_preserves_all_interlinear_blocks_and_score_definition(lega
     assert 'mean of rounded line-average' in rendered
     assert 'tokens counted as resolved' in rendered
     assert '% confidence' not in rendered
+
+
+def test_index_counts_full_decoder_output_beyond_truncated_tables(legacy):
+    words = [
+        {'stem': {'form': f'stem{index:02d}', 'meaning_en': f'candidate {index}',
+                  'latin': '', 'category': 'ingredient'}}
+        for index in range(22)
+    ]
+    class Decoder:
+        def decode_folio(self, text, folio_id):
+            return {'stats': {'total_words': len(words)}, 'lines': [{'words': words}]}
+
+    # A recipe page shows only the first20; the full decoder emits22 forms.
+    folios = [{'folio_id': 'f1r', 'section': 'Herbal', 'confidence': 70,
+               'ingredients': [{'stem': word['stem']['form'], 'occurrences': 1}
+                               for word in words[:20]]}]
+    index = legacy.data.build_ingredient_index(folios, {'f1r': 'source text'}, Decoder())
+    assert index['summary']['unique_emitted_stems'] == 22
+    assert index['summary']['emitted_stem_occurrences'] == 22
+    assert index['summary']['source_tokens'] == 22
+    assert index['ingredient_concordance']['stem21']['by_source'] == {'f1r': 1}
+    rendered = legacy.site.render_index_page(folios, {}, index)
+    assert rendered.count('class="ingredient-row"') == 22
+    assert 'stem21' in rendered
+    assert 'data-search=' in rendered
+    assert '.folio-row, .ingredient-row' in rendered
+    assert 'Source Concordance' in rendered
+    assert 'overlapping whole-page and panel readings' in rendered
+
+
+def test_index_rejects_a_recipe_source_set_mismatch(legacy):
+    with pytest.raises(ValueError, match='Recipe/source identifiers differ'):
+        legacy.data.build_ingredient_index([{'folio_id': 'f1r'}], {'f2r': 'text'}, object())
+
+
+def test_current_canonical_index_has_complete_counts_and_source_concordance(legacy):
+    folios = [legacy.data.parse_recipe_file(path)
+              for path in sorted((ROOT / 'translations' / 'recipes').glob('*_recipe.md'))]
+    index = legacy.data.build_ingredient_index(folios)
+    assert index['summary']['source_identifiers'] == 244
+    assert index['summary']['source_tokens'] == 48379
+    assert len(index['source_text_sha256']) == 244
+    rows = {row['stem']: row for row in index['ingredients']}
+    # Independently audited emitted-form counts, not recipe top-table sums.
+    assert rows['ol']['total_mentions'] == 3421
+    assert rows['ros']['total_mentions'] == 5
+    assert set(rows['ros']['by_source']) == {'f9v', 'f105v', 'f115v'}
+    assert all(row['total_mentions'] == sum(row['by_source'].values()) for row in rows.values())
+    assert index['summary']['emitted_stem_occurrences'] == sum(row['total_mentions'] for row in rows.values())
+    summary = json.loads((ROOT / 'translations' / 'PIPELINE_SUMMARY_v3.json').read_text(encoding='utf-8'))
+    corpus_index = legacy.data.render_recipe_corpus_index(summary, [folio['folio_id'] for folio in folios])
+    import re
+    links = re.findall(r'\]\(recipes/(f\d+[rv]\d*)_recipe\.md\)', corpus_index)
+    assert len(links) == 244
+    assert set(links) == set(summary['loci'])
+    assert all((ROOT / 'translations' / 'recipes' / f'{source_id}_recipe.md').is_file() for source_id in links)
+    assert '48,379' in corpus_index and '46,578' in corpus_index
+    with pytest.raises(ValueError, match='source identifiers differ'):
+        legacy.data.render_recipe_corpus_index(summary, ['f1r'])

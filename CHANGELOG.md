@@ -5,6 +5,12 @@
 - Integrated the image-native evidence tools while preserving the November compiler fixes, decoded recipes and source-linked reader.
 - Made the ordinary repository test command cover the image-native, decoder, recipe, transcription and mapper suites together.
 - Preserved both histories, separate input denominators, unresolved image-native gates, and the complete inherited-transcription overview.
+- Integrated the palaeographic observations, the 225-identifier legacy Glagolitic corpus, and the standalone LGN experiment with original branch ancestry preserved.
+- Rebuilt all 244 recipe-source pages with labelled Yale references and complete interlinear blocks. Corrected expanded-Croatian and score labels, validation exit codes and the edition licence.
+- Replaced the empty ingredient index with complete canonical emitted-stem counts and source concordance; added the current 244-file recipe index while preserving the February index.
+- Verified 402 primary tests plus 46 standalone LGN tests, with explicit environment-dependent skips. All 244 canonical recipe outputs and the summary remain byte-identical to the audited source.
+
+[Integration receipt](validation/integration/INTEGRATION_2026-11-28.md) | [Machine-readable checks](validation/integration/RESULTS_2026-11-28.json).
 
 ## 23 November 2026: Folio Images and Croatian Reader Completion
 
@@ -43,7 +49,7 @@ translation_confirmed: false
 provenance_confirmed: false
 -->
 
-## Unreleased image-native evidence foundation
+## July 2026: Preserved image-native evidence foundation
 
 - Added the isolated `zfd_image_native` package. Primary recognition accepts
   registered manuscript pixels and emits provisional page, region, line,

@@ -145,7 +145,7 @@ Exact version-by-version history with preserved corrections and negative results
 | [Voynich_Nature_Submission_2026.pdf](papers/Voynich_Nature_Submission_2026.pdf) | Nature submission format (tracking #2026-02-03422) |
 | [VOYNICH_GLAGOLITIC_PALEOGRAPHIC_ANALYSIS.pdf](papers/VOYNICH_GLAGOLITIC_PALEOGRAPHIC_ANALYSIS.pdf) | Full paleographic analysis |
 | [voynich_croatian_complete.pdf](papers/voynich_croatian_complete.pdf) | Full 179-page Croatian translation |
-| [voynich_croatian_review.pdf](papers/voynich_croatian_review.pdf) | Croatian linguistic review |
+| [voynich_croatian_review.pdf](papers/VOYNICH_CROATIAN_REVIEW.pdf) | Croatian linguistic review |
 
 </details>
 

@@ -1,6 +1,7 @@
 {
-  "generated": "2026-02-03",
-  "version": "1.0.0",
+  "generated_from": "translations/PIPELINE_SUMMARY_v3.json",
+  "source_summary_sha256": "39c53fd979a8e0b64a88971f6c2f99cf492d730d768f25080421612196b03547",
+  "version": "2.0.0",
   "source": "ZFD Repository",
   "folio_count": 244,
   "sections": [
@@ -12,14 +13,16 @@
     "Pharmaceutical",
     "Recipes/Stars"
   ],
-  "total_ingredients": 0,
-  "total_ingredient_mentions": 0,
-  "total_preparation_methods": 0,
+  "unique_emitted_stems": 68,
+  "emitted_stem_occurrences": 29181,
+  "source_tokens": 48379,
+  "total_preparation_methods": 18,
   "sop_graph_edges": 29325,
   "files_generated": [
     "folio_metadata.json",
     "section_data.json",
     "ingredient_index.json",
-    "sop_graph.json"
+    "sop_graph.json",
+    "../../translations/RECIPE_CORPUS_INDEX.md"
   ]
 }

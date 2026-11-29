@@ -1,0 +1,81 @@
+{
+  "date_eastern": "2026-11-28",
+  "source_revisions": {
+    "main": "da6f48156209eceb8834219219b78f30c3a5029b",
+    "codex/zfd-image-native-decipherment": "391baf2d4370a824988ab6ced41aaaa22abcd689",
+    "claude/voynich-paleographic-transcription-KVAPO": "bbc1ba325b560bd54f8ea3d5292f746968fb8a57",
+    "claude/voynich-edition-architecture-Wu0dr": "211c812487fc15b7574764f997aeb380331f06f8",
+    "claude/lgn-eye-temporal-attention-ZTIBa": "6eb7ae023b6aed6b69f820300910ca6016b55ff4"
+  },
+  "all_source_revisions_retained_in_ancestry": true,
+  "primary_tests": {
+    "passed": 402,
+    "skipped": 4,
+    "skip_reasons": [
+      "two Windows junction tests on Linux",
+      "two tests requiring acquired Yale images"
+    ]
+  },
+  "post_documentation_and_index_checks": {
+    "passed": 35,
+    "note": "Subset rerun after final index metadata and documentation changes, not additional unique tests."
+  },
+  "lgn_tests": {
+    "passed": 46,
+    "skipped": 1,
+    "skip_reason": "CUDA hardware unavailable"
+  },
+  "dependency_check": "No broken requirements found.",
+  "recipe_reproducibility": {
+    "files": 244,
+    "words": 48379,
+    "resolved": 46578,
+    "deterministic": true,
+    "committed_recipes_and_summary_match": true
+  },
+  "reader": {
+    "identifiers": 244,
+    "tokens": 49359,
+    "with_image_reference": 244,
+    "failures": []
+  },
+  "legacy_transliteration": {
+    "source_identifiers": 225,
+    "lines": 5216,
+    "words": 37026,
+    "json_files": 225,
+    "markdown_files": 225,
+    "labelled_yale_references": 225
+  },
+  "edition": {
+    "source_records": 244,
+    "folio_pages": 244,
+    "index_pages": 1,
+    "glagolitic_overlays": 225,
+    "source_index_links": 244,
+    "missing_local_links": 0
+  },
+  "emitted_stem_index": {
+    "source_identifiers": 244,
+    "source_tokens": 48379,
+    "unique_emitted_stems": 68,
+    "emitted_stem_occurrences": 29181,
+    "unique_preparation_methods": 18
+  },
+  "image_native_research": {
+    "confirmed_translated_pages": 0,
+    "confirmed_translated_regions": 0,
+    "ocr_accuracy": "not_measured",
+    "external_pixel_and_ocr_bundle_revalidated": false,
+    "v2b_receipts": "historical; stale against later implementation"
+  },
+  "preserved_from_main": [
+    "translations/recipes",
+    "translations/PIPELINE_SUMMARY_v3.json",
+    "transcription/folios",
+    "transcription/corpus",
+    "zfd_decoder/data/lexicon.csv",
+    "zfd_decoder/data/lexicon_v2.csv",
+    "06_Pipelines/glagolitic_ocr/data/folio_iiif_map.json"
+  ]
+}

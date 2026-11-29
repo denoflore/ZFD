@@ -12,13 +12,14 @@ shorthand with Slavic grammar and Latin technical vocabulary.
 | Entry point | What it contains |
 |---|---|
 | [Folio reader and exports](zfd_decoder/README.md) | Yale scans, inherited EVA, ZFD forms, proposed Croatian readings and English glosses, with token-level evidence |
-| [Recipe corpus](translations/recipes/) and [index](translations/RECIPE_INDEX.md) | All 244 generated recipe files, including explicitly retained whole-page/panel overlaps |
+| [Recipe corpus](translations/recipes/) and [current index](translations/RECIPE_CORPUS_INDEX.md) | All 244 generated recipe files, including explicitly retained whole-page/panel overlaps |
 | [Character mapping](mapping/FINAL_CHARACTER_MAP_v1.md) | The proposed operator, stem and suffix rules |
 | [Research overview](RESEARCH_OVERVIEW.md) | Full inherited-transcription argument, historical comparisons, methodology, paper links and publication history |
 | [Audited measurements](validation/compiler_audit/INTEGRATION_2026-11-23.md) | Corrected compiler, recipe and control results with separate denominators |
 | [Image-native guide](docs/IMAGE_NATIVE_OCR.md) | Pixel registration, segmentation, visual review, source authorities and unresolved translation gates |
 | [Palaeographic transcription](transcription/PROGRESS.md) | Hand readings, compiler outputs and remaining source-text gaps |
 | [Digital edition](voynich-edition/README.md) | Browsable candidate readings and related-folio navigation |
+| [LGN motion experiment](experiments/lgn_eye/README.md) | Standalone temporal-attention package with its own environment, demos and tests |
 | [Branch integration receipt](validation/integration/INTEGRATION_2026-11-28.md) | Preserved histories, merge decisions and verification of this consolidation |
 
 For a source-linked reading and all four export formats:
@@ -100,11 +101,13 @@ some pages. A held out segmentation gold set is required before its geometry
 can be called accurate.
 
 The v1 receipt predates the current Cartesian fragment detector and remains
-preserved as historical evidence. A separate current v2b run completed all 210
+preserved as historical evidence. A separate July v2b run completed all 210
 surfaces with 670 candidate regions, 30,141 provisional line groups, and
-356,739 explicit unknown graphemes. Its independent validator has
+356,739 explicit unknown graphemes. The preserved July validation recorded
 `archival_integrity_ok=true`, `artifact_integrity_ok=true`,
-`freshness_ok=true`, and `ok=true`; scientific review and held out metrics
+`freshness_ok=true`, and `ok=true` at that revision. The external pixel/OCR
+bundle was not revalidated for this integration; later implementation changes
+make the v2b receipts stale. Scientific review and held out metrics
 remain absent, so recognition, script, language, translation, and provenance
 claims stay blocked. The 1,415,607,859 byte local evidence set is preserved
 under `F:\Dropbox\0 ZFD\06_Pipelines\image_native_runs\20260728-v2b` with
@@ -118,7 +121,7 @@ is structurally intact and stale against the current schema, implementation,
 configuration, and dependency lock. Its overall verdict is false and the
 command exits nonzero.
 
-The current quarantined Kraken geometry comparison is bound to the v2b run and
+The preserved quarantined Kraken geometry comparison is bound to the v2b run and
 all 210 v2b page receipts. It covers 2,088 unreviewed regions and 7,554
 unreviewed lines with zero failed pages. Seven pages required a recorded
 tolerant retry after a strict Shapely topology failure. Summary ID
@@ -126,7 +129,7 @@ tolerant retry after a strict Shapely topology failure. Summary ID
 validates with zero errors. Its `primary_lane_allowed` field is false,
 recognition labels are null, and metrics remain `not_measured`.
 
-The current compact v2b receipt set consists of:
+The preserved compact v2b receipt set consists of:
 
 - [`data/image_native/receipts-v2b/ocr_run_receipt.json`](data/image_native/receipts-v2b/ocr_run_receipt.json)
 - [`data/image_native/receipts-v2b/ocr_page_receipts.jsonl`](data/image_native/receipts-v2b/ocr_page_receipts.jsonl)
@@ -288,7 +291,7 @@ corpus root. This preserves exact validation without embedding millions of rows
 in one receipt ledger.
 
 The retained Stage A v1 receipt under `data\image_native` is preserved and is
-expected to fail the freshness half of this gate. The compact current authority
+expected to fail the freshness half of this gate. The preserved compact authority
 is versioned under `data\image_native\receipts-v2b`; its large OCR artifacts live
 under ignored `build` storage and the dated F evidence bundle.
 Scientific acceptance separately requires reviewed geometry, leakage resistant

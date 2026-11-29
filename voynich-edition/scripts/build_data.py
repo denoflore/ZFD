@@ -11,6 +11,7 @@ This script parses:
 """
 
 import json
+import hashlib
 import re
 import os
 import sys
@@ -287,6 +288,148 @@ def parse_recipe_index(filepath: Path) -> Dict[str, Any]:
     return data
 
 
+def build_ingredient_index(folio_data, sources=None, decoder=None):
+    """Index complete emitted stems, never sums of truncated recipe tables.
+
+    The legacy `ingredients` JSON key is retained, but every emitted stem is
+    indexed with its category. An emission is not an ingredient identification.
+    Source IDs must match the published recipe edition exactly.
+    """
+    if sources is None or decoder is None:
+        sys.path.insert(0, str(REPO_ROOT / '06_Pipelines'))
+        from regenerate_corpus import corpus_sources
+        from zfd_decoder_v2 import ZFDDecoder
+        sources = corpus_sources() if sources is None else sources
+        decoder = ZFDDecoder() if decoder is None else decoder
+
+    recipe_ids = [folio['folio_id'] for folio in folio_data]
+    if len(set(recipe_ids)) != len(recipe_ids):
+        raise ValueError('Duplicate recipe source identifiers cannot be indexed.')
+    if set(recipe_ids) != set(sources):
+        raise ValueError(
+            'Recipe/source identifiers differ: '
+            f'missing recipes={sorted(set(sources) - set(recipe_ids))}; '
+            f'missing sources={sorted(set(recipe_ids) - set(sources))}'
+        )
+
+    stem_rows = {}
+    operators = {}
+    latin_terms = {}
+    token_count = 0
+    for source_id, text in sorted(sources.items()):
+        decoded = decoder.decode_folio(text, folio_id=source_id)
+        token_count += decoded['stats']['total_words']
+        for line in decoded['lines']:
+            for word in line['words']:
+                if not word:
+                    continue
+                for field, table in [('stem', stem_rows), ('operator', operators),
+                                     ('latin_match', latin_terms)]:
+                    value = word.get(field)
+                    if not value:
+                        continue
+                    form = value['form']
+                    if form not in table:
+                        table[form] = {
+                            'stem': form,
+                            'english': value.get('meaning_en', value.get('meaning', '')),
+                            'latin': value.get('latin', value.get('latin_full', '')),
+                            'category': value.get('category', field),
+                            'total_mentions': 0,
+                            'by_source': {},
+                        }
+                    row = table[form]
+                    row['total_mentions'] += 1
+                    row['by_source'][source_id] = row['by_source'].get(source_id, 0) + 1
+
+    def ranked(table):
+        rows = sorted(table.values(), key=lambda row: (-row['total_mentions'], row['stem']))
+        for rank, row in enumerate(rows, 1):
+            row['rank'] = rank
+            row['source_count'] = len(row['by_source'])
+        return rows
+
+    ingredients = ranked(stem_rows)
+    implementation_paths = [
+        'voynich-edition/scripts/build_data.py',
+        '06_Pipelines/regenerate_corpus.py', '06_Pipelines/zfd_decoder_v2.py',
+        '06_Pipelines/complete_missing_folios.py', '06_Pipelines/process_all_folios.py',
+        '08_Final_Proofs/Master_Key/unified_lexicon_v3.json',
+    ]
+    return {
+        'summary': {
+            'source_identifiers': len(sources),
+            'source_tokens': token_count,
+            'unique_emitted_stems': len(ingredients),
+            'emitted_stem_occurrences': sum(row['total_mentions'] for row in ingredients),
+            'unique_preparation_methods': len(operators),
+        },
+        'definitions': {
+            'scope': 'Canonical recipe-source union, including overlapping whole-page and panel readings.',
+            'count': 'One occurrence per emitted decomposition.stem.form, across every decoded token; no per-folio table truncation.',
+            'interpretation': 'Emitted stems include candidate ingredients and other categories. Counts do not establish ingredients, meanings or translation accuracy.',
+            'other_fields': 'Preparation methods count emitted operators; Latin vocabulary counts latin_match separately. These are not added to stem counts.',
+        },
+        'source_text_sha256': {
+            source_id: hashlib.sha256(text.encode('utf-8')).hexdigest()
+            for source_id, text in sorted(sources.items())
+        },
+        'implementation_sha256': {
+            name: hashlib.sha256((REPO_ROOT / name).read_bytes()).hexdigest()
+            for name in implementation_paths
+        },
+        'ingredients': ingredients,
+        'preparation_methods': ranked(operators),
+        'latin_vocabulary': ranked(latin_terms),
+        'ingredient_concordance': {
+            row['stem']: {'by_source': row['by_source'], 'source_count': row['source_count']}
+            for row in ingredients
+        },
+    }
+
+
+def render_recipe_corpus_index(summary, source_ids):
+    """Render the current complete recipe navigation from the verified summary."""
+    loci = summary['loci']
+    if set(loci) != set(source_ids):
+        raise ValueError('Recipe summary and edition source identifiers differ.')
+    totals = summary['totals']
+    words = sum(row['words'] for row in loci.values())
+    resolved = sum(row['resolved'] for row in loci.values())
+    if (totals['loci'], totals['words'], totals['resolved']) != (len(loci), words, resolved):
+        raise ValueError('Recipe summary totals do not match its source rows.')
+    lines = [
+        '# Current ZFD Recipe Corpus Index', '',
+        'Generated by `voynich-edition/scripts/build_data.py` from the verified',
+        '[canonical pipeline summary](PIPELINE_SUMMARY_v3.json).', '',
+        f'- **Source identifiers:** {len(loci):,}',
+        f'- **Selected source tokens:** {words:,}',
+        f'- **Full-or-partial matches:** {resolved:,} ({resolved / words:.4%})', '',
+        'The count includes overlapping whole-page and panel representations.',
+        'A resolved token meets the recipe parser\'s rounded score threshold of 0.30;',
+        'partial matches are included. This is a parser coverage measure, not',
+        'independently adjudicated translation accuracy. See the',
+        '[compiler audit](../validation/compiler_audit/COMPILER_AUDIT_2026-11-23.md)',
+        'for definitions and the separate preferred-LSI comparison.', '',
+        'The [February index](RECIPE_INDEX.md) remains available as a historical record.',
+        'The [digital edition](../voynich-edition/README.md) supplies labelled scans',
+        'and a complete emitted-stem concordance.', '',
+        '| Source identifier | Source tokens | Full-or-partial matches | Parser coverage |',
+        '|---|---:|---:|---:|',
+    ]
+    def source_order(source_id):
+        match = re.fullmatch(r'f(\d+)([rv])(\d*)', source_id)
+        return (int(match[1]), match[2], int(match[3] or 0)) if match else (9999, source_id, 0)
+    for source_id in sorted(loci, key=source_order):
+        row = loci[source_id]
+        coverage = row['resolved'] / row['words'] if row['words'] else 0.0
+        lines.append(
+            f'| [{source_id}](recipes/{source_id}_recipe.md) | {row["words"]:,} | '
+            f'{row["resolved"]:,} | {coverage:.4%} |'
+        )
+    return '\n'.join(lines) + '\n'
+
+
 def build_sop_graph(folio_data: List[Dict[str, Any]]) -> Dict[str, Any]:
     """
     Build the SOP dependency graph based on ingredient overlaps.
@@ -427,15 +570,24 @@ def main():
     print(f"  Saved: {section_output}")
     print(f"  Sections found: {len(section_data['sections'])}")
 
-    # Step 3: Parse RECIPE_INDEX.md
-    print("\n[3/5] Parsing RECIPE_INDEX.md...")
-    ingredient_data = parse_recipe_index(RECIPE_INDEX)
+    # Step 3: Decode the same source union as the current recipe edition.
+    print("\n[3/5] Indexing complete canonical emitted stems...")
+    ingredient_data = build_ingredient_index(folio_data)
 
     ingredient_output = OUTPUT_DIR / "ingredient_index.json"
     with open(ingredient_output, 'w', encoding='utf-8') as f:
         json.dump(ingredient_data, f, indent=2, ensure_ascii=False)
     print(f"  Saved: {ingredient_output}")
-    print(f"  Ingredients indexed: {len(ingredient_data['ingredients'])}")
+    print(f"  Emitted stems indexed: {len(ingredient_data['ingredients'])}")
+    print(f"  Source tokens: {ingredient_data['summary']['source_tokens']}")
+
+    corpus_summary = json.loads((REPO_ROOT / 'translations' / 'PIPELINE_SUMMARY_v3.json').read_text(encoding='utf-8'))
+    corpus_index = REPO_ROOT / 'translations' / 'RECIPE_CORPUS_INDEX.md'
+    corpus_index.write_text(
+        render_recipe_corpus_index(corpus_summary, [folio['folio_id'] for folio in folio_data]),
+        encoding='utf-8',
+    )
+    print(f"  Saved: {corpus_index}")
 
     # Step 4: Build SOP graph
     print("\n[4/5] Building SOP dependency graph...")
@@ -452,20 +604,23 @@ def main():
     print("\n[5/5] Generating summary...")
 
     summary = {
-        "generated": "2026-02-03",
-        "version": "1.0.0",
+        "generated_from": "translations/PIPELINE_SUMMARY_v3.json",
+        "source_summary_sha256": hashlib.sha256((REPO_ROOT / 'translations' / 'PIPELINE_SUMMARY_v3.json').read_bytes()).hexdigest(),
+        "version": "2.0.0",
         "source": "ZFD Repository",
         "folio_count": len(folio_data),
         "sections": [s["name"] for s in section_data["sections"]],
-        "total_ingredients": ingredient_data["summary"].get("unique_ingredients_identified", 0),
-        "total_ingredient_mentions": ingredient_data["summary"].get("total_ingredient_mentions", 0),
+        "unique_emitted_stems": ingredient_data["summary"]["unique_emitted_stems"],
+        "emitted_stem_occurrences": ingredient_data["summary"]["emitted_stem_occurrences"],
+        "source_tokens": ingredient_data["summary"]["source_tokens"],
         "total_preparation_methods": ingredient_data["summary"].get("unique_preparation_methods", 0),
         "sop_graph_edges": len(sop_graph["edges"]),
         "files_generated": [
             "folio_metadata.json",
             "section_data.json",
             "ingredient_index.json",
-            "sop_graph.json"
+            "sop_graph.json",
+            "../../translations/RECIPE_CORPUS_INDEX.md"
         ]
     }
 
