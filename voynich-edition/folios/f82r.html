@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>F82R - Voynich Digital Edition</title>
   <link rel="stylesheet" href="../css/edition.css">
+  <link rel="stylesheet" href="../css/glagolitic.css">
 </head>
 <body>
   <header class="page-header">
@@ -18,8 +19,11 @@
       </nav>
       <h1>F82R</h1>
       <p class="subtitle">Biological/Balneological Section
-        <span class="confidence-badge confidence-75">79% confidence</span>
+        <span class="confidence-badge confidence-75">Parser score: 79%</span>
       </p>
+      <p class="text-muted">The parser score is the recipe decoder's mean of rounded line-average
+        decomposition scores, displayed as a percentage. It is distinct from the fraction of
+        tokens counted as resolved and from the Glagolitic mapped-character fraction.</p>
     </div>
   </header>
 
@@ -27,12 +31,20 @@
     <div class="folio-layout">
       <!-- Scan viewer -->
       <div class="scan-viewer">
-        <img src="https://iiif.archive.org/image/iiif/3/voynich%24147/full/800,/0/default.jpg" alt="Folio F82R scan" id="folio-image">
-        <div class="viewer-controls">
-          <button onclick="zoomIn()">Zoom +</button>
-          <button onclick="zoomOut()">Zoom -</button>
-          <button onclick="resetZoom()">Reset</button>
-        </div>
+        <figure>
+      <a href="https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg">
+        <img src="https://collections.library.yale.edu/iiif/2/1006222/full/1000,/0/default.jpg" alt="82r" id="folio-image">
+      </a>
+      <figcaption>82r (folio reference)</figcaption>
+    </figure>
+    <div class="viewer-controls">
+      <button onclick="zoomIn()">Zoom +</button>
+      <button onclick="zoomOut()">Zoom -</button>
+      <button onclick="resetZoom()">Reset</button>
+    </div>
+    <p class="text-muted">References preserve the source map labels. Panel IDs refer to their parent side; no panel crop or word coordinates are inferred. Multiple references are in image-ID order.</p>
+    <p>Labelled scan references:</p><ul><li><a href="https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg">82r</a> (folio reference)</li></ul>
+    <a href="https://collections.library.yale.edu/catalog/2002046">Yale manuscript catalogue</a>
       </div>
 
       <!-- Text content -->
@@ -90,6 +102,181 @@
   <div class="line"><span class="label cro">CRO:</span> kostaiin octrreol hsteey ldyoteey kostal šecsty kosty</div>
   <div class="line"><span class="label exp">EXP:</span> ko-stare+aiin smjesa+ol kuhaj-stare+ey l-i+ey ko-stare+al še-stare+y ko-stare+y</div>
   <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) Stand / place / position [liquid+continuing] compound mixture [instrumental] combine/cook (reduced) Stand / place / position [participle] The / that (determiner) and/with [participle] measure/quantify (variant) Stand / place / position [locative] Soaked-state / After soaking Stand / place / position [adjective] measure/quantify (variant) Stand / place / position [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sol lkchedy qokeedy qokalcthol chedy qoteedy qokal</div>
+  <div class="line"><span class="label cro">CRO:</span> sol lsthedy kosteedy kostalctrrol hedy koteedy kostal</div>
+  <div class="line"><span class="label exp">EXP:</span> s-l l-stare+edy ko-stare+edy ko-kotao+ol he-d+y ko-te+edy ko-stare+al</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together (variant) The / that (determiner) Stand / place / position [verbal] measure/quantify (variant) Stand / place / position [verbal] measure/quantify (variant) cauldron [instrumental] State / Result / After [adjective] measure/quantify (variant) [verbal] measure/quantify (variant) Stand / place / position [locative]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sor shedy qol shedaiin sheckhy okal sheky qotaiin chedol</div>
+  <div class="line"><span class="label cro">CRO:</span> sor šedy kol šedaiin šecsty ostal šesty kotaiin hedol</div>
+  <div class="line"><span class="label exp">EXP:</span> s-r še-d+y ko-l še-d+aiin še-stare+y OSTEO- [Lat.] še-stare+y ko-t+aiin he-d+ol</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together (variant) Soaked-state / After soaking [adjective] measure/quantify (variant) Soaked-state / After soaking [liquid+continuing] Soaked-state / After soaking Stand / place / position [adjective] BONE (MEDICAL REGISTER) Soaked-state / After soaking Stand / place / position [adjective] measure/quantify (variant) [liquid+continuing] State / Result / After [instrumental]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dshedy sotaiin qokar shedy solshedy qokeey qoky ls cheey</div>
+  <div class="line"><span class="label cro">CRO:</span> dšedy sotaiin kostar šedy solšedy kosteey kosty ls heey</div>
+  <div class="line"><span class="label exp">EXP:</span> dš+edy s-t+aiin ko-stare+ar še-d+y s-lš+edy ko-stare+ey ko-stare+y l-s he-e+y</div>
+  <div class="line"><span class="label eng">ENG:</span> [verbal] with/together (variant) [liquid+continuing] measure/quantify (variant) Stand / place / position [instrumental] Soaked-state / After soaking [adjective] with/together (variant) [verbal] measure/quantify (variant) Stand / place / position [participle] measure/quantify (variant) Stand / place / position [adjective] The / that (determiner) State / Result / After [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> qokeey sheedy qokedy lchor cheey qokey qotal chedy qoteor</div>
+  <div class="line"><span class="label cro">CRO:</span> kosteey šeedy kostedy lhor heey kostey kotal hedy koteor</div>
+  <div class="line"><span class="label exp">EXP:</span> ko-stare+ey še-e+dy ko-stare+edy lh-ulje he-e+y ko-stare+ey ko-t+al he-d+y ko-ulje</div>
+  <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) Stand / place / position [participle] Soaked-state / After soaking [verbal] measure/quantify (variant) Stand / place / position [verbal] The (before h-) oil State / Result / After [adjective] measure/quantify (variant) Stand / place / position [participle] measure/quantify (variant) [locative] State / Result / After [adjective] measure/quantify (variant) oil</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sshol shecthy qokaiin chkedy rchey dairchey qokaiin</div>
+  <div class="line"><span class="label cro">CRO:</span> sšol šectrry kostaiin hstedy rhey dairhey kostaiin</div>
+  <div class="line"><span class="label exp">EXP:</span> sš+ol še-smjesa+y ko-stare+aiin kuhaj-stare+edy rh+ey DA/DARE [Lat.] ko-stare+aiin</div>
+  <div class="line"><span class="label eng">ENG:</span> [instrumental] Soaked-state / After soaking compound mixture [adjective] measure/quantify (variant) Stand / place / position [liquid+continuing] combine/cook (reduced) Stand / place / position [verbal] [participle] GIVE (RX IMPERATIVE) +irh measure/quantify (variant) Stand / place / position [liquid+continuing]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> kolchdy qokedy qopol qotedor chopchedy qotal chedy kam</div>
+  <div class="line"><span class="label cro">CRO:</span> stolhdy kostedy kopol kotedor hophedy kotal hedy stam</div>
+  <div class="line"><span class="label exp">EXP:</span> stare+dy ko-stare+edy ko-p+ol ko-radix + facere kuhaj-oph+edy ko-t+al he-d+y stare+m</div>
+  <div class="line"><span class="label eng">ENG:</span> Stand / place / position [verbal] measure/quantify (variant) Stand / place / position [verbal] measure/quantify (variant) [instrumental] measure/quantify (variant) &quot;Process kernel / do / treat&quot; combine/cook (reduced) [verbal] measure/quantify (variant) [locative] State / Result / After [adjective] Stand / place / position [case]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> otedy qodched olqo dar checkho lolol okal okair chedy</div>
+  <div class="line"><span class="label cro">CRO:</span> otedy kodhed olko dar hecsto lolol ostal ostair hedy</div>
+  <div class="line"><span class="label exp">EXP:</span> posuda-e+dy ko-radix + facere ulje DA/DARE [Lat.] he-stare l-ulje+ol OSTEO- [Lat.] OSTEO- [Lat.] he-d+y</div>
+  <div class="line"><span class="label eng">ENG:</span> vessel/container (variant) [verbal] measure/quantify (variant) &quot;Process kernel / do / treat&quot; oil GIVE (RX IMPERATIVE) +r State / Result / After Stand / place / position The / that (determiner) oil [instrumental] BONE (MEDICAL REGISTER) BONE (MEDICAL REGISTER) +a State / Result / After [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> tcheol olchedy qokeedy qotedy chedar cheey lchey sal arol</div>
+  <div class="line"><span class="label cro">CRO:</span> theol olhedy kosteedy kotedy hedar heey lhey sal arol</div>
+  <div class="line"><span class="label exp">EXP:</span> ov/taj+ol ulje+edy ko-stare+edy ko-t+edy he-d+ar he-e+y lh-e+y s-l voda+ol</div>
+  <div class="line"><span class="label eng">ENG:</span> the/this (demonstrative) [instrumental] oil [verbal] measure/quantify (variant) Stand / place / position [verbal] measure/quantify (variant) [verbal] State / Result / After [instrumental] State / Result / After [adjective] The (before h-) [adjective] with/together water [instrumental]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> rolchy qokol chey qokain deeedy qokeey qokaiin olchedy</div>
+  <div class="line"><span class="label cro">CRO:</span> rolhy kostol hey kostain deeedy kosteey kostaiin olhedy</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje+y ko-stare+ol he-i ko-stare+ain ee+edy ko-stare+ey ko-stare+aiin ulje+edy</div>
+  <div class="line"><span class="label eng">ENG:</span> oil [adjective] measure/quantify (variant) Stand / place / position [instrumental] State / Result / After and/with measure/quantify (variant) Stand / place / position [plural] (intensifier) [verbal] measure/quantify (variant) Stand / place / position [participle] measure/quantify (variant) Stand / place / position [liquid+continuing] oil [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> tedy lchedy qokedy qokchdy lkeedy qokaiin dy daiin chdy dy</div>
+  <div class="line"><span class="label cro">CRO:</span> tedy lhedy kostedy kosthdy lsteedy kostaiin dy daiin hdy dy</div>
+  <div class="line"><span class="label exp">EXP:</span> t+edy lh-e+dy ko-stare+edy ko-stare+dy l-stare+edy ko-stare+aiin d+y DA/DARE [Lat.] kuhaj-d+y d+y</div>
+  <div class="line"><span class="label eng">ENG:</span> [verbal] The (before h-) [verbal] measure/quantify (variant) Stand / place / position [verbal] measure/quantify (variant) Stand / place / position [verbal] The / that (determiner) Stand / place / position [verbal] measure/quantify (variant) Stand / place / position [liquid+continuing] [adjective] GIVE (RX IMPERATIVE) +i combine/cook (reduced) [adjective] [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> qokeedy lchedy qokeedy cheey ror ol saiin chey raity dam</div>
+  <div class="line"><span class="label cro">CRO:</span> kosteedy lhedy kosteedy heey ror ol saiin hey raity dam</div>
+  <div class="line"><span class="label exp">EXP:</span> ko-stare+edy lh-e+dy ko-stare+edy he-e+y ulje ulje s-i+in he-i ra+ity DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) Stand / place / position [verbal] The (before h-) [verbal] measure/quantify (variant) Stand / place / position [verbal] State / Result / After [adjective] oil oil with/together [plural] State / Result / After and/with [abstract] GIVE (RX IMPERATIVE) +m</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dshedy qoteey chedy qokeeey qokedy lteedy qokeedy rolchey</div>
+  <div class="line"><span class="label cro">CRO:</span> dšedy koteey hedy kosteeey kostedy lteedy kosteedy rolhey</div>
+  <div class="line"><span class="label exp">EXP:</span> dš+edy ko-te+ey he-d+y ko-stare+ey ko-stare+edy l-te+edy ko-stare+edy ulje+ey</div>
+  <div class="line"><span class="label eng">ENG:</span> [verbal] measure/quantify (variant) [participle] State / Result / After [adjective] measure/quantify (variant) Stand / place / position [participle] measure/quantify (variant) Stand / place / position [verbal] The / that (determiner) [verbal] measure/quantify (variant) Stand / place / position [verbal] oil [participle]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> polched otain shedy shedy dal chedar qokeey okeey lsoraiin ory</div>
+  <div class="line"><span class="label cro">CRO:</span> polhed otain šedy šedy dal hedar kosteey osteey lsoraiin ory</div>
+  <div class="line"><span class="label exp">EXP:</span> radix + facere posuda-a+in še-d+y še-d+y DA/DARE [Lat.] he-d+ar ko-stare+ey OSTEO- [Lat.] l-ulje+aiin ulje+y</div>
+  <div class="line"><span class="label eng">ENG:</span> &quot;Process kernel / do / treat&quot; +?polh vessel/container (variant) [plural] Soaked-state / After soaking [adjective] Soaked-state / After soaking [adjective] GIVE (RX IMPERATIVE) +l State / Result / After [instrumental] measure/quantify (variant) Stand / place / position [participle] BONE (MEDICAL REGISTER) +e The / that (determiner) oil [liquid+continuing] oil [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okain char okain qokeedy lchy</div>
+  <div class="line"><span class="label cro">CRO:</span> ostain har ostain kosteedy lhy</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] kuhaj-voda OSTEO- [Lat.] ko-stare+edy lh-i</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) combine/cook (reduced) water BONE (MEDICAL REGISTER) measure/quantify (variant) Stand / place / position [verbal] The (before h-) and/with</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> posalshy qokedy cphal shedy sheol keeedy lkaiin shedy qoly</div>
+  <div class="line"><span class="label cro">CRO:</span> posalšy kostedy cpllal šedy šeol steeedy lstaiin šedy koly</div>
+  <div class="line"><span class="label exp">EXP:</span> sol+y ko-stare+edy cpll+al še-d+y šeo-l stare+edy l-stare+aiin še-d+y ko-l+y</div>
+  <div class="line"><span class="label eng">ENG:</span> salt [adjective] measure/quantify (variant) Stand / place / position [verbal] [locative] +?cpll Soaked-state / After soaking [adjective] Soaked-state (extended) Stand / place / position [verbal] The / that (determiner) Stand / place / position [liquid+continuing] Soaked-state / After soaking [adjective] measure/quantify (variant) [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> daiin cheoky lkedy rolshey daiin chey qol chedy qokeey dal</div>
+  <div class="line"><span class="label cro">CRO:</span> daiin heosty lstedy rolšey daiin hey kol hedy kosteey dal</div>
+  <div class="line"><span class="label exp">EXP:</span> DA/DARE [Lat.] heo-stare+y l-stare+edy ulje+ey DA/DARE [Lat.] he-i ko-l he-d+y ko-stare+ey DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> GIVE (RX IMPERATIVE) +i State / Result (extended) Stand / place / position [adjective] The / that (determiner) Stand / place / position [verbal] oil [participle] GIVE (RX IMPERATIVE) +i State / Result / After and/with measure/quantify (variant) State / Result / After [adjective] measure/quantify (variant) Stand / place / position [participle] GIVE (RX IMPERATIVE) +l</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> qokaiin cheor sheey qokaiin shckhey qol keeedy qokeeey rary</div>
+  <div class="line"><span class="label cro">CRO:</span> kostaiin heor šeey kostaiin šcstey kol steeedy kosteeey rary</div>
+  <div class="line"><span class="label exp">EXP:</span> ko-stare+aiin heo-r še-e+y ko-stare+aiin namoci-stare+ey ko-l stare+edy ko-stare+ey voda+y</div>
+  <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) Stand / place / position [liquid+continuing] State / Result (extended) Soaked-state / After soaking [adjective] measure/quantify (variant) Stand / place / position [liquid+continuing] soak/infuse (Croatian) Stand / place / position [participle] measure/quantify (variant) Stand / place / position [verbal] measure/quantify (variant) Stand / place / position [participle] water [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> cheey qcthey qokeey lcheey daiin chey qokeeedy lchedy lar</div>
+  <div class="line"><span class="label cro">CRO:</span> heey kctrrey kosteey lheey daiin hey kosteeedy lhedy lar</div>
+  <div class="line"><span class="label exp">EXP:</span> he-e+y k+ey ko-stare+ey lh-e+ey DA/DARE [Lat.] he-i ko-stare+edy lh-e+dy l-voda</div>
+  <div class="line"><span class="label eng">ENG:</span> State / Result / After [adjective] vessel (short) [participle] +?ctrr measure/quantify (variant) Stand / place / position [participle] The (before h-) [participle] GIVE (RX IMPERATIVE) +i State / Result / After and/with measure/quantify (variant) Stand / place / position [verbal] The (before h-) [verbal] The / that (determiner) water</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> qokeedy lcheedy qokeey sal raiin qokeey lkeey qokeey raiin ydy</div>
+  <div class="line"><span class="label cro">CRO:</span> kosteedy lheedy kosteey sal raiin kosteey lsteey kosteey raiin ydy</div>
+  <div class="line"><span class="label exp">EXP:</span> ko-stare+edy lh-e+edy ko-stare+ey s-l r+aiin ko-stare+ey l-stare+ey ko-stare+ey r+aiin i+dy</div>
+  <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) Stand / place / position [verbal] The (before h-) [verbal] measure/quantify (variant) Stand / place / position [participle] with/together [liquid+continuing] measure/quantify (variant) Stand / place / position [participle] The / that (determiner) Stand / place / position [participle] measure/quantify (variant) Stand / place / position [participle] [liquid+continuing] and/with [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dol qoesedy sheeerl sheedy lshed qockhey lchedy lor sheey ry</div>
+  <div class="line"><span class="label cro">CRO:</span> dol koesedy šeeerl šeedy lšed kocstey lhedy lor šeey ry</div>
+  <div class="line"><span class="label exp">EXP:</span> d+ol ko-es+edy še-ee še-e+dy lš-radix + facere ko-stare+ey lh-e+dy l-ulje še-e+y r+y</div>
+  <div class="line"><span class="label eng">ENG:</span> [instrumental] measure/quantify (variant) [verbal] Soaked-state / After soaking (intensifier) Soaked-state / After soaking [verbal] The (before š-) &quot;Process kernel / do / treat&quot; measure/quantify (variant) Stand / place / position [participle] The (before h-) [verbal] The / that (determiner) oil Soaked-state / After soaking [adjective] [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> tshey qokeedy cheal lchedar ches aiin oteey qokaiin okey</div>
+  <div class="line"><span class="label cro">CRO:</span> tšey kosteedy heal lhedar hes aiin oteey kostaiin ostey</div>
+  <div class="line"><span class="label exp">EXP:</span> tš+ey ko-stare+edy he-tekućina lh-radix + facere+ar he-s a+iin posuda-e+ey ko-stare+aiin OSTEO- [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> [participle] measure/quantify (variant) Stand / place / position [verbal] State / Result / After liquid/water (vessel context) The (before h-) &quot;Process kernel / do / treat&quot; [instrumental] State / Result / After [continuation] vessel/container (variant) [participle] measure/quantify (variant) Stand / place / position [liquid+continuing] BONE (MEDICAL REGISTER)</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> pchedy rsheal daldy qokeedy rshedy qoteedy qokeedy lochedy</div>
+  <div class="line"><span class="label cro">CRO:</span> phedy ršeal daldy kosteedy ršedy koteedy kosteedy lohedy</div>
+  <div class="line"><span class="label exp">EXP:</span> ph+edy sa tim+al DA/DARE [Lat.] ko-stare+edy rš+edy ko-te+edy ko-stare+edy l-oh+edy</div>
+  <div class="line"><span class="label eng">ENG:</span> [verbal] with the (comitative+article) [locative] GIVE (RX IMPERATIVE) +l measure/quantify (variant) Stand / place / position [verbal] [verbal] measure/quantify (variant) [verbal] measure/quantify (variant) Stand / place / position [verbal] The / that (determiner) [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> qokoiin shedy qokeedy qotain chcthey qoteeol chey qokaiin oly</div>
+  <div class="line"><span class="label cro">CRO:</span> kostoiin šedy kosteedy kotain hctrrey koteeol hey kostaiin oly</div>
+  <div class="line"><span class="label exp">EXP:</span> ko-stare+iin še-d+y ko-stare+edy ko-t+ain kuhaj-smjesa+ey ko-ee+ol he-i ko-stare+aiin ulje+y</div>
+  <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) Stand / place / position [continuation] Soaked-state / After soaking [adjective] measure/quantify (variant) Stand / place / position [verbal] measure/quantify (variant) [plural] combine/cook (reduced) compound mixture [participle] measure/quantify (variant) (intensifier) [instrumental] State / Result / After and/with measure/quantify (variant) Stand / place / position [liquid+continuing] oil [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dcheey lchedy qokeedy lchedy rchedy okchhy qotedy qoty qoty</div>
+  <div class="line"><span class="label cro">CRO:</span> dheey lhedy kosteedy lhedy rhedy osthhy kotedy koty koty</div>
+  <div class="line"><span class="label exp">EXP:</span> ov/taj+ey lh-e+dy ko-stare+edy lh-e+dy rh+edy OSTEO- [Lat.] ko-t+edy ko-t+y ko-t+y</div>
+  <div class="line"><span class="label eng">ENG:</span> the/this (demonstrative) [participle] The (before h-) [verbal] measure/quantify (variant) Stand / place / position [verbal] The (before h-) [verbal] [verbal] BONE (MEDICAL REGISTER) +hh measure/quantify (variant) [verbal] measure/quantify (variant) [adjective] measure/quantify (variant) [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> qoteey raiin cheol qoteey shedy qokeey lshedy qokeedy ram</div>
+  <div class="line"><span class="label cro">CRO:</span> koteey raiin heol koteey šedy kosteey lšedy kosteedy ram</div>
+  <div class="line"><span class="label exp">EXP:</span> ko-te+ey r+aiin heo-l ko-te+ey še-d+y ko-stare+ey lš-e+dy ko-stare+edy ra+m</div>
+  <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) [participle] [liquid+continuing] State / Result (extended) measure/quantify (variant) [participle] Soaked-state / After soaking [adjective] measure/quantify (variant) Stand / place / position [participle] The (before š-) [verbal] measure/quantify (variant) Stand / place / position [verbal] [case] +?ra</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> cheol ol rsheedy lchedy qoty lcheeor qokain cheedy lched</div>
+  <div class="line"><span class="label cro">CRO:</span> heol ol ršeedy lhedy koty lheeor kostain heedy lhed</div>
+  <div class="line"><span class="label exp">EXP:</span> heo-l ulje sa tim+edy lh-e+dy ko-t+y lh-ee ko-stare+ain he-e+dy lh-radix + facere</div>
+  <div class="line"><span class="label eng">ENG:</span> State / Result (extended) oil with the (comitative+article) [verbal] The (before h-) [verbal] measure/quantify (variant) [adjective] The (before h-) (intensifier) measure/quantify (variant) Stand / place / position [plural] State / Result / After [verbal] The (before h-) &quot;Process kernel / do / treat&quot;</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> teoiin she daiin chckhey lchey lcheckhy sheey lr chey rain</div>
+  <div class="line"><span class="label cro">CRO:</span> teoiin še daiin hcstey lhey lhecsty šeey lr hey rain</div>
+  <div class="line"><span class="label exp">EXP:</span> teo+iin namoci-e DA/DARE [Lat.] kuhaj-stare+ey lh-e+y lh-stare+y še-e+y l-r he-i r+ain</div>
+  <div class="line"><span class="label eng">ENG:</span> [continuation] soak/infuse (Croatian) GIVE (RX IMPERATIVE) +i combine/cook (reduced) Stand / place / position [participle] The (before h-) [adjective] The (before h-) Stand / place / position [adjective] Soaked-state / After soaking [adjective] The / that (determiner) State / Result / After and/with [plural]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sain ol cheol ikhey cheor chey</div>
+  <div class="line"><span class="label cro">CRO:</span> sain ol heol isthey heor hey</div>
+  <div class="line"><span class="label exp">EXP:</span> s-in ulje heo-l stare+ey heo-r he-i</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together oil State / Result (extended) Stand / place / position [participle] State / Result (extended) State / Result / After and/with</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okairady</div>
+  <div class="line"><span class="label cro">CRO:</span> ostairady</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +ra</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sororl</div>
+  <div class="line"><span class="label cro">CRO:</span> sororl</div>
+  <div class="line"><span class="label exp">EXP:</span> s-ulje</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together (variant) oil</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> olko ky</div>
+  <div class="line"><span class="label cro">CRO:</span> olsto sty</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje stare+y</div>
+  <div class="line"><span class="label eng">ENG:</span> oil +?sto Stand / place / position [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sokoly</div>
+  <div class="line"><span class="label cro">CRO:</span> sostoly</div>
+  <div class="line"><span class="label exp">EXP:</span> s-stare+y</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together (variant) Stand / place / position [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dolol</div>
+  <div class="line"><span class="label cro">CRO:</span> dolol</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje+ol</div>
+  <div class="line"><span class="label eng">ENG:</span> oil [instrumental]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> olaiin</div>
+  <div class="line"><span class="label cro">CRO:</span> olaiin</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje+aiin</div>
+  <div class="line"><span class="label eng">ENG:</span> oil [liquid+continuing]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okeeor</div>
+  <div class="line"><span class="label cro">CRO:</span> osteeor</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +eeor</div>
 </div>
         </section>
       </div>
@@ -119,18 +306,1159 @@
       <p class="text-muted">No preparation methods identified.</p>
     </section>
 
-    
+
+
+    <!-- Glagolitic Transcription -->
+    <section class="info-panel glagolitic-section">
+  <h3>Glagolitic Transcription (5-Layer)</h3>
+  <div class="view-toggle">
+    <button class="active" data-view="glagolitic">5-Layer View</button>
+    <button data-view="eva">EVA Only</button>
+    <button data-view="compact">Compact</button>
+  </div>
+  <p class="text-muted">285 words | 285 with &gt;80% mapped characters</p>
+  <p class="text-muted">Word scores measure the fraction of EVA characters covered by the mapping.
+    Line scores average word scores. These are not accuracy estimates.</p>
+  <div class="layer-view glagolitic-view active">
+    <div class="transcription-line">
+  <span class="line-number">Line 1</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qocseedy qokeol daiin shckhyokeeor cheey daiin shey</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰙⰔⰵⰵⰄⰟ ⰼⱁⰑⰌⰅⰑⰎ ⰄⰰⰹⰉⰐ ⰚⰽⰼⱈⰟⰑⰌⰵⰵⰑⰓ ⰘⰵⰵⰟ ⰄⰰⰹⰉⰐ ⰚⰅⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">koocseedy kookeol daiin šlkhyokeeor heey daiin šey</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qocseedy qokeol daiin shckhyokeeor cheey daiin shey</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">cseed ke dati šlkhyokee hee dati še</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 2</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dchedy qolchedy qokain dyqokeedy qokal lcheckhy lched</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰘⰅⰄⰟ ⰼⱁⰑⰎⰘⰅⰄⰟ ⰼⱁⰑⰌⰰⰹⰐ ⰄⰟⰼⱁⰑⰌⰵⰵⰄⰟ ⰼⱁⰑⰌⰀⰎ ⰎⰘⰅⰽⰼⱈⰟ ⰎⰘⰅⰄ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dhedy koolhedy kookain dykookeedy kookal lhelkhy lhed</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dchedy qolchedy qokain dyqokeedy qokal lcheckhy lched</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">dhed lhed ka dykookeed k lhelkh lhed</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 3</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qokeey lcheckhedy qokalysolkaiin chckhy qokaiin</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰌⰵⰵⰟ ⰎⰘⰅⰽⰼⱈⰅⰄⰟ ⰼⱁⰑⰌⰀⰎⰟⰔⰑⰎⰌⰰⰹⰉⰐ ⰘⰽⰼⱈⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kookeey lhelkhedy kookalysolkaiin hlkhy kookaiin</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qokeey lcheckhedy qokalysolkaiin chckhy qokaiin</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">kee lhelkhed kalysolkai hlkh kai</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 4</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qokaiin octheol chkeey ldyoteey qokal sheckhy qoky</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰌⰰⰹⰉⰐ ⰑⰽⱅⱈⰅⰑⰎ ⰘⰌⰵⰵⰟ ⰎⰄⰟⰑⰕⰵⰵⰟ ⰼⱁⰑⰌⰀⰎ ⰚⰅⰽⰼⱈⰟ ⰼⱁⰑⰌⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kookaiin oltheol hkeey ldyoteey kookal šelkhy kooky</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qokaiin octheol chkeey ldyoteey qokal sheckhy qoky</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">kai lthe hkee ldyotee k šelkh k</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 5</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">sol lkchedy qokeedy qokalcthol chedy qoteedy qokal</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰔⰑⰎ ⰎⰌⰘⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰼⱁⰑⰌⰀⰎⰽⱅⱈⰑⰎ ⰘⰅⰄⰟ ⰼⱁⰑⰕⰵⰵⰄⰟ ⰼⱁⰑⰌⰀⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">sol lkhedy kookeedy kookallthol hedy kooteedy kookal</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">sol lkchedy qokeedy qokalcthol chedy qoteedy qokal</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">sol lkhed keed kallth hed teed k</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 6</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">sor shedy qol shedaiin sheckhy okal sheky qotaiin chedol</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰔⰑⰓ ⰚⰅⰄⰟ ⰼⱁⰑⰎ ⰚⰅⰄⰰⰹⰉⰐ ⰚⰅⰽⰼⱈⰟ ⰑⰌⰀⰎ ⰚⰅⰌⰟ ⰼⱁⰑⰕⰰⰹⰉⰐ ⰘⰅⰄⰑⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">sor šedy kool šedaiin šelkhy okal šeky kootaiin hedol</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">sor shedy qol shedaiin sheckhy okal sheky qotaiin chedol</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">s šed kool šedai šelkh okal šek tai hed</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 7</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dshedy sotaiin qokar shedy solshedy qokeey qoky ls cheey</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰚⰅⰄⰟ ⰔⰑⰕⰰⰹⰉⰐ ⰼⱁⰑⰌⰀⰓ ⰚⰅⰄⰟ ⰔⰑⰎⰚⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰟ ⰼⱁⰑⰌⰟ ⰎⰔ ⰘⰵⰵⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dšedy sotaiin kookar šedy solšedy kookeey kooky ls heey</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dshedy sotaiin qokar shedy solshedy qokeey qoky ls cheey</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">dšed sotai vatra šed solšed kee k ls hee</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 8</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qokeey sheedy qokedy lchor cheey qokey qotal chedy qoteor</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰌⰵⰵⰟ ⰚⰵⰵⰄⰟ ⰼⱁⰑⰌⰅⰄⰟ ⰎⰘⰑⰓ ⰘⰵⰵⰟ ⰼⱁⰑⰌⰅⰟ ⰼⱁⰑⰕⰀⰎ ⰘⰅⰄⰟ ⰼⱁⰑⰕⰅⰑⰓ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kookeey šeedy kookedy lhor heey kookey kootal hedy kooteor</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qokeey sheedy qokedy lchor cheey qokey qotal chedy qoteor</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">kee šeed ked lh hee ke t hed te</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 9</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">sshol shecthy qokaiin chkedy rchey dairchey qokaiin</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰔⰚⰑⰎ ⰚⰅⰽⱅⱈⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ ⰘⰌⰅⰄⰟ ⰓⰘⰅⰟ ⰄⰰⰹⰓⰘⰅⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">sšol šelthy kookaiin hkedy rhey dairhey kookaiin</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">sshol shecthy qokaiin chkedy rchey dairchey qokaiin</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">sš šelth kai hked rhe irhe kai</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 10</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">orol dain</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰓⰑⰎ ⰄⰰⰹⰐ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">orol dain</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">orol dain</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">r dati</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 11</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">kolchdy qokedy qopol qotedor chopchedy qotal chedy kam</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰌⰑⰎⰘⰄⰟ ⰼⱁⰑⰌⰅⰄⰟ ⰼⱁⰑⰒⰑⰎ ⰼⱁⰑⰕⰅⰄⰑⰓ ⰘⰑⰒⰘⰅⰄⰟ ⰼⱁⰑⰕⰀⰎ ⰘⰅⰄⰟ ⰌⰀⰏ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kolhdy kookedy koopol kootedor hophedy kootal hedy kam</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">kolchdy qokedy qopol qotedor chopchedy qotal chedy kam</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">lhd ked p ted hophed t hed kam</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 12</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">otedy qodched olqo dar checkho lolol okal okair chedy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰕⰅⰄⰟ ⰼⱁⰑⰄⰘⰅⰄ ⰑⰎⰼⱁⰑ ⰄⰀⰓ ⰘⰅⰽⰼⱈⰑ ⰎⰑⰎⰑⰎ ⰑⰌⰀⰎ ⰑⰌⰰⰹⰓ ⰘⰅⰄⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">otedy koodhed olkoo dar helkho lolol okal okair hedy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">otedy qodched olqo dar checkho lolol okal okair chedy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">ted dhed lkoo r helkho lol okal kair hed</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 13</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">tcheol olchedy qokeedy qotedy chedar cheey lchey sal arol</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰕⰘⰅⰑⰎ ⰑⰎⰘⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰼⱁⰑⰕⰅⰄⰟ ⰘⰅⰄⰀⰓ ⰘⰵⰵⰟ ⰎⰘⰅⰟ ⰔⰀⰎ ⰀⰓⰑⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">theol olhedy kookeedy kootedy hedar heey lhey sal arol</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">tcheol olchedy qokeedy qotedy chedar cheey lchey sal arol</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">the lhed keed ted hedar hee lhe s ar</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 14</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">rolchy qokol chey qokain deeedy qokeey qokaiin olchedy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰓⰑⰎⰘⰟ ⰼⱁⰑⰌⰑⰎ ⰘⰅⰟ ⰼⱁⰑⰌⰰⰹⰐ ⰄⰵⰵⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ ⰑⰎⰘⰅⰄⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">rolhy kookol hey kookain deeedy kookeey kookaiin olhedy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">rolchy qokol chey qokain deeedy qokeey qokaiin olchedy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">rolh k he ka deeed kee kai lhed</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 15</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">tedy lchedy qokedy qokchdy lkeedy qokaiin dy daiin chdy dy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰕⰅⰄⰟ ⰎⰘⰅⰄⰟ ⰼⱁⰑⰌⰅⰄⰟ ⰼⱁⰑⰌⰘⰄⰟ ⰎⰌⰵⰵⰄⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ ⰄⰟ ⰄⰰⰹⰉⰐ ⰘⰄⰟ ⰄⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">tedy lhedy kookedy kookhdy lkeedy kookaiin dy daiin hdy dy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">tedy lchedy qokedy qokchdy lkeedy qokaiin dy daiin chdy dy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">ted lhed ked khd lkeed kai d dati hd d</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 16</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qokeedy lchedy qokeedy cheey ror ol saiin chey raity dam</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰌⰵⰵⰄⰟ ⰎⰘⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰘⰵⰵⰟ ⰓⰑⰓ ⰑⰎ ⰔⰰⰹⰉⰐ ⰘⰅⰟ ⰓⰰⰹⰕⰟ ⰄⰀⰏ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kookeedy lhedy kookeedy heey ror ol saiin hey raity dam</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qokeedy lchedy qokeedy cheey ror ol saiin chey raity dam</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">keed lhed keed hee r ulje sai he rait m</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 17</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dshedy qoteey chedy qokeeey qokedy lteedy qokeedy rolchey</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰚⰅⰄⰟ ⰼⱁⰑⰕⰵⰵⰟ ⰘⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰅⰟ ⰼⱁⰑⰌⰅⰄⰟ ⰎⰕⰵⰵⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰓⰑⰎⰘⰅⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dšedy kooteey hedy kookeeey kookedy lteedy kookeedy rolhey</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dshedy qoteey chedy qokeeey qokedy lteedy qokeedy rolchey</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">dšed tee hed keee ked lteed keed rolhe</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 18</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">polched otain shedy shedy dal chedar qokeey okeey lsoraiin ory</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰒⰑⰎⰘⰅⰄ ⰑⰕⰰⰹⰐ ⰚⰅⰄⰟ ⰚⰅⰄⰟ ⰄⰀⰎ ⰘⰅⰄⰀⰓ ⰼⱁⰑⰌⰵⰵⰟ ⰑⰌⰵⰵⰟ ⰎⰔⰑⰓⰰⰹⰉⰐ ⰑⰓⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">polhed otain šedy šedy dal hedar kookeey okeey lsoraiin ory</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">polched otain shedy shedy dal chedar qokeey okeey lsoraiin ory</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">polhed ta šed šed daljnji hedar kee kee lsorai r</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 19</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">okain char okain qokeedy lchy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰌⰰⰹⰐ ⰘⰀⰓ ⰑⰌⰰⰹⰐ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰎⰘⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">okain har okain kookeedy lhy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">okain char okain qokeedy lchy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">ka har ka keed lh</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 20</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">posalshy qokedy cphal shedy sheol keeedy lkaiin shedy qoly</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰒⰑⰔⰀⰎⰚⰟ ⰼⱁⰑⰌⰅⰄⰟ ⰽⱂⱈⰀⰎ ⰚⰅⰄⰟ ⰚⰅⰑⰎ ⰌⰵⰵⰅⰄⰟ ⰎⰌⰰⰹⰉⰐ ⰚⰅⰄⰟ ⰼⱁⰑⰎⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">posalšy kookedy lphal šedy šeol keeedy lkaiin šedy kooly</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">posalshy qokedy cphal shedy sheol keeedy lkaiin shedy qoly</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">posalš ked kupiti šed še keeed lkai šed l</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 21</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">daiin cheoky lkedy rolshey daiin chey qol chedy qokeey dal</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰰⰹⰉⰐ ⰘⰅⰑⰌⰟ ⰎⰌⰅⰄⰟ ⰓⰑⰎⰚⰅⰟ ⰄⰰⰹⰉⰐ ⰘⰅⰟ ⰼⱁⰑⰎ ⰘⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰟ ⰄⰀⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">daiin heoky lkedy rolšey daiin hey kool hedy kookeey dal</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">daiin cheoky lkedy rolshey daiin chey qol chedy qokeey dal</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">dati heok lked rolše dati he kool hed kee daljnji</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 22</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qokaiin cheor sheey qokaiin shckhey qol keeedy qokeeey rary</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰌⰰⰹⰉⰐ ⰘⰅⰑⰓ ⰚⰵⰵⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ ⰚⰽⰼⱈⰅⰟ ⰼⱁⰑⰎ ⰌⰵⰵⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰅⰟ ⰓⰀⰓⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kookaiin heor šeey kookaiin šlkhey kool keeedy kookeeey rary</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qokaiin cheor sheey qokaiin shckhey qol keeedy qokeeey rary</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">kai he šee kai šlkhe kool keeed keee rar</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 23</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">cheey qcthey qokeey lcheey daiin chey qokeeedy lchedy lar</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰘⰵⰵⰟ ⰼⱁⰽⱅⱈⰅⰟ ⰼⱁⰑⰌⰵⰵⰟ ⰎⰘⰵⰵⰟ ⰄⰰⰹⰉⰐ ⰘⰅⰟ ⰼⱁⰑⰌⰵⰵⰅⰄⰟ ⰎⰘⰅⰄⰟ ⰎⰀⰓ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">heey kolthey kookeey lheey daiin hey kookeeedy lhedy lar</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">cheey qcthey qokeey lcheey daiin chey qokeeedy lchedy lar</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">hee kolthe kee lhee dati he keeed lhed lar</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 24</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qokeedy lcheedy qokeey sal raiin qokeey lkeey qokeey raiin ydy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰌⰵⰵⰄⰟ ⰎⰘⰵⰵⰄⰟ ⰼⱁⰑⰌⰵⰵⰟ ⰔⰀⰎ ⰓⰰⰹⰉⰐ ⰼⱁⰑⰌⰵⰵⰟ ⰎⰌⰵⰵⰟ ⰼⱁⰑⰌⰵⰵⰟ ⰓⰰⰹⰉⰐ ⰟⰄⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kookeedy lheedy kookeey sal raiin kookeey lkeey kookeey raiin ydy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qokeedy lcheedy qokeey sal raiin qokeey lkeey qokeey raiin ydy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">keed lheed kee s rai kee lkee kee rai d</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 25</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dol qoesedy sheeerl sheedy lshed qockhey lchedy lor sheey ry</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰑⰎ ⰼⱁⰑⰅⰔⰅⰄⰟ ⰚⰵⰵⰅⰓⰎ ⰚⰵⰵⰄⰟ ⰎⰚⰅⰄ ⰼⱁⰑⰽⰼⱈⰅⰟ ⰎⰘⰅⰄⰟ ⰎⰑⰓ ⰚⰵⰵⰟ ⰓⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dol kooesedy šeeerl šeedy lšed koolkhey lhedy lor šeey ry</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dol qoesedy sheeerl sheedy lshed qockhey lchedy lor sheey ry</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">d esed šeeerl šeed lšed lkhe lhed l šee r</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 26</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">tshey qokeedy cheal lchedar ches aiin oteey qokaiin okey</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰕⰚⰅⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰘⰅⰀⰎ ⰎⰘⰅⰄⰀⰓ ⰘⰅⰔ ⰰⰹⰉⰐ ⰑⰕⰵⰵⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ ⰑⰌⰅⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">tšey kookeedy heal lhedar hes aiin oteey kookaiin okey</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">tshey qokeedy cheal lchedar ches aiin oteey qokaiin okey</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">tše keed he lhedar hes ai tee kai ke</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 27</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">pchedy rsheal daldy qokeedy rshedy qoteedy qokeedy lochedy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰒⰘⰅⰄⰟ ⰓⰚⰅⰀⰎ ⰄⰀⰎⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰓⰚⰅⰄⰟ ⰼⱁⰑⰕⰵⰵⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰎⰑⰘⰅⰄⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">phedy ršeal daldy kookeedy ršedy kooteedy kookeedy lohedy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">pchedy rsheal daldy qokeedy rshedy qoteedy qokeedy lochedy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">phed rše ld keed ršed teed keed lohed</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 28</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qokoiin shedy qokeedy qotain chcthey qoteeol chey qokaiin oly</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰌⱁⰹⰉⰐ ⰚⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰼⱁⰑⰕⰰⰹⰐ ⰘⰽⱅⱈⰅⰟ ⰼⱁⰑⰕⰵⰵⰑⰎ ⰘⰅⰟ ⰼⱁⰑⰌⰰⰹⰉⰐ ⰑⰎⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kookoiin šedy kookeedy kootain hlthey kooteeol hey kookaiin oly</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qokoiin shedy qokeedy qotain chcthey qoteeol chey qokaiin oly</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">koi šed keed ta hlthe tee he kai l</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 29</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dcheey lchedy qokeedy lchedy rchedy okchhy qotedy qoty qoty</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰘⰵⰵⰟ ⰎⰘⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰎⰘⰅⰄⰟ ⰓⰘⰅⰄⰟ ⰑⰌⰘⰘⰟ ⰼⱁⰑⰕⰅⰄⰟ ⰼⱁⰑⰕⰟ ⰼⱁⰑⰕⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dheey lhedy kookeedy lhedy rhedy okhhy kootedy kooty kooty</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dcheey lchedy qokeedy lchedy rchedy okchhy qotedy qoty qoty</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">dhee lhed keed lhed rhed khh ted t t</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 30</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">qoteey raiin cheol qoteey shedy qokeey lshedy qokeedy ram</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰼⱁⰑⰕⰵⰵⰟ ⰓⰰⰹⰉⰐ ⰘⰅⰑⰎ ⰼⱁⰑⰕⰵⰵⰟ ⰚⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰟ ⰎⰚⰅⰄⰟ ⰼⱁⰑⰌⰵⰵⰄⰟ ⰓⰀⰏ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">kooteey raiin heol kooteey šedy kookeey lšedy kookeedy ram</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">qoteey raiin cheol qoteey shedy qokeey lshedy qokeedy ram</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">tee rai he tee šed kee lšed keed ram</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 31</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">cheol ol rsheedy lchedy qoty lcheeor qokain cheedy lched</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰘⰅⰑⰎ ⰑⰎ ⰓⰚⰵⰵⰄⰟ ⰎⰘⰅⰄⰟ ⰼⱁⰑⰕⰟ ⰎⰘⰵⰵⰑⰓ ⰼⱁⰑⰌⰰⰹⰐ ⰘⰵⰵⰄⰟ ⰎⰘⰅⰄ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">heol ol ršeedy lhedy kooty lheeor kookain heedy lhed</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">cheol ol rsheedy lchedy qoty lcheeor qokain cheedy lched</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">he ulje ršeed lhed t lhee ka heed lhed</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 32</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">teoiin she daiin chckhey lchey lcheckhy sheey lr chey rain</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰕⰅⱁⰹⰉⰐ ⰚⰅ ⰄⰰⰹⰉⰐ ⰘⰽⰼⱈⰅⰟ ⰎⰘⰅⰟ ⰎⰘⰅⰽⰼⱈⰟ ⰚⰵⰵⰟ ⰎⰓ ⰘⰅⰟ ⰓⰰⰹⰐ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">teoiin še daiin hlkhey lhey lhelkhy šeey lr hey rain</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">teoiin she daiin chckhey lchey lcheckhy sheey lr chey rain</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">teoi še dati hlkhe lhe lhelkh šee lr he ra</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 33</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">sain ol cheol ikhey cheor chey</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰔⰰⰹⰐ ⰑⰎ ⰘⰅⰑⰎ ⰉⰌⰘⰅⰟ ⰘⰅⰑⰓ ⰘⰅⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">sain ol heol ikhey heor hey</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">sain ol cheol ikhey cheor chey</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">sa ulje he ikhe he he</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 35</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">darol</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰀⰓⰑⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">darol</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">darol</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">r</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 38</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">daryry</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰀⰓⰟⰓⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">daryry</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">daryry</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">ryr</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 34</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">okar</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰌⰀⰓ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">okar</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">okar</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">vatra</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 36</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">okal</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰌⰀⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">okal</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">okal</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">okal</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 37</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">okoldy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰌⰑⰎⰄⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">okoldy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">okoldy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">kold</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 39</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">okairady</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰌⰰⰹⰓⰀⰄⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">okairady</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">okairady</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">kairad</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 40</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">sororl</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰔⰑⰓⰑⰓⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">sororl</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">sororl</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">sororl</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 41</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">olko ky</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰎⰌⰑ ⰌⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">olko ky</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">olko ky</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">lko k</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 42</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">sokoly</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰔⰑⰌⰑⰎⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">sokoly</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">sokoly</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">sokol</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 43</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dolol</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰑⰎⰑⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dolol</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dolol</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">dol</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 44</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">olaiin</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰎⰰⰹⰉⰐ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">olaiin</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">olaiin</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">lai</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 45</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">okeeor</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰌⰵⰵⰑⰓ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">okeeor</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">okeeor</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">kee</span>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
 
     <!-- SOP Chain -->
     <section class="info-panel">
       <h3>SOP Chain (Related Folios)</h3>
       <p class="text-muted mb-md">Folios sharing ingredients with F82R:</p>
       <div class="sop-chain">
-        <a href="f111r.html" class="sop-link related">F111R (ee, ctrr, or)</a>
-<a href="f86v.html" class="sop-link related">F86V (ee, ctrr, or)</a>
-<a href="f108v.html" class="sop-link related">F108V (ee, ctrr, or)</a>
-<a href="f111v.html" class="sop-link related">F111V (ee, ctrr, or)</a>
-<a href="f107v.html" class="sop-link related">F107V (ee, ctrr, or)</a>
+        <a href="f111r.html" class="sop-link related">F111R (al, ost, y)</a>
+<a href="f86v.html" class="sop-link related">F86V (al, ost, y)</a>
+<a href="f108v.html" class="sop-link related">F108V (al, ost, y)</a>
+<a href="f111v.html" class="sop-link related">F111V (al, ost, y)</a>
+<a href="f107v.html" class="sop-link related">F107V (al, ost, y)</a>
 
       </div>
     </section>
@@ -143,7 +1471,7 @@
         <dd>Biological/Balneological</dd>
         <dt>Word Count</dt>
         <dd>None total, None recipe-relevant</dd>
-        <dt>Confidence</dt>
+        <dt>Parser score</dt>
         <dd>79%</dd>
       </dl>
     </section>
@@ -202,5 +1530,6 @@
       img.style.transform = 'scale(1)';
     }
   </script>
+  <script src="../js/interlinear.js"></script>
 </body>
 </html>

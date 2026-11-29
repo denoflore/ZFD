@@ -4,12 +4,21 @@ An open-source annotated digital edition of the Voynich Manuscript, based on the
 
 ## What This Is
 
-This edition presents the Voynich Manuscript (Beinecke MS 408) as what the ZFD reveals it to be: a **Ragusan pharmaceutical SOP manual** from the 14th-15th century. Each folio is treated as a page in that manual, with:
+This edition presents the ZFD model's proposed **Ragusan pharmaceutical and procedural reading** of the Voynich Manuscript (Beinecke MS 408). It retains the EVA-derived research outputs alongside the newer image-native programme. Each source identifier has:
 
-- **Manuscript scans** from Internet Archive IIIF
+- **Manuscript scans** from the canonical labelled Yale IIIF inventory, retaining partial and composite labels and alternative references
 - **Interlinear translations** (Voynichese > Croatian > Expanded > English)
 - **Ingredient analysis** with Latin pharmaceutical terms
 - **SOP chain visualization** showing procedural relationships between folios
+- An optional **five-layer Glagolitic transliteration**: EVA, Glagolitic, Latin, Croatian shorthand and expanded Croatian. The fifth layer is not an English translation.
+
+The edition currently builds 244 recipe-source pages. Its separate Glagolitic input contains 225 IVTFF identifiers, including panel identifiers. Neither count is a count of independent physical manuscript surfaces.
+
+## Reading the scores
+
+**Parser score** is the current recipe decoder's mean of rounded line-average decomposition scores, displayed as a percentage. It is copied from the recipe's historical `Confidence` field. It differs from resolved-token coverage, which is based on a score threshold.
+
+**Mapped-character fraction** belongs to the Glagolitic route. Each word's score is the fraction of EVA characters covered by its mapping; line scores average those word scores. Neither metric is translation accuracy.
 
 ## Quick Start
 
@@ -43,7 +52,7 @@ python3 scripts/build_site.py
 ```
 voynich-edition/
 ├── index.html              # Landing page with section navigation
-├── folios/                 # 201 individual folio pages
+├── folios/                 # 244 recipe-source pages
 │   ├── f1r.html
 │   ├── f1v.html
 │   └── ...
@@ -52,7 +61,7 @@ voynich-edition/
 │   ├── section_data.json        # Manuscript section structure
 │   ├── ingredient_index.json    # Searchable ingredient catalog
 │   ├── sop_graph.json           # Cross-reference dependency graph
-│   └── folio_page_mapping.json  # Folio-to-IIIF page mapping
+│   └── folio_page_mapping.json  # Historical IA page index; no longer used by the renderer
 ├── css/
 │   └── edition.css         # Scholarly-themed stylesheet
 ├── scripts/
@@ -63,11 +72,12 @@ voynich-edition/
 
 ## Data Sources
 
-- **Recipe translations**: `../translations/recipes/` (201 folio files)
+- **Recipe translations**: `../translations/recipes/` (244 source-identifier files)
+- **Legacy Glagolitic transliteration**: `../06_Pipelines/glagolitic_ocr/transcriptions/json/` (225 IVTFF source identifiers)
 - **Folio index**: `../FOLIO_INDEX.md`
 - **Recipe index**: `../translations/RECIPE_INDEX.md`
 - **Croatian readings**: `../translations/croatian_readings.json`
-- **Manuscript images**: Internet Archive IIIF (https://archive.org/details/voynich)
+- **Manuscript images**: The shared [labelled Yale resolver](../zfd_decoder/src/folio_sources.py), backed by the official 210-surface inventory. Panel source IDs refer to parent-side scans; no panel crops or word coordinates are inferred. Unresolved scans remain explicit.
 
 ## Features
 
@@ -75,7 +85,7 @@ voynich-edition/
 
 Each folio page includes:
 
-1. **Manuscript scan** - High-resolution image from Internet Archive
+1. **Manuscript scan** - Labelled Yale reference with all partial/composite alternatives visible
 2. **Interlinear decode** - 4-layer format:
    - EVA (Voynichese transcription)
    - CRO (Croatian reading)
@@ -85,27 +95,28 @@ Each folio page includes:
 4. **Preparation methods** - Cooking/processing techniques
 5. **Latin terms** - Pharmaceutical vocabulary (oral, dolor, etc.)
 6. **SOP chain** - Related folios by shared ingredients
-7. **Codicological notes** - Section, confidence, word count
+7. **Codicological notes** - Section, parser score, word count
+8. **Glagolitic transliteration**, when the exact source identifier is available, with five labelled layers and mapped-character fractions
 
 ### Landing Page
 
 - Section-based navigation (Herbal A/B, Pharmaceutical, Recipes, etc.)
 - Full-text search across all folios
 - Top ingredients summary
-- Complete folio table with confidence levels
+- Complete source table with parser scores
 
 ## Technology
 
 - **Static HTML/CSS/JS** - No build tools or frameworks required
-- **Internet Archive IIIF** - Dynamic image serving
+- **Yale IIIF** - Dynamic image serving from labelled source references
 - **Python 3** - Data pipeline scripts (no dependencies)
 - **GitHub Pages ready** - Deploy directly from repository
 
 ## License
 
-- **Content**: CC BY-SA 4.0
-- **Code**: MIT License
-- **Manuscript Images**: Public domain (Yale Beinecke Library via Internet Archive)
+- **Code, statistical data and methodology**: MIT License, as set out in the repository [LICENSE](../LICENSE).
+- **Croatian transliterations and English translations**: Copyright (c) 2026 Christopher G. Zuger. All rights reserved, under the same [LICENSE](../LICENSE).
+- **Manuscript Images**: Public domain (Yale Beinecke Library)
 
 ## Contributing
 

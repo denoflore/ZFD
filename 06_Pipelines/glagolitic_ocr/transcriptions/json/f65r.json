@@ -1,0 +1,72 @@
+{
+  "lines": [
+    {
+      "line_num": 1,
+      "layers": {
+        "eva": "otaim dam alam",
+        "glagolitic": "ⰑⰕⰰⰹⰏ ⰄⰀⰏ ⰀⰎⰀⰏ",
+        "latin": "otaim dam alam",
+        "croatian_short": "otaim dam alam",
+        "croatian_expanded": "taim m alam"
+      },
+      "words": [
+        {
+          "eva": "otaim",
+          "glagolitic": "ⰑⰕⰰⰹⰏ",
+          "latin": "otaim",
+          "confidence": 1.0
+        },
+        {
+          "eva": "dam",
+          "glagolitic": "ⰄⰀⰏ",
+          "latin": "dam",
+          "confidence": 1.0
+        },
+        {
+          "eva": "alam",
+          "glagolitic": "ⰀⰎⰀⰏ",
+          "latin": "alam",
+          "confidence": 1.0
+        }
+      ],
+      "confidence_avg": 1.0
+    }
+  ],
+  "statistics": {
+    "total_words": 3,
+    "high_confidence": 3,
+    "medium_confidence": 0,
+    "low_confidence": 0,
+    "unmapped_chars": []
+  },
+  "folio": "f65r",
+  "image_reference": {
+    "available": true,
+    "folio": "f65r",
+    "base_folio": "f65r",
+    "source_url": "https://collections.library.yale.edu/catalog/2002046",
+    "references": [
+      {
+        "label": "65r",
+        "identifier": "1006190",
+        "service_url": "https://collections.library.yale.edu/iiif/2/1006190",
+        "image_url": "https://collections.library.yale.edu/iiif/2/1006190/full/1000,/0/default.jpg",
+        "full_url": "https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg",
+        "in_root_map": true,
+        "scope": "folio reference"
+      }
+    ],
+    "mapping_sha256": {
+      "folio_iiif_map.json": "0022e1fdab774e6deada3bb92009562590d5749ff072cec6e2ead9c189aeb3bc",
+      "06_Pipelines/glagolitic_ocr/data/folio_iiif_map.json": "ac1e4e38d6d1db7d99ac5c4d1c8b78310d9f177766fd3340d02f760cfbd67726"
+    },
+    "identifier": "1006190",
+    "label": "65r",
+    "image_url": "https://collections.library.yale.edu/iiif/2/1006190/full/1000,/0/default.jpg",
+    "full_url": "https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg",
+    "scope": "folio reference",
+    "note": "References preserve the source map labels. Panel IDs refer to their parent side; no panel crop or word coordinates are inferred. Multiple references are in image-ID order."
+  },
+  "iiif_url": "https://collections.library.yale.edu/iiif/2/1006190/full/1000,/0/default.jpg",
+  "confidence_definition": "Each word score is the fraction of EVA characters covered by the mapping; line and corpus scores average word scores. These are not accuracy estimates."
+}

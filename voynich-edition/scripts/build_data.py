@@ -13,21 +13,20 @@ This script parses:
 import json
 import re
 import os
+import sys
 from pathlib import Path
 from collections import defaultdict
 from typing import Dict, List, Any, Optional, Tuple
 
 # Paths
 REPO_ROOT = Path(__file__).parent.parent.parent
+sys.path.insert(0, str(REPO_ROOT.resolve()))
+from zfd_decoder.src.folio_sources import image_for_folio
 RECIPES_DIR = REPO_ROOT / "translations" / "recipes"
 FOLIO_INDEX = REPO_ROOT / "FOLIO_INDEX.md"
 RECIPE_INDEX = REPO_ROOT / "translations" / "RECIPE_INDEX.md"
 OUTPUT_DIR = Path(__file__).parent.parent / "data"
-
-# Beinecke IIIF base URL pattern
-# Yale's IIIF manifest for Voynich: https://collections.library.yale.edu/catalog/2002046
-BEINECKE_IIIF_BASE = "https://collections.library.yale.edu/iiif/2"
-
+GLAGOLITIC_TRANSCRIPTIONS = REPO_ROOT / "06_Pipelines" / "glagolitic_ocr" / "transcriptions" / "json"
 
 def parse_recipe_file(filepath: Path) -> Optional[Dict[str, Any]]:
     """Parse a single recipe markdown file into structured data."""
@@ -358,17 +357,21 @@ def build_sop_graph(folio_data: List[Dict[str, Any]]) -> Dict[str, Any]:
     return graph
 
 
-def get_beinecke_iiif_url(folio_id: str) -> str:
-    """
-    Generate Beinecke IIIF URL for a folio.
+def load_glagolitic_transcription(folio_id: str) -> Optional[Dict[str, Any]]:
+    """Load Glagolitic transcription JSON for a folio if available."""
+    transcription_path = GLAGOLITIC_TRANSCRIPTIONS / f"{folio_id}.json"
+    if transcription_path.exists():
+        try:
+            with open(transcription_path, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except (json.JSONDecodeError, IOError):
+            return None
+    return None
 
-    Note: The actual manifest IDs need to be mapped from Yale's collection.
-    This is a placeholder pattern that will need refinement.
-    """
-    # Yale Beinecke Voynich IIIF manifest is at:
-    # https://collections.library.yale.edu/manifests/2002046.json
-    # Individual images follow pattern in the manifest
-    return f"{BEINECKE_IIIF_BASE}/beinecke:voynich_{folio_id}/full/1000,/0/default.jpg"
+
+def get_beinecke_iiif_url(folio_id: str) -> Optional[str]:
+    """Return a labelled Yale image reference, or None when unresolved."""
+    return image_for_folio(folio_id).get('image_url')
 
 
 def main():
@@ -392,9 +395,21 @@ def main():
 
     print(f"  Parsed {len(folio_data)} recipe files")
 
-    # Add IIIF URLs to folio data
+    # Add IIIF URLs and Glagolitic transcriptions to folio data
+    glagolitic_count = 0
     for folio in folio_data:
-        folio["iiif_url"] = get_beinecke_iiif_url(folio["folio_id"])
+        folio["image_reference"] = image_for_folio(folio["folio_id"])
+        folio["iiif_url"] = folio["image_reference"].get('image_url')
+
+        # Load Glagolitic transcription if available
+        glag_transcription = load_glagolitic_transcription(folio["folio_id"])
+        if glag_transcription:
+            folio["glagolitic_transcription"] = glag_transcription
+            glagolitic_count += 1
+        else:
+            folio["glagolitic_transcription"] = None
+
+    print(f"  Loaded {glagolitic_count} Glagolitic transcriptions")
 
     # Save folio metadata
     folio_output = OUTPUT_DIR / "folio_metadata.json"

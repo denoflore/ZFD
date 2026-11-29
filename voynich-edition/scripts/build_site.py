@@ -6,6 +6,7 @@ Phase 1: Generate HTML pages from JSON data.
 
 import json
 import os
+import sys
 from pathlib import Path
 from typing import Dict, List, Any
 from html import escape
@@ -15,11 +16,8 @@ SCRIPT_DIR = Path(__file__).parent
 EDITION_ROOT = SCRIPT_DIR.parent
 DATA_DIR = EDITION_ROOT / "data"
 OUTPUT_DIR = EDITION_ROOT
-
-# Internet Archive IIIF pattern
-# Format: https://iiif.archive.org/image/iiif/3/voynich%24{page}/full/{size}/0/default.jpg
-IA_IIIF_BASE = "https://iiif.archive.org/image/iiif/3/voynich%24"
-IA_IIIF_SUFFIX = "/full/800,/0/default.jpg"
+sys.path.insert(0, str(EDITION_ROOT.parent.resolve()))
+from zfd_decoder.src.folio_sources import image_for_folio
 
 # Load data
 def load_json(filename: str) -> Any:
@@ -32,13 +30,38 @@ def html_escape(text: str) -> str:
     return escape(str(text)) if text else ""
 
 
-def get_folio_image_url(folio_id: str, page_mapping: Dict[str, int]) -> str:
-    """Get the Internet Archive IIIF URL for a folio."""
-    page_num = page_mapping.get(folio_id)
-    if page_num:
-        return f"{IA_IIIF_BASE}{page_num}{IA_IIIF_SUFFIX}"
-    # Fallback to placeholder if no mapping
-    return f"https://via.placeholder.com/600x800?text={folio_id.upper()}"
+def get_folio_image_url(folio_id: str, page_mapping=None):
+    """Return a labelled Yale reference; the historical IA index is unused."""
+    return image_for_folio(folio_id).get('image_url')
+
+
+def render_scan_viewer(image_reference: Dict) -> str:
+    """Keep exact scan labels and all alternatives visible beside the text."""
+    references = image_reference['references']
+    note = html_escape(image_reference['note'])
+    source = html_escape(image_reference['source_url'])
+    if not references:
+        return f'<p class="text-muted">{note}</p><a href="{source}">Yale manuscript catalogue</a>'
+    first = references[0]
+    links = ''.join(
+        f'<li><a href="{html_escape(ref["full_url"])}">{html_escape(ref["label"])}</a>'
+        f' ({html_escape(ref["scope"])})</li>'
+        for ref in references
+    )
+    return f'''<figure>
+      <a href="{html_escape(first['full_url'])}">
+        <img src="{html_escape(first['image_url'])}" alt="{html_escape(first['label'])}" id="folio-image">
+      </a>
+      <figcaption>{html_escape(first['label'])} ({html_escape(first['scope'])})</figcaption>
+    </figure>
+    <div class="viewer-controls">
+      <button onclick="zoomIn()">Zoom +</button>
+      <button onclick="zoomOut()">Zoom -</button>
+      <button onclick="resetZoom()">Reset</button>
+    </div>
+    <p class="text-muted">{note}</p>
+    <p>Labelled scan references:</p><ul>{links}</ul>
+    <a href="{source}">Yale manuscript catalogue</a>'''
 
 
 def get_confidence_class(confidence: int) -> str:
@@ -87,7 +110,7 @@ def get_related_folios(folio_id: str, sop_graph: Dict, limit: int = 5) -> List[D
 
 
 def render_interlinear_block(block: Dict) -> str:
-    """Render an interlinear text block as HTML."""
+    """Render an interlinear text block as HTML (legacy 4-layer format)."""
     return f'''<div class="interlinear-block">
   <div class="line"><span class="label eva">EVA:</span> {html_escape(block.get("eva", ""))}</div>
   <div class="line"><span class="label cro">CRO:</span> {html_escape(block.get("croatian", ""))}</div>
@@ -96,7 +119,78 @@ def render_interlinear_block(block: Dict) -> str:
 </div>'''
 
 
-def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_data: Dict, page_mapping: Dict[str, int]) -> str:
+def render_glagolitic_line(line_data: Dict) -> str:
+    """Render a five-layer Glagolitic interlinear line."""
+    layers = line_data.get('layers', {})
+    line_num = line_data.get('line_num', '')
+    confidence = line_data.get('confidence_avg', 0)
+
+    conf_class = 'high'
+    if confidence < 0.5:
+        conf_class = 'low'
+    elif confidence < 0.8:
+        conf_class = 'medium'
+
+    conf_pct = int(confidence * 100)
+
+    return f'''<div class="transcription-line">
+  <span class="line-number">Line {line_num}</span>
+  <span class="line-confidence {conf_class}">Mean mapped-character fraction: {conf_pct}%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">{html_escape(layers.get('eva', ''))}</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">{html_escape(layers.get('glagolitic', ''))}</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">{html_escape(layers.get('latin', ''))}</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">{html_escape(layers.get('croatian_short', ''))}</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">{html_escape(layers.get('croatian_expanded', ''))}</span>
+    </div>
+  </div>
+</div>'''
+
+
+def render_glagolitic_section(glag_data: Dict) -> str:
+    """Render complete Glagolitic transcription section with toggle."""
+    if not glag_data or not glag_data.get('lines'):
+        return ''
+
+    lines_html = ''
+    for line in glag_data.get('lines', []):
+        lines_html += render_glagolitic_line(line)
+
+    stats = glag_data.get('statistics', {})
+    total = stats.get('total_words', 0)
+    high = stats.get('high_confidence', 0)
+
+    return f'''<section class="info-panel glagolitic-section">
+  <h3>Glagolitic Transcription (5-Layer)</h3>
+  <div class="view-toggle">
+    <button class="active" data-view="glagolitic">5-Layer View</button>
+    <button data-view="eva">EVA Only</button>
+    <button data-view="compact">Compact</button>
+  </div>
+  <p class="text-muted">{total} words | {high} with &gt;80% mapped characters</p>
+  <p class="text-muted">Word scores measure the fraction of EVA characters covered by the mapping.
+    Line scores average word scores. These are not accuracy estimates.</p>
+  <div class="layer-view glagolitic-view active">
+    {lines_html}
+  </div>
+</section>'''
+
+
+def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_data: Dict, page_mapping=None) -> str:
     """Render a complete folio page."""
     folio_id = folio["folio_id"]
     section = folio.get("section", "Unknown")
@@ -142,11 +236,15 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
 
     # Build interlinear blocks
     interlinear_html = ""
-    for block in folio.get("interlinear_blocks", [])[:10]:  # Limit to first 10
+    for block in folio.get("interlinear_blocks", []):
         interlinear_html += render_interlinear_block(block)
 
     if not interlinear_html:
         interlinear_html = '<p class="text-muted">No interlinear data available for this folio.</p>'
+
+    # Build Glagolitic section
+    glag_data = folio.get("glagolitic_transcription")
+    glagolitic_section = render_glagolitic_section(glag_data)
 
     # Build related folios
     related_html = ""
@@ -176,8 +274,7 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
     prev_link = f'<a href="{prev_folio}.html">&larr; {prev_folio.upper()}</a>' if prev_folio else '<span></span>'
     next_link = f'<a href="{next_folio}.html">{next_folio.upper()} &rarr;</a>' if next_folio else '<span></span>'
 
-    # Get IIIF image URL from Internet Archive
-    image_url = get_folio_image_url(folio_id, page_mapping)
+    scan_viewer = render_scan_viewer(image_for_folio(folio_id))
 
     # Pre-compute variables for template
     folio_upper = folio_id.upper()
@@ -194,6 +291,7 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{folio_upper} - Voynich Digital Edition</title>
   <link rel="stylesheet" href="../css/edition.css">
+  <link rel="stylesheet" href="../css/glagolitic.css">
 </head>
 <body>
   <header class="page-header">
@@ -207,8 +305,11 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
       </nav>
       <h1>{folio_upper}</h1>
       <p class="subtitle">{section_escaped} Section
-        <span class="confidence-badge {confidence_class}">{confidence}% confidence</span>
+        <span class="confidence-badge {confidence_class}">Parser score: {confidence}%</span>
       </p>
+      <p class="text-muted">The parser score is the recipe decoder's mean of rounded line-average
+        decomposition scores, displayed as a percentage. It is distinct from the fraction of
+        tokens counted as resolved and from the Glagolitic mapped-character fraction.</p>
     </div>
   </header>
 
@@ -216,12 +317,7 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
     <div class="folio-layout">
       <!-- Scan viewer -->
       <div class="scan-viewer">
-        <img src="{image_url}" alt="Folio {folio_upper} scan" id="folio-image">
-        <div class="viewer-controls">
-          <button onclick="zoomIn()">Zoom +</button>
-          <button onclick="zoomOut()">Zoom -</button>
-          <button onclick="resetZoom()">Reset</button>
-        </div>
+        {scan_viewer}
       </div>
 
       <!-- Text content -->
@@ -248,6 +344,9 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
 
     {latin_section}
 
+    <!-- Glagolitic Transcription -->
+    {glagolitic_section}
+
     <!-- SOP Chain -->
     <section class="info-panel">
       <h3>SOP Chain (Related Folios)</h3>
@@ -265,7 +364,7 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
         <dd>{section_escaped}</dd>
         <dt>Word Count</dt>
         <dd>{words_total} total, {words_relevant} recipe-relevant</dd>
-        <dt>Confidence</dt>
+        <dt>Parser score</dt>
         <dd>{confidence}%</dd>
       </dl>
     </section>
@@ -324,6 +423,7 @@ def render_folio_page(folio: Dict, all_folios: List, sop_graph: Dict, section_da
       img.style.transform = 'scale(1)';
     }}
   </script>
+  <script src="../js/interlinear.js"></script>
 </body>
 </html>'''
 
@@ -412,13 +512,13 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
     <section class="mb-lg">
       <h2>About This Edition</h2>
       <p>
-        This digital edition presents the Voynich Manuscript as what the ZFD decipherment reveals it to be:
-        a <strong>Ragusan pharmaceutical SOP manual</strong> from the 14th-15th century. Each folio is treated
-        as a page in that manual, with interlinear translations, ingredient analysis, and cross-references
-        to related preparations.
+        This digital edition presents the ZFD model's proposed
+        <strong>Ragusan pharmaceutical and procedural reading</strong> of the Voynich Manuscript,
+        with interlinear readings, candidate ingredient analysis, and cross-references
+        to related preparations. Source identifiers can include overlapping page and panel readings.
       </p>
       <p>
-        <strong>{folio_count} folios</strong> | <strong>{ing_count} ingredients</strong> |
+        <strong>{folio_count} source identifiers</strong> | <strong>{ing_count} candidate ingredients</strong> |
         <strong>{mention_count:,} mentions</strong>
       </p>
     </section>
@@ -457,12 +557,14 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
     <!-- All Folios Table -->
     <section>
       <h2>All Folios</h2>
+      <p class="text-muted">Parser scores are recipe-decoder means of rounded line-average
+        decomposition scores. They are not resolved-token coverage or translation accuracy.</p>
       <table class="data-table folio-list-table" id="folio-table">
         <thead>
           <tr>
             <th>Folio</th>
             <th>Section</th>
-            <th>Confidence</th>
+            <th>Parser score</th>
             <th>Words</th>
             <th>Top Ingredients</th>
           </tr>
@@ -478,7 +580,10 @@ def render_index_page(all_folios: List, section_data: Dict, ingredient_index: Di
     <div class="container">
       <p>Voynich Digital Edition - <a href="https://github.com/denoflore/ZFD">ZFD Project</a></p>
       <p class="text-muted">"No one fabricates 179 pages of bone poultice instructions for a prank."</p>
-      <p class="text-muted">Based on the Zuger Functional Decipherment | CC BY-SA 4.0</p>
+      <p class="text-muted">Based on the Zuger Functional Decipherment.
+        Code and methodology: MIT. Croatian transliterations and English translations:
+        &copy; 2026 Christopher G. Zuger, all rights reserved.
+        <a href="https://github.com/denoflore/ZFD/blob/main/LICENSE">Licence details</a>.</p>
     </div>
   </footer>
 
@@ -509,11 +614,8 @@ def main():
     section_data = load_json("section_data.json")
     ingredient_index = load_json("ingredient_index.json")
     sop_graph = load_json("sop_graph.json")
-    page_mapping_data = load_json("folio_page_mapping.json")
-    page_mapping = page_mapping_data.get("folios", {})
-
     print(f"  Loaded {len(folio_data)} folios")
-    print(f"  Loaded {len(page_mapping)} page mappings for IIIF")
+    print("  Using canonical labelled Yale scan references")
 
     # Ensure output directories exist
     folios_dir = OUTPUT_DIR / "folios"
@@ -523,16 +625,16 @@ def main():
     print("\nGenerating index page...")
     index_html = render_index_page(folio_data, section_data, ingredient_index)
     with open(OUTPUT_DIR / "index.html", 'w', encoding='utf-8') as f:
-        f.write(index_html)
+        f.write("\n".join(line.rstrip() for line in index_html.splitlines()) + "\n")
     print(f"  Created: index.html")
 
     # Generate folio pages
     print("\nGenerating folio pages...")
     for i, folio in enumerate(folio_data):
-        folio_html = render_folio_page(folio, folio_data, sop_graph, section_data, page_mapping)
+        folio_html = render_folio_page(folio, folio_data, sop_graph, section_data)
         output_path = folios_dir / f"{folio['folio_id']}.html"
         with open(output_path, 'w', encoding='utf-8') as f:
-            f.write(folio_html)
+            f.write("\n".join(line.rstrip() for line in folio_html.splitlines()) + "\n")
 
         if (i + 1) % 50 == 0:
             print(f"  Generated {i + 1}/{len(folio_data)} pages...")

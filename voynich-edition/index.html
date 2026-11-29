@@ -19,13 +19,13 @@
     <section class="mb-lg">
       <h2>About This Edition</h2>
       <p>
-        This digital edition presents the Voynich Manuscript as what the ZFD decipherment reveals it to be:
-        a <strong>Ragusan pharmaceutical SOP manual</strong> from the 14th-15th century. Each folio is treated
-        as a page in that manual, with interlinear translations, ingredient analysis, and cross-references
-        to related preparations.
+        This digital edition presents the ZFD model's proposed
+        <strong>Ragusan pharmaceutical and procedural reading</strong> of the Voynich Manuscript,
+        with interlinear readings, candidate ingredient analysis, and cross-references
+        to related preparations. Source identifiers can include overlapping page and panel readings.
       </p>
       <p>
-        <strong>244 folios</strong> | <strong>13 ingredients</strong> |
+        <strong>244 source identifiers</strong> | <strong>13 candidate ingredients</strong> |
         <strong>0 mentions</strong>
       </p>
     </section>
@@ -86,7 +86,7 @@
           </tr>
         </thead>
         <tbody>
-          
+
         </tbody>
       </table>
     </section>
@@ -94,12 +94,14 @@
     <!-- All Folios Table -->
     <section>
       <h2>All Folios</h2>
+      <p class="text-muted">Parser scores are recipe-decoder means of rounded line-average
+        decomposition scores. They are not resolved-token coverage or translation accuracy.</p>
       <table class="data-table folio-list-table" id="folio-table">
         <thead>
           <tr>
             <th>Folio</th>
             <th>Section</th>
-            <th>Confidence</th>
+            <th>Parser score</th>
             <th>Words</th>
             <th>Top Ingredients</th>
           </tr>
@@ -1579,7 +1581,10 @@
     <div class="container">
       <p>Voynich Digital Edition - <a href="https://github.com/denoflore/ZFD">ZFD Project</a></p>
       <p class="text-muted">"No one fabricates 179 pages of bone poultice instructions for a prank."</p>
-      <p class="text-muted">Based on the Zuger Functional Decipherment | CC BY-SA 4.0</p>
+      <p class="text-muted">Based on the Zuger Functional Decipherment.
+        Code and methodology: MIT. Croatian transliterations and English translations:
+        &copy; 2026 Christopher G. Zuger, all rights reserved.
+        <a href="https://github.com/denoflore/ZFD/blob/main/LICENSE">Licence details</a>.</p>
     </div>
   </footer>
 

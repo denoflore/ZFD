@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>F67V - Voynich Digital Edition</title>
   <link rel="stylesheet" href="../css/edition.css">
+  <link rel="stylesheet" href="../css/glagolitic.css">
 </head>
 <body>
   <header class="page-header">
@@ -18,8 +19,11 @@
       </nav>
       <h1>F67V</h1>
       <p class="subtitle">Astronomical Section
-        <span class="confidence-badge confidence-low">62% confidence</span>
+        <span class="confidence-badge confidence-low">Parser score: 62%</span>
       </p>
+      <p class="text-muted">The parser score is the recipe decoder's mean of rounded line-average
+        decomposition scores, displayed as a percentage. It is distinct from the fraction of
+        tokens counted as resolved and from the Glagolitic mapped-character fraction.</p>
     </div>
   </header>
 
@@ -27,12 +31,20 @@
     <div class="folio-layout">
       <!-- Scan viewer -->
       <div class="scan-viewer">
-        <img src="https://iiif.archive.org/image/iiif/3/voynich%24120/full/800,/0/default.jpg" alt="Folio F67V scan" id="folio-image">
-        <div class="viewer-controls">
-          <button onclick="zoomIn()">Zoom +</button>
-          <button onclick="zoomOut()">Zoom -</button>
-          <button onclick="resetZoom()">Reset</button>
-        </div>
+        <figure>
+      <a href="https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg">
+        <img src="https://collections.library.yale.edu/iiif/2/1006195/full/1000,/0/default.jpg" alt="67v" id="folio-image">
+      </a>
+      <figcaption>67v (folio reference)</figcaption>
+    </figure>
+    <div class="viewer-controls">
+      <button onclick="zoomIn()">Zoom +</button>
+      <button onclick="zoomOut()">Zoom -</button>
+      <button onclick="resetZoom()">Reset</button>
+    </div>
+    <p class="text-muted">References preserve the source map labels. Panel IDs refer to their parent side; no panel crop or word coordinates are inferred. Multiple references are in image-ID order.</p>
+    <p>Labelled scan references:</p><ul><li><a href="https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg">67v</a> (folio reference)</li></ul>
+    <a href="https://collections.library.yale.edu/catalog/2002046">Yale manuscript catalogue</a>
       </div>
 
       <!-- Text content -->
@@ -90,6 +102,201 @@
   <div class="line"><span class="label cro">CRO:</span> solair cplley solal daly</div>
   <div class="line"><span class="label exp">EXP:</span> s-la+ir cpll+ey s-l+al DA/DARE [Lat.]</div>
   <div class="line"><span class="label eng">ENG:</span> with/together (variant) [agent] [participle] +?cpll with/together (variant) [locative] GIVE (RX IMPERATIVE) +l</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okeol chol ar okol dam</div>
+  <div class="line"><span class="label cro">CRO:</span> osteol hol ar ostol dam</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] kuhaj-ulje voda OSTEO- [Lat.] DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +e combine/cook (reduced) oil water BONE (MEDICAL REGISTER) GIVE (RX IMPERATIVE) +m</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> koaiin ofyl ol ofalaiin oar</div>
+  <div class="line"><span class="label cro">CRO:</span> stoaiin ofyl ol ofalaiin oar</div>
+  <div class="line"><span class="label exp">EXP:</span> stare+aiin i ulje tekućina+aiin o+ar</div>
+  <div class="line"><span class="label eng">ENG:</span> Stand / place / position [liquid+continuing] and/with +?ofl oil liquid/water (vessel context) [liquid+continuing] [instrumental]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> oeeey oekchdy</div>
+  <div class="line"><span class="label cro">CRO:</span> oeeey oesthdy</div>
+  <div class="line"><span class="label exp">EXP:</span> ee+ey stare+dy</div>
+  <div class="line"><span class="label eng">ENG:</span> (intensifier) [participle] Stand / place / position [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> oeola les airar</div>
+  <div class="line"><span class="label cro">CRO:</span> oeola les airar</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje l-e+s air+ar</div>
+  <div class="line"><span class="label eng">ENG:</span> oil +?oea The / that (determiner) [~15] [instrumental] +?air</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> oar ykalo char</div>
+  <div class="line"><span class="label cro">CRO:</span> oar ystalo har</div>
+  <div class="line"><span class="label exp">EXP:</span> o+ar i kuhaj-voda</div>
+  <div class="line"><span class="label eng">ENG:</span> [instrumental] and/with +?stalo combine/cook (reduced) water</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okaralet olkao</div>
+  <div class="line"><span class="label cro">CRO:</span> ostaralet olstao</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] ulje</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +alet oil +?stao</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okydseog oafoaly</div>
+  <div class="line"><span class="label cro">CRO:</span> ostydseog oafoaly</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] tekućina+y</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +ydseog liquid/water (vessel context) [adjective] +?oafo</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ocs ekais okolarm</div>
+  <div class="line"><span class="label cro">CRO:</span> ocs estais ostolarm</div>
+  <div class="line"><span class="label exp">EXP:</span> oc+s stare+s OSTEO- [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> [~15] +?oc Stand / place / position [~15] BONE (MEDICAL REGISTER) +olar</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> qokoaiis ocfhhy</div>
+  <div class="line"><span class="label cro">CRO:</span> kostoaiis ocpllhy</div>
+  <div class="line"><span class="label exp">EXP:</span> ko-stare+s ocpllh+y</div>
+  <div class="line"><span class="label eng">ENG:</span> measure/quantify (variant) Stand / place / position [~15] [adjective] +?ocpllh</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dcsesor ochepalain</div>
+  <div class="line"><span class="label cro">CRO:</span> dcsesor ohepalain</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje tekućina+ain</div>
+  <div class="line"><span class="label eng">ENG:</span> oil +?dcses liquid/water (vessel context) [plural]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> soryokoral</div>
+  <div class="line"><span class="label cro">CRO:</span> soryostoral</div>
+  <div class="line"><span class="label exp">EXP:</span> s-storaks+al</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together (variant) storax [locative]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dchsykchy</div>
+  <div class="line"><span class="label cro">CRO:</span> dhsysthy</div>
+  <div class="line"><span class="label exp">EXP:</span> stare+y</div>
+  <div class="line"><span class="label eng">ENG:</span> Stand / place / position [adjective] +?dhsyh</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ykeodar</div>
+  <div class="line"><span class="label cro">CRO:</span> ysteodar</div>
+  <div class="line"><span class="label exp">EXP:</span> i+ar</div>
+  <div class="line"><span class="label eng">ENG:</span> and/with [instrumental] +?steod</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dechoekol</div>
+  <div class="line"><span class="label cro">CRO:</span> dehoestol</div>
+  <div class="line"><span class="label exp">EXP:</span> stare+ol</div>
+  <div class="line"><span class="label eng">ENG:</span> Stand / place / position [instrumental] +?dehoe</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ockhosam</div>
+  <div class="line"><span class="label cro">CRO:</span> ocstosam</div>
+  <div class="line"><span class="label exp">EXP:</span> stare+m</div>
+  <div class="line"><span class="label eng">ENG:</span> Stand / place / position [case] +?ocosa</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> kochardy</div>
+  <div class="line"><span class="label cro">CRO:</span> stohardy</div>
+  <div class="line"><span class="label exp">EXP:</span> stare+dy</div>
+  <div class="line"><span class="label eng">ENG:</span> Stand / place / position [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ochodare</div>
+  <div class="line"><span class="label cro">CRO:</span> ohodare</div>
+  <div class="line"><span class="label exp">EXP:</span> dar</div>
+  <div class="line"><span class="label eng">ENG:</span> gift +?ohoe</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ols aiiny</div>
+  <div class="line"><span class="label cro">CRO:</span> ols aiiny</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje+s iterum+y</div>
+  <div class="line"><span class="label eng">ENG:</span> oil [~15] Repetition / plural [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dairkal</div>
+  <div class="line"><span class="label cro">CRO:</span> dairstal</div>
+  <div class="line"><span class="label exp">EXP:</span> DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> GIVE (RX IMPERATIVE) +ir</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okal ary</div>
+  <div class="line"><span class="label cro">CRO:</span> ostal ary</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] voda+y</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) water [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dor echkolal</div>
+  <div class="line"><span class="label cro">CRO:</span> dor ehstolal</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje ulje+al</div>
+  <div class="line"><span class="label eng">ENG:</span> oil oil [locative]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okolaldy</div>
+  <div class="line"><span class="label cro">CRO:</span> ostolaldy</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +olal</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> pchodais otch oekaody</div>
+  <div class="line"><span class="label cro">CRO:</span> phodais oth oestaody</div>
+  <div class="line"><span class="label exp">EXP:</span> dati+s posuda-h stare+dy</div>
+  <div class="line"><span class="label eng">ENG:</span> give/add [~15] +?phoi vessel/container (variant) Stand / place / position [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dcheeos qokiiiody eees oloesdr</div>
+  <div class="line"><span class="label cro">CRO:</span> dheeos kostiiiody eees oloesdr</div>
+  <div class="line"><span class="label exp">EXP:</span> ee+s ko-stare+dy ee+s ulje</div>
+  <div class="line"><span class="label eng">ENG:</span> (intensifier) [~15] measure/quantify (variant) Stand / place / position [verbal] (intensifier) [~15] oil +?oesdr</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ykoo cheo daiin ypcheg oty</div>
+  <div class="line"><span class="label cro">CRO:</span> ystoo heo daiin ypheg oty</div>
+  <div class="line"><span class="label exp">EXP:</span> i he-o DA/DARE [Lat.] i posuda-i</div>
+  <div class="line"><span class="label eng">ENG:</span> and/with +?stoo State / Result / After GIVE (RX IMPERATIVE) +i and/with +?pheg vessel/container (variant) and/with</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> opcheey chso cheey chedaly</div>
+  <div class="line"><span class="label cro">CRO:</span> opheey hso heey hedaly</div>
+  <div class="line"><span class="label exp">EXP:</span> ov/taj+ey kuhaj-so he-e+y he-dal+y</div>
+  <div class="line"><span class="label eng">ENG:</span> the/this (demonstrative) [participle] combine/cook (reduced) +?so State / Result / After [adjective] State / Result / After da-l-al [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ykeeey qokeey chokeear</div>
+  <div class="line"><span class="label cro">CRO:</span> ysteeey kosteey hosteear</div>
+  <div class="line"><span class="label exp">EXP:</span> i+ey ko-stare+ey kuhaj-kost+ar</div>
+  <div class="line"><span class="label eng">ENG:</span> and/with [participle] +?stee measure/quantify (variant) Stand / place / position [participle] combine/cook (reduced) bone [instrumental]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> osheey keeody che dals</div>
+  <div class="line"><span class="label cro">CRO:</span> ošeey steeody he dals</div>
+  <div class="line"><span class="label exp">EXP:</span> sa tim+ey stare+dy kuhaj-e DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> with the (comitative+article) [participle] Stand / place / position [verbal] combine/cook (reduced) GIVE (RX IMPERATIVE) +l</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okor shey qokcheor doiir</div>
+  <div class="line"><span class="label cro">CRO:</span> ostor šey kostheor doiir</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] še-i ko-stare doi+ir</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +or Soaked-state / After soaking and/with measure/quantify (variant) Stand / place / position [agent] +?doi</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> oeees otechy okeey</div>
+  <div class="line"><span class="label cro">CRO:</span> oeees otehy osteey</div>
+  <div class="line"><span class="label exp">EXP:</span> ee+s posuda-eh+y OSTEO- [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> (intensifier) [~15] vessel/container (variant) [adjective] BONE (MEDICAL REGISTER) +e</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okeeodaiin siiin dairal</div>
+  <div class="line"><span class="label cro">CRO:</span> osteeodaiin siiin dairal</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] si+iin DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +eeod [continuation] GIVE (RX IMPERATIVE) +ir</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> oksheeoda or aral</div>
+  <div class="line"><span class="label cro">CRO:</span> ostšeeoda or aral</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] ulje voda+al</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +šeeoda oil water [locative]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> olar aroka</div>
+  <div class="line"><span class="label cro">CRO:</span> olar arosta</div>
+  <div class="line"><span class="label exp">EXP:</span> ulje+ar voda</div>
+  <div class="line"><span class="label eng">ENG:</span> oil [instrumental] water +?osta</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> otorkeol or cheey dary</div>
+  <div class="line"><span class="label cro">CRO:</span> otorsteol or heey dary</div>
+  <div class="line"><span class="label exp">EXP:</span> posuda-ulje+ol ulje he-e+y DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> vessel/container (variant) oil [instrumental] oil State / Result / After [adjective] GIVE (RX IMPERATIVE) +r</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> okechey cheody eoky</div>
+  <div class="line"><span class="label cro">CRO:</span> ostehey heody eosty</div>
+  <div class="line"><span class="label exp">EXP:</span> OSTEO- [Lat.] heo-d+y ih+y</div>
+  <div class="line"><span class="label eng">ENG:</span> BONE (MEDICAL REGISTER) +eh State / Result (extended) [adjective] them/those [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> otechodor odreeey</div>
+  <div class="line"><span class="label cro">CRO:</span> otehodor odreeey</div>
+  <div class="line"><span class="label exp">EXP:</span> posuda-stabljika stabljika+ey</div>
+  <div class="line"><span class="label eng">ENG:</span> vessel/container (variant) stalk/stem stalk/stem [participle]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> chockhdy cheockhy</div>
+  <div class="line"><span class="label cro">CRO:</span> hocstdy heocsty</div>
+  <div class="line"><span class="label exp">EXP:</span> kuhaj-stare+dy heo-stare+y</div>
+  <div class="line"><span class="label eng">ENG:</span> combine/cook (reduced) Stand / place / position [verbal] State / Result (extended) Stand / place / position [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ytchoy kchochy dair oekey</div>
+  <div class="line"><span class="label cro">CRO:</span> ythoy sthohy dair oestey</div>
+  <div class="line"><span class="label exp">EXP:</span> i+y stare+y DA/DARE [Lat.] stare+ey</div>
+  <div class="line"><span class="label eng">ENG:</span> and/with [adjective] +?tho Stand / place / position [adjective] GIVE (RX IMPERATIVE) +ir Stand / place / position [participle]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> kchcsey chy koldy</div>
+  <div class="line"><span class="label cro">CRO:</span> sthcsey hy stoldy</div>
+  <div class="line"><span class="label exp">EXP:</span> stare+ey kuhaj-i stare+dy</div>
+  <div class="line"><span class="label eng">ENG:</span> Stand / place / position [participle] combine/cook (reduced) and/with Stand / place / position [verbal]</div>
 </div>
         </section>
       </div>
@@ -121,16 +328,19 @@
 
     <section class="info-panel"><h3>Latin Pharmaceutical Terms</h3><ul><li><strong>oral</strong> - <em>oralis</em> (by mouth/orally)</li></ul></section>
 
+    <!-- Glagolitic Transcription -->
+
+
     <!-- SOP Chain -->
     <section class="info-panel">
       <h3>SOP Chain (Related Folios)</h3>
       <p class="text-muted mb-md">Folios sharing ingredients with F67V:</p>
       <div class="sop-chain">
-        <a href="f86v.html" class="sop-link related">F86V (ee, od, or)</a>
-<a href="f108v.html" class="sop-link related">F108V (ee, od, or)</a>
-<a href="f107r.html" class="sop-link related">F107R (ee, od, or)</a>
-<a href="f106r.html" class="sop-link related">F106R (ee, od, or)</a>
-<a href="f106v.html" class="sop-link related">F106V (ee, od, or)</a>
+        <a href="f86v.html" class="sop-link related">F86V (al, ost, y)</a>
+<a href="f108v.html" class="sop-link related">F108V (al, ost, y)</a>
+<a href="f107r.html" class="sop-link related">F107R (al, ost, y)</a>
+<a href="f106r.html" class="sop-link related">F106R (al, ost, y)</a>
+<a href="f106v.html" class="sop-link related">F106V (al, ost, y)</a>
 
       </div>
     </section>
@@ -143,7 +353,7 @@
         <dd>Astronomical</dd>
         <dt>Word Count</dt>
         <dd>None total, None recipe-relevant</dd>
-        <dt>Confidence</dt>
+        <dt>Parser score</dt>
         <dd>62%</dd>
       </dl>
     </section>
@@ -202,5 +412,6 @@
       img.style.transform = 'scale(1)';
     }
   </script>
+  <script src="../js/interlinear.js"></script>
 </body>
 </html>

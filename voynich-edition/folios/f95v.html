@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>F95V - Voynich Digital Edition</title>
   <link rel="stylesheet" href="../css/edition.css">
+  <link rel="stylesheet" href="../css/glagolitic.css">
 </head>
 <body>
   <header class="page-header">
@@ -18,8 +19,11 @@
       </nav>
       <h1>F95V</h1>
       <p class="subtitle">Pharmaceutical Section
-        <span class="confidence-badge confidence-75">76% confidence</span>
+        <span class="confidence-badge confidence-75">Parser score: 76%</span>
       </p>
+      <p class="text-muted">The parser score is the recipe decoder's mean of rounded line-average
+        decomposition scores, displayed as a percentage. It is distinct from the fraction of
+        tokens counted as resolved and from the Glagolitic mapped-character fraction.</p>
     </div>
   </header>
 
@@ -27,12 +31,20 @@
     <div class="folio-layout">
       <!-- Scan viewer -->
       <div class="scan-viewer">
-        <img src="https://iiif.archive.org/image/iiif/3/voynich%24188/full/800,/0/default.jpg" alt="Folio F95V scan" id="folio-image">
-        <div class="viewer-controls">
-          <button onclick="zoomIn()">Zoom +</button>
-          <button onclick="zoomOut()">Zoom -</button>
-          <button onclick="resetZoom()">Reset</button>
-        </div>
+        <figure>
+      <a href="https://collections.library.yale.edu/iiif/2/1006242/full/full/0/default.jpg">
+        <img src="https://collections.library.yale.edu/iiif/2/1006242/full/1000,/0/default.jpg" alt="95v (part)" id="folio-image">
+      </a>
+      <figcaption>95v (part) (labelled partial or composite reference)</figcaption>
+    </figure>
+    <div class="viewer-controls">
+      <button onclick="zoomIn()">Zoom +</button>
+      <button onclick="zoomOut()">Zoom -</button>
+      <button onclick="resetZoom()">Reset</button>
+    </div>
+    <p class="text-muted">References preserve the source map labels. Panel IDs refer to their parent side; no panel crop or word coordinates are inferred. Multiple references are in image-ID order.</p>
+    <p>Labelled scan references:</p><ul><li><a href="https://collections.library.yale.edu/iiif/2/1006242/full/full/0/default.jpg">95v (part)</a> (labelled partial or composite reference)</li><li><a href="https://collections.library.yale.edu/iiif/2/1006243/full/full/0/default.jpg">95v</a> (folio reference)</li></ul>
+    <a href="https://collections.library.yale.edu/catalog/2002046">Yale manuscript catalogue</a>
       </div>
 
       <!-- Text content -->
@@ -90,6 +102,56 @@
   <div class="line"><span class="label cro">CRO:</span> thody kostaiin yhar ostain šeody hedy hctrry stedy ety dain al</div>
   <div class="line"><span class="label exp">EXP:</span> tho+dy ko-stare+aiin i+ar OSTEO- [Lat.] šeo-d+y he-d+y kuhaj-smjesa+y stare+edy et+y DA/DARE [Lat.] tekućina</div>
   <div class="line"><span class="label eng">ENG:</span> [verbal] +?tho measure/quantify (variant) Stand / place / position [liquid+continuing] and/with [instrumental] BONE (MEDICAL REGISTER) Soaked-state (extended) [adjective] State / Result / After [adjective] combine/cook (reduced) compound mixture [adjective] Stand / place / position [verbal] [adjective] +?et GIVE (RX IMPERATIVE) +in liquid/water (vessel context)</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> tchedy qokal oty shekshey otaldy okshey ytshedy akarar yty chdy</div>
+  <div class="line"><span class="label cro">CRO:</span> thedy kostal oty šestšey otaldy ostšey ytšedy astarar yty hdy</div>
+  <div class="line"><span class="label exp">EXP:</span> th+edy ko-stare+al posuda-i še-stare+ey posuda-tekućina+dy OSTEO- [Lat.] i+edy star+ar i+y kuhaj-d+y</div>
+  <div class="line"><span class="label eng">ENG:</span> [verbal] measure/quantify (variant) Stand / place / position [locative] vessel/container (variant) and/with Soaked-state / After soaking Stand / place / position [participle] vessel/container (variant) liquid/water (vessel context) [verbal] BONE (MEDICAL REGISTER) +š and/with [verbal] old/aged [instrumental] and/with [adjective] combine/cook (reduced) [adjective]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> otal shedy odaiin chey</div>
+  <div class="line"><span class="label cro">CRO:</span> otal šedy odaiin hey</div>
+  <div class="line"><span class="label exp">EXP:</span> posuda-tekućina še-d+y stabljika+aiin he-i</div>
+  <div class="line"><span class="label eng">ENG:</span> vessel/container (variant) liquid/water (vessel context) Soaked-state / After soaking [adjective] stalk/stem [liquid+continuing] State / Result / After and/with</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> tshdol qokshy dchdy shedy dkshey chefar otchdy ol shedar chdam</div>
+  <div class="line"><span class="label cro">CRO:</span> tšdol kostšy dhdy šedy dstšey hefar othdy ol šedar hdam</div>
+  <div class="line"><span class="label exp">EXP:</span> tšd+ol ko-stare+y dh+dy še-d+y stare+ey he-f+ar posuda-h+dy ulje še-d+ar kuhaj-dati+m</div>
+  <div class="line"><span class="label eng">ENG:</span> [instrumental] +?tšd measure/quantify (variant) Stand / place / position [adjective] [verbal] Soaked-state / After soaking [adjective] Stand / place / position [participle] State / Result / After [instrumental] vessel/container (variant) [verbal] oil Soaked-state / After soaking [instrumental] combine/cook (reduced) give/add [case]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dshey kain qokar oltar chy tar otar chdy kchdy dolkain otardy</div>
+  <div class="line"><span class="label cro">CRO:</span> dšey stain kostar oltar hy tar otar hdy sthdy dolstain otardy</div>
+  <div class="line"><span class="label exp">EXP:</span> dš+ey stare+ain ko-stare+ar ulje+ar kuhaj-i t+ar posuda-voda kuhaj-d+y stare+dy ulje+ain posuda-voda+dy</div>
+  <div class="line"><span class="label eng">ENG:</span> [participle] Stand / place / position [plural] measure/quantify (variant) Stand / place / position [instrumental] oil [instrumental] combine/cook (reduced) and/with [instrumental] vessel/container (variant) water combine/cook (reduced) [adjective] Stand / place / position [verbal] oil [plural] vessel/container (variant) water [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dchody sheos qodaiin fchodaiin chtal dar okedy okchedy</div>
+  <div class="line"><span class="label cro">CRO:</span> dhody šeos kodaiin fhodaiin htal dar ostedy osthedy</div>
+  <div class="line"><span class="label exp">EXP:</span> dho+dy šeo-s ko-d+aiin stabljika+aiin kuhaj-t+al DA/DARE [Lat.] OSTEO- [Lat.] OSTEO- [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> [verbal] +?dho Soaked-state (extended) measure/quantify (variant) [liquid+continuing] stalk/stem [liquid+continuing] combine/cook (reduced) [locative] GIVE (RX IMPERATIVE) +r BONE (MEDICAL REGISTER) BONE (MEDICAL REGISTER) +h</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> tshey taiin ol kshol kshed qokeeod raiin qokeey qoko skchdy</div>
+  <div class="line"><span class="label cro">CRO:</span> tšey taiin ol stšol stšed kosteeod raiin kosteey kosto ssthdy</div>
+  <div class="line"><span class="label exp">EXP:</span> tš+ey t+aiin ulje stare+ol stare ko-stare r+aiin ko-stare+ey ko-stare stare+dy</div>
+  <div class="line"><span class="label eng">ENG:</span> [participle] [liquid+continuing] oil Stand / place / position [instrumental] Stand / place / position +?šed measure/quantify (variant) Stand / place / position [liquid+continuing] measure/quantify (variant) Stand / place / position [participle] measure/quantify (variant) Stand / place / position Stand / place / position [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sain sheyk chody kchedaiin chedaiin otain daiin</div>
+  <div class="line"><span class="label cro">CRO:</span> sain šeyst hody sthedaiin hedaiin otain daiin</div>
+  <div class="line"><span class="label exp">EXP:</span> s-in še-i kuhaj-o+dy stare+aiin he-d+aiin posuda-a+in DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together Soaked-state / After soaking and/with combine/cook (reduced) [verbal] Stand / place / position [liquid+continuing] State / Result / After [liquid+continuing] vessel/container (variant) [plural] GIVE (RX IMPERATIVE) +i</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> pshedar shedy kshedy qotches or aiin shekain otain tshes qokain</div>
+  <div class="line"><span class="label cro">CRO:</span> pšedar šedy stšedy kothes or aiin šestain otain tšes kostain</div>
+  <div class="line"><span class="label exp">EXP:</span> radix + facere+ar še-d+y stare+edy ko-ov/taj+s ulje a+iin še-stare+ain posuda-a+in sa tim+s ko-stare+ain</div>
+  <div class="line"><span class="label eng">ENG:</span> &quot;Process kernel / do / treat&quot; [instrumental] Soaked-state / After soaking [adjective] Stand / place / position [verbal] measure/quantify (variant) the/this (demonstrative) [~15] oil [continuation] Soaked-state / After soaking Stand / place / position [plural] vessel/container (variant) [plural] with the (comitative+article) [~15] measure/quantify (variant) Stand / place / position [plural]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> sho tshey s aiin ody olkchdy qotaiin shcthy dolkchy tchdaiin dal</div>
+  <div class="line"><span class="label cro">CRO:</span> šo tšey s aiin ody olsthdy kotaiin šctrry dolsthy thdaiin dal</div>
+  <div class="line"><span class="label exp">EXP:</span> namoci-o tš+ey s a+iin o+dy ulje+dy ko-t+aiin namoci-smjesa+y ulje+y thd+aiin DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> soak/infuse (Croatian) [participle] ?s? [continuation] [verbal] oil [verbal] measure/quantify (variant) [liquid+continuing] soak/infuse (Croatian) compound mixture [adjective] oil [adjective] +?dsth [liquid+continuing] GIVE (RX IMPERATIVE) +l</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> lshee qodain okaiin otody chcthy</div>
+  <div class="line"><span class="label cro">CRO:</span> lšee kodain ostaiin otody hctrry</div>
+  <div class="line"><span class="label exp">EXP:</span> lš-ee ko-d+ain OSTEO- [Lat.] posuda-o+dy kuhaj-smjesa+y</div>
+  <div class="line"><span class="label eng">ENG:</span> The (before š-) (intensifier) measure/quantify (variant) [plural] BONE (MEDICAL REGISTER) vessel/container (variant) [verbal] combine/cook (reduced) compound mixture [adjective]</div>
 </div>
         </section>
       </div>
@@ -118,18 +180,21 @@
       <p class="text-muted">No preparation methods identified.</p>
     </section>
 
-    
+
+
+    <!-- Glagolitic Transcription -->
+
 
     <!-- SOP Chain -->
     <section class="info-panel">
       <h3>SOP Chain (Related Folios)</h3>
       <p class="text-muted mb-md">Folios sharing ingredients with F95V:</p>
       <div class="sop-chain">
-        <a href="f86v.html" class="sop-link related">F86V (od, ctrr, or)</a>
-<a href="f111r.html" class="sop-link related">F111R (od, ctrr, or)</a>
-<a href="f108v.html" class="sop-link related">F108V (od, ctrr, or)</a>
-<a href="f107v.html" class="sop-link related">F107V (od, ctrr, or)</a>
-<a href="f108r.html" class="sop-link related">F108R (od, ctrr, or)</a>
+        <a href="f86v.html" class="sop-link related">F86V (al, ost, y)</a>
+<a href="f111r.html" class="sop-link related">F111R (al, ost, y)</a>
+<a href="f108v.html" class="sop-link related">F108V (al, ost, y)</a>
+<a href="f107v.html" class="sop-link related">F107V (al, ost, y)</a>
+<a href="f108r.html" class="sop-link related">F108R (al, ost, y)</a>
 
       </div>
     </section>
@@ -142,7 +207,7 @@
         <dd>Pharmaceutical</dd>
         <dt>Word Count</dt>
         <dd>None total, None recipe-relevant</dd>
-        <dt>Confidence</dt>
+        <dt>Parser score</dt>
         <dd>76%</dd>
       </dl>
     </section>
@@ -201,5 +266,6 @@
       img.style.transform = 'scale(1)';
     }
   </script>
+  <script src="../js/interlinear.js"></script>
 </body>
 </html>

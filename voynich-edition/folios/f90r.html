@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>F90R - Voynich Digital Edition</title>
   <link rel="stylesheet" href="../css/edition.css">
+  <link rel="stylesheet" href="../css/glagolitic.css">
 </head>
 <body>
   <header class="page-header">
@@ -18,8 +19,11 @@
       </nav>
       <h1>F90R</h1>
       <p class="subtitle">Pharmaceutical Section
-        <span class="confidence-badge confidence-low">68% confidence</span>
+        <span class="confidence-badge confidence-low">Parser score: 68%</span>
       </p>
+      <p class="text-muted">The parser score is the recipe decoder's mean of rounded line-average
+        decomposition scores, displayed as a percentage. It is distinct from the fraction of
+        tokens counted as resolved and from the Glagolitic mapped-character fraction.</p>
     </div>
   </header>
 
@@ -27,12 +31,20 @@
     <div class="folio-layout">
       <!-- Scan viewer -->
       <div class="scan-viewer">
-        <img src="https://iiif.archive.org/image/iiif/3/voynich%24181/full/800,/0/default.jpg" alt="Folio F90R scan" id="folio-image">
-        <div class="viewer-controls">
-          <button onclick="zoomIn()">Zoom +</button>
-          <button onclick="zoomOut()">Zoom -</button>
-          <button onclick="resetZoom()">Reset</button>
-        </div>
+        <figure>
+      <a href="https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg">
+        <img src="https://collections.library.yale.edu/iiif/2/1006235/full/1000,/0/default.jpg" alt="89v (part) and 90r" id="folio-image">
+      </a>
+      <figcaption>89v (part) and 90r (labelled partial or composite reference)</figcaption>
+    </figure>
+    <div class="viewer-controls">
+      <button onclick="zoomIn()">Zoom +</button>
+      <button onclick="zoomOut()">Zoom -</button>
+      <button onclick="resetZoom()">Reset</button>
+    </div>
+    <p class="text-muted">References preserve the source map labels. Panel IDs refer to their parent side; no panel crop or word coordinates are inferred. Multiple references are in image-ID order.</p>
+    <p>Labelled scan references:</p><ul><li><a href="https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg">89v (part) and 90r</a> (labelled partial or composite reference)</li><li><a href="https://collections.library.yale.edu/iiif/2/1006236/full/full/0/default.jpg">90r</a> (folio reference)</li></ul>
+    <a href="https://collections.library.yale.edu/catalog/2002046">Yale manuscript catalogue</a>
       </div>
 
       <!-- Text content -->
@@ -90,6 +102,31 @@
   <div class="line"><span class="label cro">CRO:</span> toealhs šostol šeo koesteeysoeeol koteody</div>
   <div class="line"><span class="label exp">EXP:</span> eal+s namoci-kost+ol še-o ko-eey+ol ko-teo+dy</div>
   <div class="line"><span class="label eng">ENG:</span> vessel/container [~15] soak/infuse (Croatian) bone [instrumental] Soaked-state / After soaking measure/quantify (variant) distilled fluid [instrumental] measure/quantify (variant) [verbal]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> saiin ckheo saiin qockhey s ykeeodys cheey chor ckhs</div>
+  <div class="line"><span class="label cro">CRO:</span> saiin csteo saiin kocstey s ysteeodys heey hor csts</div>
+  <div class="line"><span class="label exp">EXP:</span> s-i+in stare s-i+in ko-stare+ey s i+s he-e+y kuhaj-ulje stare+s</div>
+  <div class="line"><span class="label eng">ENG:</span> with/together [plural] Stand / place / position +?ceo with/together [plural] measure/quantify (variant) Stand / place / position [participle] ?s? and/with [~15] +?steeody State / Result / After [adjective] combine/cook (reduced) oil Stand / place / position [~15]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> dsheeor qokeod qokeo chol ol okalsaiin ctheo s ar</div>
+  <div class="line"><span class="label cro">CRO:</span> dšeeor kosteod kosteo hol ol ostalsaiin ctrreo s ar</div>
+  <div class="line"><span class="label exp">EXP:</span> ee ko-stare ko-stare kuhaj-ulje ulje OSTEO- [Lat.] smjesa s voda</div>
+  <div class="line"><span class="label eng">ENG:</span> (intensifier) +?dšor measure/quantify (variant) Stand / place / position measure/quantify (variant) Stand / place / position combine/cook (reduced) oil oil BONE (MEDICAL REGISTER) +s compound mixture ?s? water</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> al s ain cheo ro sokeey qokeeosal aral oys</div>
+  <div class="line"><span class="label cro">CRO:</span> al s ain heo ro sosteey kosteeosal aral oys</div>
+  <div class="line"><span class="label exp">EXP:</span> tekućina s a+in he-o ro s-stare+ey ko-stare+al voda+al i+s</div>
+  <div class="line"><span class="label eng">ENG:</span> liquid/water (vessel context) ?s? [plural] State / Result / After ?ro? with/together (variant) Stand / place / position [participle] measure/quantify (variant) Stand / place / position [locative] water [locative] and/with [~15]</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> ychor ckhor qoeeor okaiin domol cheo ro daiin</div>
+  <div class="line"><span class="label cro">CRO:</span> yhor cstor koeeor ostaiin domol heo ro daiin</div>
+  <div class="line"><span class="label exp">EXP:</span> i storaks ko-ee OSTEO- [Lat.] -om+ol he-o ro DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> and/with +?hor storax measure/quantify (variant) (intensifier) BONE (MEDICAL REGISTER) with/by (instrumental) [instrumental] State / Result / After ?ro? GIVE (RX IMPERATIVE) +i</div>
+</div><div class="interlinear-block">
+  <div class="line"><span class="label eva">EVA:</span> daiin qokor okoiin daiin</div>
+  <div class="line"><span class="label cro">CRO:</span> daiin kostor ostoiin daiin</div>
+  <div class="line"><span class="label exp">EXP:</span> DA/DARE [Lat.] ko-storaks OSTEO- [Lat.] DA/DARE [Lat.]</div>
+  <div class="line"><span class="label eng">ENG:</span> GIVE (RX IMPERATIVE) +i measure/quantify (variant) storax BONE (MEDICAL REGISTER) +o GIVE (RX IMPERATIVE) +i</div>
 </div>
         </section>
       </div>
@@ -119,18 +156,21 @@
       <p class="text-muted">No preparation methods identified.</p>
     </section>
 
-    
+
+
+    <!-- Glagolitic Transcription -->
+
 
     <!-- SOP Chain -->
     <section class="info-panel">
       <h3>SOP Chain (Related Folios)</h3>
       <p class="text-muted mb-md">Folios sharing ingredients with F90R:</p>
       <div class="sop-chain">
-        <a href="f107r.html" class="sop-link related">F107R (ee, od, ctrr)</a>
-<a href="f106v.html" class="sop-link related">F106V (ee, od, ctrr)</a>
-<a href="f85r.html" class="sop-link related">F85R (ee, od, ctrr)</a>
-<a href="f89v.html" class="sop-link related">F89V (ee, od, ctrr)</a>
-<a href="f85r1.html" class="sop-link related">F85R1 (ee, od, ctrr)</a>
+        <a href="f107r.html" class="sop-link related">F107R (al, ost, y)</a>
+<a href="f106v.html" class="sop-link related">F106V (al, ost, y)</a>
+<a href="f85r.html" class="sop-link related">F85R (al, ost, y)</a>
+<a href="f89v.html" class="sop-link related">F89V (al, ost, y)</a>
+<a href="f85r1.html" class="sop-link related">F85R1 (al, ost, y)</a>
 
       </div>
     </section>
@@ -143,7 +183,7 @@
         <dd>Pharmaceutical</dd>
         <dt>Word Count</dt>
         <dd>None total, None recipe-relevant</dd>
-        <dt>Confidence</dt>
+        <dt>Parser score</dt>
         <dd>68%</dd>
       </dl>
     </section>
@@ -202,5 +242,6 @@
       img.style.transform = 'scale(1)';
     }
   </script>
+  <script src="../js/interlinear.js"></script>
 </body>
 </html>

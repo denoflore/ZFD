@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>F86V4 - Voynich Digital Edition</title>
   <link rel="stylesheet" href="../css/edition.css">
+  <link rel="stylesheet" href="../css/glagolitic.css">
 </head>
 <body>
   <header class="page-header">
@@ -18,8 +19,11 @@
       </nav>
       <h1>F86V4</h1>
       <p class="subtitle">Biological/Balneological Section
-        <span class="confidence-badge confidence-75">75% confidence</span>
+        <span class="confidence-badge confidence-75">Parser score: 75%</span>
       </p>
+      <p class="text-muted">The parser score is the recipe decoder's mean of rounded line-average
+        decomposition scores, displayed as a percentage. It is distinct from the fraction of
+        tokens counted as resolved and from the Glagolitic mapped-character fraction.</p>
     </div>
   </header>
 
@@ -27,12 +31,20 @@
     <div class="folio-layout">
       <!-- Scan viewer -->
       <div class="scan-viewer">
-        <img src="https://via.placeholder.com/600x800?text=F86V4" alt="Folio F86V4 scan" id="folio-image">
-        <div class="viewer-controls">
-          <button onclick="zoomIn()">Zoom +</button>
-          <button onclick="zoomOut()">Zoom -</button>
-          <button onclick="resetZoom()">Reset</button>
-        </div>
+        <figure>
+      <a href="https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg">
+        <img src="https://collections.library.yale.edu/iiif/2/1006229/full/1000,/0/default.jpg" alt="85r (part) 86v (part) (part of 85-86 foldout)" id="folio-image">
+      </a>
+      <figcaption>85r (part) 86v (part) (part of 85-86 foldout) (labelled partial or composite reference)</figcaption>
+    </figure>
+    <div class="viewer-controls">
+      <button onclick="zoomIn()">Zoom +</button>
+      <button onclick="zoomOut()">Zoom -</button>
+      <button onclick="resetZoom()">Reset</button>
+    </div>
+    <p class="text-muted">References preserve the source map labels. Panel IDs refer to their parent side; no panel crop or word coordinates are inferred. Multiple references are in image-ID order.</p>
+    <p>Labelled scan references:</p><ul><li><a href="https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg">85r (part) 86v (part) (part of 85-86 foldout)</a> (labelled partial or composite reference)</li><li><a href="https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg">86v (part) (part of 85-86 foldout)</a> (labelled partial or composite reference)</li></ul>
+    <a href="https://collections.library.yale.edu/catalog/2002046">Yale manuscript catalogue</a>
       </div>
 
       <!-- Text content -->
@@ -114,18 +126,259 @@
       <p class="text-muted">No preparation methods identified.</p>
     </section>
 
-    
+
+
+    <!-- Glagolitic Transcription -->
+    <section class="info-panel glagolitic-section">
+  <h3>Glagolitic Transcription (5-Layer)</h3>
+  <div class="view-toggle">
+    <button class="active" data-view="glagolitic">5-Layer View</button>
+    <button data-view="eva">EVA Only</button>
+    <button data-view="compact">Compact</button>
+  </div>
+  <p class="text-muted">184 words | 184 with &gt;80% mapped characters</p>
+  <p class="text-muted">Word scores measure the fraction of EVA characters covered by the mapping.
+    Line scores average word scores. These are not accuracy estimates.</p>
+  <div class="layer-view glagolitic-view active">
+    <div class="transcription-line">
+  <span class="line-number">Line 1</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">opor os sheody pchedar odsheo qody cheepchdy lpchedy olkar shdar dchdorqopcher cher oseeedar odaiin pcheodar chdair orarorchy shar opchsey otedy chcphhy chedy sar shed odar sheey scheor al cheefar shetchy qoteol otor shar qoteshy doin ofor arar dl</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰒⰑⰓ ⰑⰔ ⰚⰅⰑⰄⰟ ⰒⰘⰅⰄⰀⰓ ⰑⰄⰚⰅⰑ ⰼⱁⰑⰄⰟ ⰘⰵⰵⰒⰘⰄⰟ ⰎⰒⰘⰅⰄⰟ ⰑⰎⰌⰀⰓ ⰚⰄⰀⰓ ⰄⰘⰄⰑⰓⰼⱁⰑⰒⰘⰅⰓ ⰘⰅⰓ ⰑⰔⰵⰵⰅⰄⰀⰓ ⰑⰄⰰⰹⰉⰐ ⰒⰘⰅⰑⰄⰀⰓ ⰘⰄⰰⰹⰓ ⰑⰓⰀⰓⰑⰓⰘⰟ ⰚⰀⰓ ⰑⰒⰘⰔⰅⰟ ⰑⰕⰅⰄⰟ ⰘⰽⱂⱈⰘⰟ ⰘⰅⰄⰟ ⰔⰀⰓ ⰚⰅⰄ ⰑⰄⰀⰓ ⰚⰵⰵⰟ ⰔⰘⰅⰑⰓ ⰀⰎ ⰘⰵⰵⰗⰀⰓ ⰚⰅⰕⰘⰟ ⰼⱁⰑⰕⰅⰑⰎ ⰑⰕⰑⰓ ⰚⰀⰓ ⰼⱁⰑⰕⰅⰚⰟ ⰄⱁⰹⰐ ⰑⰗⰑⰓ ⰀⰓⰀⰓ ⰄⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">opor os šeody phedar odšeo koody heephdy lphedy olkar šdar dhdorkoopher her oseeedar odaiin pheodar hdair orarorhy šar ophsey otedy hlphhy hedy sar šed odar šeey sheor al heefar šethy kooteol otor šar kootešy doin ofor arar dl</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">opor os sheody pchedar odsheo qody cheepchdy lpchedy olkar shdar dchdorqopcher cher oseeedar odaiin pcheodar chdair orarorchy shar opchsey otedy chcphhy chedy sar shed odar sheey scheor al cheefar shetchy qoteol otor shar qoteshy doin ofor arar dl</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">p s šeod phedar dšeo d heephd lphed lkar šdar dhdorkoopher her seeedar dai pheodar hdair rarorh šar phse ted hlphh hed sar šed dar šee she al heefar šeth te t šar teš do f arar dl</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 2</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">oeeey odaiin otedaiin otedy oteey chedaiin octhedy chy shedaiinchotaiin oraiin otodeeeo or yteeody oteedar aiin shedaiin chdar shedy qotedain chedy tchdy chetdy chedy qotor chedy chckhy daiin otedy schsdy tchy sam</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰑⰵⰵⰅⰟ ⰑⰄⰰⰹⰉⰐ ⰑⰕⰅⰄⰰⰹⰉⰐ ⰑⰕⰅⰄⰟ ⰑⰕⰵⰵⰟ ⰘⰅⰄⰰⰹⰉⰐ ⰑⰽⱅⱈⰅⰄⰟ ⰘⰟ ⰚⰅⰄⰰⰹⰉⰐⰘⰑⰕⰰⰹⰉⰐ ⰑⰓⰰⰹⰉⰐ ⰑⰕⰑⰄⰵⰵⰅⰑ ⰑⰓ ⰟⰕⰵⰵⰑⰄⰟ ⰑⰕⰵⰵⰄⰀⰓ ⰰⰹⰉⰐ ⰚⰅⰄⰰⰹⰉⰐ ⰘⰄⰀⰓ ⰚⰅⰄⰟ ⰼⱁⰑⰕⰅⰄⰰⰹⰐ ⰘⰅⰄⰟ ⰕⰘⰄⰟ ⰘⰅⰕⰄⰟ ⰘⰅⰄⰟ ⰼⱁⰑⰕⰑⰓ ⰘⰅⰄⰟ ⰘⰽⰼⱈⰟ ⰄⰰⰹⰉⰐ ⰑⰕⰅⰄⰟ ⰔⰘⰔⰄⰟ ⰕⰘⰟ ⰔⰀⰏ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">oeeey odaiin otedaiin otedy oteey hedaiin olthedy hy šedaiinhotaiin oraiin otodeeeo or yteeody oteedar aiin šedaiin hdar šedy kootedain hedy thdy hetdy hedy kootor hedy hlkhy daiin otedy shsdy thy sam</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">oeeey odaiin otedaiin otedy oteey chedaiin octhedy chy shedaiinchotaiin oraiin otodeeeo or yteeody oteedar aiin shedaiin chdar shedy qotedain chedy tchdy chetdy chedy qotor chedy chckhy daiin otedy schsdy tchy sam</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">eee dai tedai ted tee hedai lthed čist šedaiinhotai rai todeeeo r teeod teedar ai šedai hdar šed teda hed thd hetd hed t hed hlkh dati ted shsd th sam</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 3</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">kchey dair alody shes qeeor or odarchdy chdy olcheos orainor oteed chedees oteedy qoty otedy shedy otedy dar shd shyy scody chdchdy dodar aiin or aiin sar orchedy qotchdy deedes ar sheody opcho fchsom</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰌⰘⰅⰟ ⰄⰰⰹⰓ ⰀⰎⰑⰄⰟ ⰚⰅⰔ ⰼⱁⰵⰵⰑⰓ ⰑⰓ ⰑⰄⰀⰓⰘⰄⰟ ⰘⰄⰟ ⰑⰎⰘⰅⰑⰔ ⰑⰓⰰⰹⰐⰑⰓ ⰑⰕⰵⰵⰄ ⰘⰅⰄⰵⰵⰔ ⰑⰕⰵⰵⰄⰟ ⰼⱁⰑⰕⰟ ⰑⰕⰅⰄⰟ ⰚⰅⰄⰟ ⰑⰕⰅⰄⰟ ⰄⰀⰓ ⰚⰄ ⰚⰟⰟ ⰔⰙⰑⰄⰟ ⰘⰄⰘⰄⰟ ⰄⰑⰄⰀⰓ ⰰⰹⰉⰐ ⰑⰓ ⰰⰹⰉⰐ ⰔⰀⰓ ⰑⰓⰘⰅⰄⰟ ⰼⱁⰑⰕⰘⰄⰟ ⰄⰵⰵⰄⰅⰔ ⰀⰓ ⰚⰅⰑⰄⰟ ⰑⰒⰘⰑ ⰗⰘⰔⰑⰏ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">khey dair alody šes koeeor or odarhdy hdy olheos orainor oteed hedees oteedy kooty otedy šedy otedy dar šd šyy scody hdhdy dodar aiin or aiin sar orhedy koothdy deedes ar šeody opho fhsom</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">kchey dair alody shes qeeor or odarchdy chdy olcheos orainor oteed chedees oteedy qoty otedy shedy otedy dar shd shyy scody chdchdy dodar aiin or aiin sar orchedy qotchdy deedes ar sheody opcho fchsom</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">khe ir alod šes koee r darhd hd lheos rain teed hedees teed t ted šed ted r šd šy scod hdhd dodar ai r ai sar rhed thd deedes ar šeod pho fhsom</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 4</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">pchedar ar oepor oteer o cs aiin olkeor dar air dery doeedeyopchedy shedaiin dar otedy dain otey dam otedy daiin chocthy dtedair chody sheos otedos qokechy pchdeedy dan ol dol oty sho pol otoldyl</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰒⰘⰅⰄⰀⰓ ⰀⰓ ⰑⰅⰒⰑⰓ ⰑⰕⰵⰵⰓ Ⱁ ⰙⰔ ⰰⰹⰉⰐ ⰑⰎⰌⰅⰑⰓ ⰄⰀⰓ ⰰⰹⰓ ⰄⰅⰓⰟ ⰄⰑⰵⰵⰄⰅⰟⰑⰒⰘⰅⰄⰟ ⰚⰅⰄⰰⰹⰉⰐ ⰄⰀⰓ ⰑⰕⰅⰄⰟ ⰄⰰⰹⰐ ⰑⰕⰅⰟ ⰄⰀⰏ ⰑⰕⰅⰄⰟ ⰄⰰⰹⰉⰐ ⰘⰑⰽⱅⱈⰟ ⰄⰕⰅⰄⰰⰹⰓ ⰘⰑⰄⰟ ⰚⰅⰑⰔ ⰑⰕⰅⰄⰑⰔ ⰼⱁⰑⰌⰅⰘⰟ ⰒⰘⰄⰵⰵⰄⰟ ⰄⰀⰐ ⰑⰎ ⰄⰑⰎ ⰑⰕⰟ ⰚⰑ ⰒⰑⰎ ⰑⰕⰑⰎⰄⰟⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">phedar ar oepor oteer o cs aiin olkeor dar air dery doeedeyophedy šedaiin dar otedy dain otey dam otedy daiin holthy dtedair hody šeos otedos kookehy phdeedy dan ol dol oty šo pol otoldyl</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">pchedar ar oepor oteer o cs aiin olkeor dar air dery doeedeyopchedy shedaiin dar otedy dain otey dam otedy daiin chocthy dtedair chody sheos otedos qokechy pchdeedy dan ol dol oty sho pol otoldyl</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">phedar ar ep teer o cs ai lke r air der doeedeyophed šedai r ted dati te m ted dati holth dtedair hod šeos tedos keh phdeed n ulje d t šuti p toldyl</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 5</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">pchsodar oedy qokeol qoeoloqokeol dar ol olair am</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰒⰘⰔⰑⰄⰀⰓ ⰑⰅⰄⰟ ⰼⱁⰑⰌⰅⰑⰎ ⰼⱁⰑⰅⰑⰎⰑⰼⱁⰑⰌⰅⰑⰎ ⰄⰀⰓ ⰑⰎ ⰑⰎⰰⰹⰓ ⰀⰏ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">phsodar oedy kookeol kooeolokookeol dar ol olair am</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">pchsodar oedy qokeol qoeoloqokeol dar ol olair am</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">phsodar korijen ke eolokooke r ulje lair am</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 6</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">ycseol tar ol olsheey qokey or aiin sheeor sar al ol sheey qockheey</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰟⰙⰔⰅⰑⰎ ⰕⰀⰓ ⰑⰎ ⰑⰎⰚⰵⰵⰟ ⰼⱁⰑⰌⰅⰟ ⰑⰓ ⰰⰹⰉⰐ ⰚⰵⰵⰑⰓ ⰔⰀⰓ ⰀⰎ ⰑⰎ ⰚⰵⰵⰟ ⰼⱁⰑⰽⰼⱈⰵⰵⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">ycseol tar ol olšeey kookey or aiin šeeor sar al ol šeey koolkheey</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">ycseol tar ol olsheey qokey or aiin sheeor sar al ol sheey qockheey</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">cse tar ulje lšee ke r ai šee sar al ulje šee lkhee</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 7</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">tol shs or aiin ol keeod lcheody okedy qokeody qoaiin al</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰕⰑⰎ ⰚⰔ ⰑⰓ ⰰⰹⰉⰐ ⰑⰎ ⰌⰵⰵⰑⰄ ⰎⰘⰅⰑⰄⰟ ⰑⰌⰅⰄⰟ ⰼⱁⰑⰌⰅⰑⰄⰟ ⰼⱁⰑⰰⰹⰉⰐ ⰀⰎ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">tol šs or aiin ol keeod lheody okedy kookeody kooaiin al</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">tol shs or aiin ol keeod lcheody okedy qokeody qoaiin al</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">t šs r ai ulje keeod lheod ked keod ai al</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 8</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dain ol keedy otar olshedy okol aiin okal cheockhy shockhhy daiin</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰰⰹⰐ ⰑⰎ ⰌⰵⰵⰄⰟ ⰑⰕⰀⰓ ⰑⰎⰚⰅⰄⰟ ⰑⰌⰑⰎ ⰰⰹⰉⰐ ⰑⰌⰀⰎ ⰘⰅⰑⰽⰼⱈⰟ ⰚⰑⰽⰼⱈⰘⰟ ⰄⰰⰹⰉⰐ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dain ol keedy otar olšedy okol aiin okal heolkhy šolkhhy daiin</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dain ol keedy otar olshedy okol aiin okal cheockhy shockhhy daiin</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">dati ulje keed tar lšed k ai okal heolkh šolkhh dati</span>
+    </div>
+  </div>
+</div><div class="transcription-line">
+  <span class="line-number">Line 9</span>
+  <span class="line-confidence high">Mean mapped-character fraction: 100%</span>
+  <div class="interlinear-five-layer">
+    <div class="layer-row layer-eva">
+      <span class="layer-label">EVA</span>
+      <span class="layer-content">dar oleey ol yy</span>
+    </div>
+    <div class="layer-row layer-glagolitic">
+      <span class="layer-label">Glagolitic</span>
+      <span class="layer-content">ⰄⰀⰓ ⰑⰎⰵⰵⰟ ⰑⰎ ⰟⰟ</span>
+    </div>
+    <div class="layer-row layer-latin">
+      <span class="layer-label">Latin</span>
+      <span class="layer-content">dar oleey ol yy</span>
+    </div>
+    <div class="layer-row layer-croatian">
+      <span class="layer-label">Croatian</span>
+      <span class="layer-content">dar oleey ol yy</span>
+    </div>
+    <div class="layer-row layer-english">
+      <span class="layer-label">Expanded Croatian</span>
+      <span class="layer-content">r lee ulje yy</span>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
 
     <!-- SOP Chain -->
     <section class="info-panel">
       <h3>SOP Chain (Related Folios)</h3>
       <p class="text-muted mb-md">Folios sharing ingredients with F86V4:</p>
       <div class="sop-chain">
-        <a href="f86v.html" class="sop-link related">F86V (od, ee, or)</a>
-<a href="f111r.html" class="sop-link related">F111R (od, ee, or)</a>
-<a href="f108v.html" class="sop-link related">F108V (od, ee, or)</a>
-<a href="f107v.html" class="sop-link related">F107V (od, ee, or)</a>
-<a href="f108r.html" class="sop-link related">F108R (od, ee, or)</a>
+        <a href="f86v.html" class="sop-link related">F86V (al, y, st)</a>
+<a href="f111r.html" class="sop-link related">F111R (al, y, st)</a>
+<a href="f108v.html" class="sop-link related">F108V (al, y, st)</a>
+<a href="f107v.html" class="sop-link related">F107V (al, y, st)</a>
+<a href="f108r.html" class="sop-link related">F108R (al, y, st)</a>
 
       </div>
     </section>
@@ -138,7 +391,7 @@
         <dd>Biological/Balneological</dd>
         <dt>Word Count</dt>
         <dd>None total, None recipe-relevant</dd>
-        <dt>Confidence</dt>
+        <dt>Parser score</dt>
         <dd>75%</dd>
       </dl>
     </section>
@@ -197,5 +450,6 @@
       img.style.transform = 'scale(1)';
     }
   </script>
+  <script src="../js/interlinear.js"></script>
 </body>
 </html>
