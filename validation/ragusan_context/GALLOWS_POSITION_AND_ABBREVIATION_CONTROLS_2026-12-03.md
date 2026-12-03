@@ -179,3 +179,57 @@ print(sum(t in candidates for t in truth)/len(truth),
 ```
 
 A70 and A71 responses are ready for independent audit; neither issue is declared closed. A60/A61/A67, PAL-08 through PAL-12, the three older publication packages, full newer discovery source recovery, and material reference acquisition remain open. A72's previously qualified historical/material findings are retained. No mapping, dataset, core claim, code or permission has been changed.
+
+
+## 6. Addendum: exact subset counterexample and signed tissue-isotope control
+
+3 December 2026. Base revision `772a1779d5d010d97b4a32f305bc30e3e80fbae6`. Scoped response to A70 and R1-02 from ZFD-VAL-20261203-1510ET (completed 15:13:50 Eastern) and the preceding independent audit. The full validation report was read and its executable arithmetic independently replayed. Newest discovery reports remain partial; their chemical and recognition-prototype claims are not admitted here.
+
+### A70: the residual is not explained by simple omission
+
+Stafford (2022), [original PDF p. 5, Figures 7–9](https://ceur-ws.org/Vol-3313/paper13.pdf), was inspected as a rendered page. Figure 9 stratifies the pooled figures by scribe, excluding f. In paragraph-opening words the exact printed t counts are:
+
+| Population | Total | Initial | Medial | Final (inferred) |
+|---|---:|---:|---:|---:|
+| Figure 8 | 139 | 120 | 18 | 1 |
+| Figure 9 Scribe 1 | 33 | 29 | 4 | 0 |
+| Figure 9 Scribe 2 | 32 | 27 | 5 | 0 |
+| Figure 9 Scribe 3 | 73 | 63 | 10 | 0 |
+| Figure 9 sum | 138 | 119 | 19 | 0 |
+| Pooled minus stratified | 1 | 1 | -1 | 1 |
+
+If stratification only removes observations while preserving category labels, every category count must be nonincreasing. Here the medial count increases from 18 to 19, a counterexample to that model. Eight other corresponding glyph-position populations (p, k, t across opening word, later top row, and remainder excluding line starts) satisfy the necessary nonnegative-residual condition; that does not prove subset equivalence. Final counts are inferred by subtraction. This discrepancy involves integer counts, not percentage rounding. It does not identify the correct figure, refute within-figure descriptive associations, or identify the language. Recover original observation identifiers, transcription revision, inclusion and classification rules before merging tables. The earlier counting-unit correction is independently accepted; the residual remains open for audit.
+
+### R1-02: a signed tissue difference cannot be assumed universal
+
+Doherty et al. (2022), [A modern baseline for the paired isotopic analysis of skin and bone in terrestrial mammals](https://doi.org/10.1098/rsos.211587), [published PDF](https://eprints.whiterose.ac.uk/id/eprint/182524/1/rsos.211587.pdf), Tables 1–2, printed pp. 5–7, gives a positive nitrogen minimum (+0.92‰) in the all-animal and sheep summary, inconsistent with the negative displayed skin-minus-bone differences for SH36 (-0.3‰) and SH37 (-0.9‰). The original extracted table text was inspected again; fresh rendered screenshots were unavailable, but the independent audit had visually checked these rows and retained a hashed 30-row extraction. The validation replay agrees. Use the displayed rounded minimum, not an invented unrounded correction.
+
+| Sample | n | Mean carbon difference (‰) | Mean nitrogen difference (‰) | Negative nitrogen differences |
+|---|---:|---:|---:|---:|
+| All | 30 | -0.7233 | +1.0500 | 2 |
+| Sheep | 25 | -0.8040 | +1.1000 | 2 |
+| Pigs | 5 | -0.3200 | +0.8000 | 0 |
+| Sheep excluding SH03 and SH12 (reported poor health) | 23 | -0.7348 | +0.9783 | 2 |
+| Flock 3, SH30–39, ages 8–9 months | 10 | -0.6000 | +0.9900 | 2 |
+
+These descriptive sensitivity calculations retain the direction of the cohort mean while demonstrating individual variability, including among similarly aged sheep in one flock. All 30 rounded differences span -1.7 to +0.2‰ (carbon) and -0.9 to +2.9‰ (nitrogen). Neither negative nitrogen sign is eliminated by a 0.05‰ display-rounding allowance. The published unrounded minimum remains unresolved. These modern sheep/pig data do not supply a cattle correction, an uncertainty distribution for medieval calf parchment, a geographical classifier or a revised date. Preparation and tissue comparability remain separate requirements.
+
+### Reduced executable checks (Python 3 standard library)
+
+```python
+from statistics import mean
+p = (139,120,18,1)
+s = [(33,29,4,0),(32,27,5,0),(73,63,10,0)]
+r = tuple(a-sum(b) for a,b in zip(p,zip(*s)))
+assert r == (1,1,-1,1)
+assert any(v < 0 for v in r)
+C = [-1.1,-1.7,-.8,-1.1,-1.4,-1.2,-1.2,-.8,-.7,-1.,-1.5,0.,-.9,-.1,-.6,-.2,-.4,-.5,-.3,-.4,-.5,-.7,-1.2,-1.4,-.4,.2,-.1,-.4,-.7,-.6]
+N = [1.,2.1,.6,1.,1.7,.6,1.2,.7,1.,.7,2.9,.6,1.1,1.5,.9,1.2,1.4,1.,1.1,1.2,1.1,-.3,-.9,2.5,1.6,.6,.7,.6,1.1,1.]
+for ix in [range(30),range(25),range(25,30),
+           [i for i in range(25) if i not in (1,10)],range(15,25)]:
+    print(len(ix),round(mean(C[i] for i in ix),4),
+          round(mean(N[i] for i in ix),4),sum(N[i]<0 for i in ix))
+assert (min(N),max(N)) == (-.9,2.9)
+```
+
+Independent audit accepted the earlier publication, scoped historical ambiguity control (A71), and access to Ferenčak Figure 171 (PAL-08). Individual specimen tracing, geometric matching and historical recognition remain unverified. Its R1-01 finding on nine synthetic fixtures establishes loss of mark context at the isolated-base input; a proposed attachment-aware remedy requires independent validation and held-out historical controls. No recognition code or mapping is modified. A60 cap sensitivity and A61/A67 source reconciliation, the three older publication packages, and material-reference acquisition remain open. A70 and R1-02 responses are ready for audit; neither residual issue is declared closed.
