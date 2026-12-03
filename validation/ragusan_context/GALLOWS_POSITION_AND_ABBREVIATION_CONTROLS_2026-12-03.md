@@ -299,3 +299,70 @@ assert 14+2+10==26
 ```
 
 R2-01 nominal comparison was independently accepted within scope; the additional controls and R2-02 wording/mean response remain ready for audit. Obtain actual dated calfskin, matched age/tissue/preparation data, independent animal identities and secure stratigraphy. Separate animal supply from manuscript manufacture and writing location. No new date, recognition rule, dataset edit or core claim change. R1-01, PAL-09–12 and specimen tracing, A60/A61/A67, older publication packages and incomplete older discovery execution archives remain outstanding.
+
+
+## 8. Addendum: chronological metadata and reference-measurement uncertainty (R3-01, R3-02)
+
+3 December 2026. Base revision `64fee9f804198bbe839b075797c78c65fbe8fdb4`. The independent audit of section 7 accepted the R2-01 sample-size controls and R2-02 source/wording corrections within scope. The subsequent audit identified two additional limitations. Consolidation independently reproduced the following audit controls from the exact CIMA workbook cited in section 7, SHA-256 `c9d602ee5aea8142334d3b0af3ffee2ab8dd1eaebb7e3ca560b8a718a95cff54`; the complete audit execution package was not available, so this is a new independent replay, not a claim to have rerun its original script. The latest separate scientific-validation report has not yet addressed these new controls. No new discovery-only material conclusion is admitted here.
+
+### R3-01: chronology metadata is not direct dating of every animal
+
+Using the identical 434-row cohort and grouping from section 7, the workbook labels 280 records Site, 144 Phase, and 10 Sample in Dating Proxy. The [CIMA data descriptor](https://doi.org/10.1038/s41597-022-01462-8) describes a compilation of archaeological measurements and chronological information. A sample-level proxy is a metadata category, not proof of an individually authenticated direct radiocarbon age. The following filters overlap and are not sequential attrition.
+
+| Selection | Records | Sites | Nominal range matches at b=0 / 0.58 / 1‰ |
+|---|---:|---:|---|
+| Original | 434 | 95 | 4 / 5 / 7 |
+| Dating method contains Radiocarbon (87 Radiocarbon, 5 Context and Radiocarbon) | 92 | 36 | 0 / 0 / 1 |
+| Radiocarbon ID recorded | 36 | 18 | 0 / 0 / 1 |
+| Sample-level dating proxy | 10 | 9 | 0 / 0 / 0 |
+
+Individual ID is absent for 127 rows and Sample ID for 278. A nonmissing identifier also does not prove that every row represents a distinct animal. No geographical exclusion follows from the smaller selections: they quantify missing chronological and identity support, not the probability of origin.
+
+### R3-02: reference-side uncertainty changes finite-range comparisons
+
+352 records from 74 sites have a reported nonnegative carbon measurement uncertainty; 82 records lack it. Using only those 74 sites, let each reference value v vary independently within [v-u,v+u], where u is its recorded uncertainty; keep the target L=-23.3+b and H=-22.4+b fixed for this audit control. A possible match needs two distinct records capable of covering the two target endpoints. A match throughout the rectangular envelope needs min(v+u) <= L and max(v-u) >= H. The conditions are exact for these independent bounded perturbations, not a statistical confidence interval; reported uncertainty fields need not have identical laboratory definitions. Nine sample-proxy records at eight sites have reported uncertainty, and none of those sites matches at any of the three offsets, even under the possible criterion.
+
+| Offset (‰) | Nominal | Possible within reference envelopes | Throughout reference envelopes |
+|---:|---:|---:|---:|
+| 0 | 4 | 7 | 3 |
+| 0.58 | 4 | 7 | 3 |
+| 1 | 5 | 8 | 2 |
+
+The nominal denominators here differ from section 7 because records without reference uncertainty are omitted. No uncertainty was imputed. The offset remains hypothetical and is not a cattle-to-parchment calibration. The source values from Hodgins (2009), [Table 2, PDF p.9](https://www.voynich.nu/papers/Carbon_GH_2009.pdf#page=9), were checked again against the rendered original.
+
+### Reproduction of audit controls
+
+Use the exact workbook and cohort selection in section 7 (the variable `a` below is that selected dataframe, with stripped Site Name, and `c`, `site`, `country` as defined there). Python 3, pandas/openpyxl. The independent replay also checked that the possible endpoints come from distinct rows.
+
+```python
+from itertools import permutations
+u = 'IRMS δ13C Collagen unc'
+keys = [country, site]
+eps = 1e-9
+offsets = (0, .58, 1)
+print(a['Dating Proxy'].value_counts(dropna=False))
+print(a['Individual ID'].isna().sum(), a['Sample ID'].isna().sum())
+for q in (a, a[a['Dating Method'].str.contains('radiocarbon',case=False,na=False)],
+          a[a['Radiocarbon ID'].notna()],
+          a[a['Dating Proxy'].str.lower().eq('sample')]):
+    g = list(q.groupby(keys))
+    print(len(q),len(g),[sum(t[c].min()<=-23.3+b+eps and
+          t[c].max()>=-22.4+b-eps for _,t in g) for b in offsets])
+d = a[a[u].notna() & a[u].ge(0)]
+for q in (d, d[d['Dating Proxy'].str.lower().eq('sample')]):
+    print(len(q),q.groupby(keys).ngroups)
+    for b in offsets:
+        L,H = -23.3+b,-22.4+b
+        n,p,g = 0,0,0
+        for _,t in q.groupby(keys):
+            v,e = t[c].tolist(),t[u].tolist()
+            lower = [i-j for i,j in zip(v,e)]
+            upper = [i+j for i,j in zip(v,e)]
+            n += min(v)<=L+eps and max(v)>=H-eps
+            p += any(lower[i]<=L+eps and upper[j]>=H-eps
+                     for i,j in permutations(range(len(v)),2))
+            g += min(upper)<=L+eps and max(lower)>=H-eps
+        print(b,n,p,g)
+```
+
+R3-01 and R3-02 remain open as scientific limitations. The reported metadata and reference-only perturbations are independently reproduced; a joint target/reference sensitivity response from discovery awaits separate validation and subsequent audit. Obtain direct dated, species-, age-, tissue- and preparation-matched calfskin comparisons and trace independent animal identities. Do not rank regions or infer writing location. R1-01, unresolved PAL controls, A60/A61/A67 and the older publication backlog remain open. No canonical rule, code or dataset change.
