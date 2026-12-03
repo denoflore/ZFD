@@ -1,0 +1,237 @@
+{
+  "design": "Retrospective audit sensitivity; does not replace the primary word-type diagnostic",
+  "upstream_audit_run": "a94a4d1a-8db0-832d-abd5-73ac42cdc5a6",
+  "source_sha256": "cb751fc2dd9c4409148062f449ba064a1ba8eb0ca2ea9fba2c5e5b72dc2c858a",
+  "numpy": "2.3.5",
+  "type_count": 8079,
+  "token_count": 37892,
+  "leave_one_type_out": {
+    "czech": {
+      "minimum": 0.8160915300059277,
+      "maximum": 1.1020433790874433,
+      "nonpositive_deletions": 0
+    },
+    "slovak": {
+      "minimum": 0.6592273788593777,
+      "maximum": 0.8209604051327397,
+      "nonpositive_deletions": 0
+    }
+  },
+  "top_frequency_exclusions": [
+    {
+      "removed_types": 0,
+      "removed_tokens": 0,
+      "croatian_minus_czech_prefix_lift": 1.0286822403428655,
+      "croatian_minus_slovak_prefix_lift": 0.7361896163127559
+    },
+    {
+      "removed_types": 1,
+      "removed_tokens": 864,
+      "croatian_minus_czech_prefix_lift": 0.9461494406540467,
+      "croatian_minus_slovak_prefix_lift": 0.6592273788593777
+    },
+    {
+      "removed_types": 5,
+      "removed_tokens": 2800,
+      "croatian_minus_czech_prefix_lift": 0.8490842839372248,
+      "croatian_minus_slovak_prefix_lift": 0.5928653054255437
+    },
+    {
+      "removed_types": 10,
+      "removed_tokens": 4578,
+      "croatian_minus_czech_prefix_lift": 0.6782506694388255,
+      "croatian_minus_slovak_prefix_lift": 0.5945837809274375
+    },
+    {
+      "removed_types": 20,
+      "removed_tokens": 7315,
+      "croatian_minus_czech_prefix_lift": 0.7443189321045014,
+      "croatian_minus_slovak_prefix_lift": 0.7036294110765975
+    },
+    {
+      "removed_types": 50,
+      "removed_tokens": 11940,
+      "croatian_minus_czech_prefix_lift": 0.442972487329659,
+      "croatian_minus_slovak_prefix_lift": 0.5007877430254841
+    }
+  ],
+  "top_50_removed_token_fraction": 0.3151060909954608,
+  "source_id_group_regex": "^(f\\d+)",
+  "group_order": "lexicographic ascending",
+  "group_ids": [
+    "f1",
+    "f10",
+    "f100",
+    "f101",
+    "f102",
+    "f103",
+    "f104",
+    "f105",
+    "f106",
+    "f107",
+    "f108",
+    "f11",
+    "f111",
+    "f112",
+    "f113",
+    "f114",
+    "f115",
+    "f116",
+    "f13",
+    "f14",
+    "f15",
+    "f16",
+    "f17",
+    "f18",
+    "f19",
+    "f2",
+    "f20",
+    "f21",
+    "f22",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28",
+    "f29",
+    "f3",
+    "f30",
+    "f31",
+    "f32",
+    "f33",
+    "f34",
+    "f35",
+    "f36",
+    "f37",
+    "f38",
+    "f39",
+    "f4",
+    "f40",
+    "f41",
+    "f42",
+    "f43",
+    "f44",
+    "f45",
+    "f46",
+    "f47",
+    "f48",
+    "f49",
+    "f5",
+    "f50",
+    "f51",
+    "f52",
+    "f53",
+    "f54",
+    "f55",
+    "f56",
+    "f57",
+    "f58",
+    "f6",
+    "f65",
+    "f66",
+    "f67",
+    "f68",
+    "f69",
+    "f7",
+    "f70",
+    "f71",
+    "f72",
+    "f73",
+    "f75",
+    "f76",
+    "f77",
+    "f78",
+    "f79",
+    "f8",
+    "f80",
+    "f81",
+    "f82",
+    "f83",
+    "f84",
+    "f85",
+    "f86",
+    "f87",
+    "f88",
+    "f89",
+    "f9",
+    "f90",
+    "f93",
+    "f94",
+    "f95",
+    "f96",
+    "f99"
+  ],
+  "group_count": 102,
+  "bootstrap_replicates": 4000,
+  "bootstrap_seed": 2026120304,
+  "prefix_tier_grouped_contrasts": {
+    "slovenian": {
+      "paired_ci95": [
+        0.3999720080695158,
+        0.6833742897925043
+      ],
+      "six_contrast_adjusted_interval": [
+        0.3621449947000646,
+        0.7260504785144468
+      ]
+    },
+    "czech": {
+      "paired_ci95": [
+        0.8971091745688509,
+        1.1716501862357673
+      ],
+      "six_contrast_adjusted_interval": [
+        0.8482536373140316,
+        1.2272881328506695
+      ]
+    },
+    "slovak": {
+      "paired_ci95": [
+        0.6373330422244021,
+        0.8471938768449707
+      ],
+      "six_contrast_adjusted_interval": [
+        0.5987050825404675,
+        0.8805971845439191
+      ]
+    },
+    "polish": {
+      "paired_ci95": [
+        0.5726567338947329,
+        0.8345332009074419
+      ],
+      "six_contrast_adjusted_interval": [
+        0.5279543373955644,
+        0.88243712771033
+      ]
+    },
+    "italian": {
+      "paired_ci95": [
+        0.02431169751003533,
+        0.26316936767758625
+      ],
+      "six_contrast_adjusted_interval": [
+        -0.015872448570644133,
+        0.298022933778557
+      ]
+    },
+    "latin": {
+      "paired_ci95": [
+        -0.3526716912930507,
+        -0.007917322688082054
+      ],
+      "six_contrast_adjusted_interval": [
+        -0.4139523432595847,
+        0.04103130773647258
+      ]
+    }
+  },
+  "limitations": [
+    "Numbered source prefixes are computational groups, not newly adjudicated physical leaves.",
+    "Fixed inherited key, dictionaries, transcription and null draws remain unchanged.",
+    "Grouping asks a different sampling question from the primary weighted word-type bootstrap.",
+    "Exclusion checks report point estimates, not new significance tests.",
+    "Historical-language identity, scribal dependence and geographical provenance remain unresolved."
+  ]
+}

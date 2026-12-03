@@ -14,6 +14,10 @@ The computation used repository commit `44730e61a7649a237a8d38b7108869508d899eed
 - [verification_receipt.json](verification_receipt.json): independent agent reconstruction and targeted implementation checks; accepted within the stated conditional scope.
 - [MANIFEST.sha256](MANIFEST.sha256): hashes of this published package.
 
+## Later audit supplement
+
+[AUDIT_FOLLOWUP.md](AUDIT_FOLLOWUP.md), [audit_sensitivities.py](audit_sensitivities.py) and [audit_sensitivities.json](audit_sensitivities.json) record separately labelled retrospective controls and publication checks. They do not change the original protocol, data or primary results.
+
 ## Reproduce
 
 Use two directories: a checkout containing this published package, and a separate clean source checkout at the pinned commit. The run was performed with Python 3.12.16 and NumPy 2.3.5.
