@@ -26,7 +26,7 @@ A separate protocol fixed the comparison before execution. Repository revision:
 
 `44730e61a7649a237a8d38b7108869508d899eed`
 
-The comparison used a clean checkout and a standalone driver outside the repository. The checkout was clean before and after computation. No repository writes or permission changes were attempted in this turn.
+The comparison used a clean checkout and a standalone driver outside the repository. The checkout was clean before and after computation. No repository writes or permission changes were attempted during the original diagnostic run. Publication was separately authorized afterwards.
 
 The source adapter selects one preferred transcription per exact LSI record. This yields **37,892 tokens, 8,079 distinct word types, 5,221 selected records and 226 source identifiers**. These are transcription/source counts, not independently adjudicated physical manuscript tokens or leaves.
 
@@ -76,7 +76,7 @@ Croatian has the largest point estimate among the five supplied modern Slavic wo
 
 The Czech and Slovak contrasts remain positive under both displayed interval choices. The Slovak adjusted lower endpoint is small and should not be advertised as a robust historical exclusion. Slovenian, Polish, Italian and Latin are not separated from Croatian by the primary word-type adjusted intervals. Overlap of separate language intervals is not the test; the paired difference intervals above are the relevant comparison.
 
-The retained original research package contains the complete exact-entry tier, source-identifier sensitivity, null Monte Carlo diagnostics, per-source totals and resampling arrays. The reproduction below regenerates the principal numerical comparisons. The exact-entry tier also favours Croatian over Czech and Slovak under the stated conditional resampling, but does not establish a Croatian advantage over all controls.
+The [public reproducibility package](../language_comparison_2026_12_03/README.md) contains the complete exact-entry tier, source-identifier sensitivity, null Monte Carlo diagnostics, per-source totals and resampling arrays. The reproduction below regenerates the principal numerical comparisons. The exact-entry tier also favours Croatian over Czech and Slovak under the stated conditional resampling, but does not establish a Croatian advantage over all controls.
 
 ### Scope of the positive result
 
@@ -118,7 +118,7 @@ There is no need to find a decisive Czech attribution before admitting uncertain
 
 ## 6. Reproduction and review
 
-The original separate run's package was checked against its eight-entry SHA-256 manifest. A separate computational reviewer reported 1,472 passing checks, zero failures, and maximum numerical discrepancy 7.105427357601002e-15. The reviewer checked source/dictionary identity, 129 real types, 12 candidate strings by brute-force dictionary scan, 1,536 null draws on 24 types, and 12 bootstrap draws per scheme. This is independent computational review, not external scholarly acceptance. During consolidation, the retained numeric arrays independently reproduced all 14 language/tier point estimates and all stored ordinary and adjusted interval families; the 226 source count rows sum exactly to the 37,892-token weights. No new historical-language test is represented as completed by the scheduled scientific-validation stage. The package's private access diagnostics and binary intermediate arrays are not published here. The reproduction below regenerates the diagnostic from the pinned public inputs rather than requiring those private artifacts.
+The original separate run's package was checked against its eight-entry SHA-256 manifest. A separate computational reviewer reported 1,472 passing checks, zero failures, and maximum numerical discrepancy 7.105427357601002e-15. The reviewer checked source/dictionary identity, 129 real types, 12 candidate strings by brute-force dictionary scan, 1,536 null draws on 24 types, and 12 bootstrap draws per scheme. This is independent computational review, not external scholarly acceptance. During consolidation, the retained numeric arrays independently reproduced all 14 language/tier point estimates and all stored ordinary and adjusted interval families; the 226 source count rows sum exactly to the 37,892-token weights. No new historical-language test is represented as completed by the scheduled scientific-validation stage. The [original protocol, driver, complete numerical arrays and independent verification receipt](../language_comparison_2026_12_03/README.md) are now published together with their checksums. Private access diagnostics remain outside the public scientific package. The compact reproduction below is retained as an additional way to regenerate the diagnostic from the pinned public inputs.
 
 Original driver SHA-256: `03edf9de240eab01093407aef98c0691dba1cbecc1a17ec4e892d47ebdedf9fd`; original protocol SHA-256: `ccc90c8425fa254f3b825b1f0ff9f795622e9a42921fa1ffb6e9b0cadf4389c8`; original numerical evidence SHA-256: `cb751fc2dd9c4409148062f449ba064a1ba8eb0ca2ea9fba2c5e5b72dc2c858a`. The following compact reproduction is derived from the original driver, not byte-identical to it. Run it with Python 3.12 and NumPy 2.3.5 in a separate clean checkout pinned to the source commit; it does not change the canonical decoder or source data. The source adapter, candidate generator and dictionary matcher are reused exactly. The original source-specific and type-specific bootstrap samples are regenerated from the recorded seeds.
 
@@ -207,4 +207,5 @@ The 64 shuffles are per type, not per token or independent historical sample. Bo
 
 ## 7. Outstanding dependencies
 
-Period-matched historical Czech, Croatian and Church Slavonic recensions; Serbian and Bulgarian historical controls; adjudicated image-native grapheme readings; a fixed grammatical and semantic evaluation on genuinely unseen material; separately controlled geographical and institutional evidence. No geographic probability is assigned. The latest discovery of Mellon MS 9 and related Bohemian material remains a separate pending scientific-validation handoff and is not admitted by this report.
+Period-matched historical Czech, Croatian and Church Slavonic recensions; Serbian and Bulgarian historical controls; adjudicated image-native grapheme readings; a fixed grammatical and semantic evaluation on genuinely unseen material; separately controlled geographical and institutional evidence. No geographic probability is assigned. Mellon MS 9 and related Bohemian comparanda now have a [separate scoped validation](../ragusan_context/BOHEMIAN_COMPARANDA_VALIDATION_2026-12-03.md), including unresolved catalogue conflicts. That validation adds historical controls, not a new language or provenance admission.
+

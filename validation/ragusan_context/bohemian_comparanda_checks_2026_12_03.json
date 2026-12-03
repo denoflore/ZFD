@@ -1,0 +1,110 @@
+{
+  "original_leaves_numbered": 264,
+  "original_surfaces_numbered": 528,
+  "distinct_addresses": 265,
+  "missing_numbered_leaves": [
+    13,
+    24,
+    25
+  ],
+  "surviving_numbered_surfaces": 522,
+  "survivors_per_address": {
+    "0": 2,
+    "1": 4,
+    "2": 259
+  },
+  "empty_addresses": [
+    1,
+    13
+  ],
+  "single_surface_addresses": {
+    "2": [
+      [
+        14,
+        "r"
+      ]
+    ],
+    "12": [
+      [
+        23,
+        "v"
+      ]
+    ],
+    "14": [
+      [
+        26,
+        "r"
+      ]
+    ],
+    "265": [
+      [
+        276,
+        "v"
+      ]
+    ]
+  },
+  "address_69_surfaces": [
+    [
+      80,
+      "v"
+    ],
+    [
+      81,
+      "r"
+    ]
+  ],
+  "address_76_surfaces": [
+    [
+      87,
+      "v"
+    ],
+    [
+      88,
+      "r"
+    ]
+  ],
+  "selected_lexical_pairs": [
+    {
+      "a": "doli\u010diti",
+      "b": "dolu\u010diti",
+      "folded": [
+        "doliciti",
+        "doluciti"
+      ],
+      "distance": 1,
+      "similarity": 0.875
+    },
+    {
+      "a": "P\u0159\u00edslov\u00ed",
+      "b": "proslav\u00ea",
+      "folded": [
+        "prislovi",
+        "proslave"
+      ],
+      "distance": 3,
+      "similarity": 0.625
+    },
+    {
+      "a": "podstata",
+      "b": "postata",
+      "folded": [
+        "podstata",
+        "postata"
+      ],
+      "distance": 1,
+      "similarity": 0.875
+    },
+    {
+      "a": "podstata",
+      "b": "postava",
+      "folded": [
+        "podstata",
+        "postava"
+      ],
+      "distance": 2,
+      "similarity": 0.75
+    }
+  ],
+  "slava_skeleton": "slv",
+  "slovo_skeleton": "slv"
+}
