@@ -366,3 +366,72 @@ for q in (d, d[d['Dating Proxy'].str.lower().eq('sample')]):
 ```
 
 R3-01 and R3-02 remain open as scientific limitations. The reported metadata and reference-only perturbations are independently reproduced; a joint target/reference sensitivity response from discovery awaits separate validation and subsequent audit. Obtain direct dated, species-, age-, tissue- and preparation-matched calfskin comparisons and trace independent animal identities. Do not rank regions or infer writing location. R1-01, unresolved PAL controls, A60/A61/A67 and the older publication backlog remain open. No canonical rule, code or dataset change.
+
+
+## 9. Allowing uncertainty on both sides weakens the isotope matches; removing two ambiguous cattle records changes none
+
+3 December 2026. Base revision `43de8e5cbaeac815c2b2eccac48ab245b4edd6af`. Scoped results of completed ZFD-DISC-20261203-1800ET (18:06:39 Eastern), ZFD-VAL-20261203-1810ET (18:17:43 Eastern) and ZFD-AUDIT-20261203-1745ET (17:53:27 Eastern). The preceding audit accepted section 8 and independently reproduced the joint numerical envelope; subsequent Validation and this consolidation independently replayed the additional specimen-identity sensitivity. Complete report and reproducibility archive checks passed. This does not close the underlying provenance limitations.
+
+### The reference populations still cannot identify where the parchment originated
+
+Use the identical CIMA workbook and cohort in sections 7–8, four solvent-treated MS 408 values in section 5 and hypothetical offsets b=0, 0.58, 1 per mille. Hold the recorded reference uncertainties as independent rectangular bounds; allow each target measurement to vary independently by 0.1 per mille, the reported precision. This is bounded numerical sensitivity, not a joint confidence region. For target extrema L=-23.3+b and H=-22.4+b, a possible match requires distinct reference rows whose lower/upper bounds can cover L+0.1 and H-0.1 respectively. A match throughout the envelope requires the minimum reference upper bound <= L-0.1 and maximum reference lower bound >= H+0.1. Missing uncertainties are not imputed.
+
+| Offset (‰) | Nominal matches among 74 sites | Possible, reference only | Throughout, reference only | Possible, joint | Throughout, joint |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 4 | 7 | 3 | 7 | 2 |
+| 0.58 | 4 | 7 | 3 | 7 | 2 |
+| 1 | 5 | 8 | 2 | 9 | 1 |
+
+Only 9 sample-proxy records with uncertainties at 8 sites are available; the earlier independent joint control returns zero matches at all three offsets. This does not exclude any region. The target precision and reference uncertainty fields are not assumed to share a statistical interpretation.
+
+### One excavation catalogue number is not an animal identity
+
+[MacKinnon, Passalacqua and Bartelink (2019), Table 2](https://doi.org/10.1007/s12520-019-00819-2), [author PDF p.10](https://www.nvpfa.com/_files/ugd/c99916_7742b872a1b448fa958c2e2050ec2108.pdf#page=10), identifies cattle samples AF002 and AF005 with the same excavation catalogue label, also used for pig AF003. Original table text checked; rendered PDF unavailable. CIMA IDs 2601/2606 carry that shared label in Individual ID and separate Sample IDs, unadjusted carbon -21.9/-22.2‰ (both reported uncertainty 0.2‰). Neither independent animals nor a duplicate animal is established by this metadata. Removing each row and both together leaves all nominal counts for the 95-site full cohort (4/5/7) and all joint counts in the table above unchanged. Both excluded leaves 432 records at 95 sites, 350 uncertainty-present records at 74 sites. Do not alter the source dataset. Exact specimen inventories and independently dated, species-, age-, tissue- and preparation-matched controls remain needed.
+
+Reproduction from the section 7 selected dataframe `a`, with its column names and grouping unchanged (Python 3, pandas, standard library):
+
+```python
+from itertools import permutations
+u = "IRMS δ13C Collagen unc"
+keys = [country, site]
+for drop in ([], [2601], [2606], [2601,2606]):
+    r = a[~a["CIMA Entry ID"].isin(drop)]
+    d = r[r[u].notna() & r[u].ge(0)]
+    for b in (0,.58,1):
+        L,H,eps = -23.3+b,-22.4+b,1e-9
+        n,p,g = 0,0,0
+        for _,t in d.groupby(keys):
+            v,e = t[c].tolist(),t[u].tolist()
+            lo = [i-j for i,j in zip(v,e)]
+            hi = [i+j for i,j in zip(v,e)]
+            n += min(v)<=L+eps and max(v)>=H-eps
+            p += any(lo[i]<=L+.1+eps and hi[j]>=H-.1-eps
+                     for i,j in permutations(range(len(v)),2))
+            g += min(hi)<=L-.1+eps and max(lo)>=H+.1-eps
+        print(drop,len(d),d.groupby(keys).ngroups,b,n,p,g)
+```
+
+R3-01/R3-02 numerical joint response and deletion sensitivity independently reproduced; latest deletion response awaits downstream audit. The prior published reference-only controls were accepted. No geographical likelihood, refined date, or canonical change.
+
+## 10. The experimental recognizer preserves all nine marks, but finite-resolution features can still erase their differences
+
+3 December 2026. Independent Audit ZFD-AUDIT-20261203-1745ET verified the original R1-01 failure and the separate v0.2 context prototype with its unchanged trained checkpoint. Scientific Validation ZFD-VAL-20261203-1810ET and consolidation replayed the actual source fixture and checkpoint. This is an isolated research prototype, not a canonical decoder change or a historical decipherment. The archived synthetic fixture ZIP SHA-256 is `6023a3276fbe5386164dce5c5f10721ab4d3f40819bcf44a9b0eef6ca01a1619`; prototype archive SHA-256 `0fd17c676f3cdd7978ff4d773c0496845fea65b752cd6a0a5c92281fca16fa4f`; trained checkpoint SHA-256 `f9948d1851a07e38c1e38fc7ce4dc37827c07f5e746363c6234523389c45b060`. These archives are not distributed in this documentation update. Full executable replay and original witnesses retained in the research records; hashes identify inputs, not a public download.
+
+The legacy isolated base representation made all nine marked bodies indistinguishable from the unmarked body. With supplied body and context boxes, the context prototype retains the source pixels and all nine combined vectors differ from the unmarked control. This scoped synthetic repair was independently accepted. Two horizontal marks (18 x 8 and 18 x 10 native pixels) nevertheless give identical normalized context inputs and mark features; their combined embedding aliases. A vertical pair (1 x 12 and 2 x 12) also has identical body, context and mark feature inputs; in consolidation's batched replay exact combined equality for that pair was not printed, but a separate two-item run gave zero maximum combined difference. This is a preprocessing information loss, not evidence of two historical grapheme classes. Do not infer distinctions from floating-point implementation noise or retrain an encoder to recover information its inputs lack.
+
+Validation's bounded stress fixture used the original unmarked 42 x 86 context, body box (10,40,22,36), widths 6/12/18, heights 1–12, integer horizontal phases 0/1/2, and mark pixels at rows 32-height:32 and columns 12+phase:12+phase+width. Consolidation executed the same source on CPU PyTorch 2.10.0 and OpenCV 4.13.0: 108 distinct raw contexts, 63 distinct joint normalized-image/mark-vector inputs and 54 exact colliding pairs out of 5,778. Adding an un-normalized per-cell fractional ink density separated all 54 previously aliased pairs. It is a candidate extra measurement, not universal injectivity, a trained model improvement, or integrated recognition functionality. Within-cell arrangements can still collapse. The exact procedure uses the prototype-selected binary mark mask `a`, with its existing extraction unchanged:
+
+```python
+import numpy as np
+def fractional_density(a):
+    h,w = a.shape
+    yy,xx = np.indices(a.shape)
+    bins = (yy*32//h)*32 + xx*32//w
+    cap = np.bincount(bins.ravel(), minlength=1024)
+    ink = np.bincount(bins[a], minlength=1024)
+    return np.divide(ink,cap,out=np.zeros(1024),where=cap>0)
+```
+
+For 36 archived MS 408 crops (12 each of f1r, f1v, f2r; Yale IIIF image IDs [1006076](https://collections.library.yale.edu/iiif/2/1006076/full/2000,/0/default.jpg), [1006077](https://collections.library.yale.edu/iiif/2/1006077/full/2000,/0/default.jpg), [1006078](https://collections.library.yale.edu/iiif/2/1006078/full/2000,/0/default.jpg)), actual source and crop hashes matched. Shifting the supplied body anchor by one pixel changed selected mark masks in 29/36; median Jaccard similarity 0.9743, minimum 0.8308. The 2,216 candidate components include 1,340 at most two pixels; these are unlabelled proposals, not known marks or measured false positives. No exact combined aliases among these 630 real-crop pairs does not establish accurate historical recognition. No automatic localization or functional annotation was evaluated. Preserve original raw witnesses, compare known diplomatic forms and independently adjudicated mark attachments on disjoint historical pages/manuscripts, measure abstention and meaningful class separation. R1-01 synthetic scope accepted; historical attachment/function open. R4-01 density and localization-sensitivity responses are ready for independent audit, not closed. No prototype checkpoint, mapping, canonical rules or dataset modified.
+
+The Florentine comparator's treatment label was corrected by the latest Validation; its earlier internal description as acetone+ABA is not admitted here. It awaits the specific audit recheck. Native historical Latin adapter results and the retrospective agreement gate are retained separately for review, not asserted as Glagolitic or Voynich accuracy. Earlier source-package gaps, A70 source classification, A60/A61/A67, PAL historical specimen/recognition tests, original MS 408 species assay and matched material/ink comparisons remain outstanding.
