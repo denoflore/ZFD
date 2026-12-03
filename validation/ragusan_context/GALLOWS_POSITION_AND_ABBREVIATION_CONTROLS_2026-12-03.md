@@ -92,3 +92,90 @@ For comparison, Frühmann et al., [Three Complementary Non-invasive Methods Appl
 - Material: acquire original calibrated spectra and cross-method comparability; no regional chemical classifier is admitted.
 
 This is a scoped synthesis of the accessible portions of the two completed upstream reports. Their full custody tails remain unavailable after source-conversation retrieval; only the independently rechecked items above are published, not an assertion that the complete reports were recovered or consumed. Prior publication-backlog obligations remain open. No core rule, claim status, dataset, model or compiler has been changed. Independent downstream audit remains pending.
+
+
+## 5. Addendum: A70 and A71 response, and direct parchment measurements
+
+3 December 2026. Base revision `2a7f29e84a76969e0ef2d6bf25460512f9b9c74a`. Scoped evidence from ZFD-VAL-20261203-1410ET, completed 14:18:12 Eastern, following ZFD-DISC-20261203-1400ET-MAT (completed 14:09:51 Eastern). The validation package, including executable methods, was read in full; the latest discovery package is still partially accessible. The original published sources for the items below were independently inspected. This addendum supersedes the earlier custody statement for the two older reports: their readable continuations have now been recovered. No claim of raw original byte-identical export, independent downstream audit acceptance, or complete consumption of the newer discovery is made.
+
+### A70: distinguish paragraph initial letters from all gallows in the opening word
+
+Stafford (2022), [original PDF pp. 2, 4–5, Figures 1, 4, 7–9 and section 3.3](https://ceur-ws.org/Vol-3313/paper13.pdf), distinguishes first-character counts from within-word position in opening words. Rendered figures checked directly. The Figure 4 start bins must not be interpreted as counts of initial letters alone.
+
+| EVA | Fig. 1 initials | Fig. 7/8 opening-word total | Initial | Middle | Final (by subtraction) | Initial residual vs Fig. 1 | Compatible Fig. 4 tables |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| p | 237 | 264 | 254 | 10 | 0 | +17 | 1/7 |
+| f | 23 | 29 | 23 | 5 | 1 | 0 | 1/1 |
+| k | 41 | 104 | 42 | 62 | 0 | +1 | 10/1316 |
+| t | 118 | 139 | 120 | 18 | 1 | +2 | 7/344 |
+
+With the same ±0.1 percentage-point tolerance, each glyph has at least one feasible Figure 4 table whose sum of page-start and paragraph-start counts matches its opening-word total and whose top-row bin matches the corresponding Figure 7/8 total. This is a compatibility check, not recovery of the original sample. For k, 62 of 104 observations in opening words are medial. Figure 9's scribe-specific totals still differ from pooled Figures 7–8: p 249/239 (all/initial), k 98/41, t 138/119. Residuals remain, especially for p. The individual observation IDs, exact transcription version, folio selection and bin/exclusion definitions are required to reconcile all tables. Do not combine their marginal statistics as if they were a single matched sample. The separately computed positional effects in section 1 remain descriptive.
+
+Comparing opening words with later top-row words, using initial versus all noninitial positions (including word-final observations retained in the denominators), yields descriptive odds ratios p 189.992, f 18.688, k 6.201, t 59.560. These quantify a published positional observation, not a new corpus survey or causal mechanism. A held-out test must retain page, paragraph, line, word and within-word coordinates, and use independently adjudicated readings and layout-only controls. No unseen-folio validation was performed.
+
+### A71: a historical ambiguity control, not a new decoder rule
+
+MacRobert, [Slovo 56–57, pp. 319–320](https://hrcak.srce.hr/en/file/35190), documents multiple spellings of kako (k′, kk, kko, full form) in the 1463 Fraščićev Psalter. The editorial form d′ can denote dobro or, in a rare non-alphabetic suspension, dan′ (Ps. 109:5). Both pages visually checked. The distinction between contraction and suspension, marking and hand identity matters. The historical relation may be many-to-many; the examples do not establish such a rule for MS 408.
+
+The validation's synthetic four-token control (two of each d′ reading) permits both answers at every token. It obtains perfect candidate-set coverage but 50% constant top-1 accuracy, mean candidate set size 2 and one false alternative per token. This illustrates an evaluation failure mode, not measured historical recognition accuracy. Freeze the candidate rules and adjudication labels before testing; measure exact top-1 accuracy, coverage, false alternatives, set size, abstention and calibrated probabilities. Compare literal and frequency baselines, context shuffling within hand/genre, and mark masking. Hold out entire witnesses/hands and Voynich bifolia. Keep the original 40-gallows mark-absence observation as a resolution-limited adverse control.
+
+### Direct carbon-isotope measurements: the preparation effect exceeds the cleaned-leaf range
+
+Hodgins, [University of Arizona dating report, 17 February 2009, PDF pp. 1 and 9, Table 2](https://www.voynich.nu/papers/Carbon_GH_2009.pdf), reports independent stable-carbon measurements on CO2 aliquots using dual-inlet mass spectrometry, relative to PeeDee Belemnite. The table reports ±0.1‰ precision. The methods and table were visually checked. The measurements are of treated parchment carbon, not a separately isolated, quality-screened gelatin/collagen preparation.
+
+| Leaf | Lab ID | δ13C (‰) | Fraction modern (fractionation corrected) | Radiocarbon age BP |
+|---|---|---:|---:|---:|
+| 8 | AA84050 | -22.6 | 0.9409 ± 0.0044 | 490 ± 37 |
+| 26 | AA84049 | -23.3 | 0.9380 ± 0.0041 | 514 ± 35 |
+| 47 | AA84048 | -23.0 | 0.9389 ± 0.0041 | 506 ± 35 |
+| 68 | AA84047 | -22.4 | 0.9338 ± 0.0041 | 550 ± 35 |
+| 68, no solvent extraction | AA84047 | -21.4 | 0.9410 ± 0.0041 | 488 ± 35 |
+
+Four solvent-treated samples: mean -22.825‰, sample SD 0.4031‰, range 0.9‰. Leaf 68 portions differ by +1.0‰ without solvent extraction, compared with the cleaned portion. This is a comparison of different portions, not a repeated measurement of the same aliquot. The nominal fraction-modern difference is 1.242 combined SD, or 1.253 for the BP difference, assuming independent uncertainties. These two quantities describe the same radiocarbon observation, not independent confirmations. The stable-carbon shift cautions against geographical interpretation without matching preparation and tissues; it does not identify a contaminant, assign animal origin or alter the dating calibration.
+
+The validation compared this preparation with Doherty et al. ([2021, DOI 10.1080/20548923.2020.1868132](https://doi.org/10.1080/20548923.2020.1868132)), and proposed conditional two-endmember mixing sensitivity. The full external comparison article could not be retrieved in this consolidation pass, so its specific quantitative comparisons are deferred here. The directly checked Arizona data already establish the preparation sensitivity. No new assay, geographical likelihood, species assignment, narrower date interval, or calibrated contamination estimate is admitted. Obtain matched time-, species-, tissue- and preparation-specific controls, raw reference data, and validated carbon mass balance before regional classification. Separate animal origin from writing location.
+
+### Reproducible checks for this addendum
+
+Python 3, standard library; inputs transcribed from the original figures and table above. Consolidation independently reran the validation code, reproducing all outputs, including the following reduced checks.
+
+```python
+from itertools import product
+from statistics import mean, stdev
+from math import sqrt
+
+rows = {'p': (1089,[49,194,584,173]),
+        'f': (275,[29,76,684,211]),
+        'k': (7125,[3,11,157,828]),
+        't': (4052,[5,29,203,763])}
+# (opening-word total, initial), (later top-row total, initial)
+fig78 = {'p': ((264,254),(636,75)),
+         'f': ((29,23),(188,32)),
+         'k': ((104,42),(1117,110)),
+         't': ((139,120),(824,79))}
+fig1 = {'p':237,'f':23,'k':41,'t':118}
+fig9 = {'p':((42,37),(63,62),(144,140)),
+        'k':((20,13),(21,7),(57,21)),
+        't':((33,29),(32,27),(73,63))}
+for g,(n,pct) in rows.items():
+    ranges = [[i for i in range(n+1) if abs(1000*i-v*n)<=n]
+              for v in pct]
+    tables = [z for z in product(*ranges) if sum(z)==n]
+    (a,i),(b,j) = fig78[g]
+    match = [z for z in tables if z[0]+z[1]==a and z[2]==b]
+    print(g,len(match),len(tables),i-fig1[g],
+          round((i/(a-i))/(j/(b-j)),3))
+    if g in fig9:
+        print('Fig9',tuple(map(sum,zip(*fig9[g]))))
+x = [-22.6,-23.3,-23.0,-22.4]
+print(mean(x),stdev(x),max(x)-min(x),-21.4-(-22.4))
+print((.9410-.9338)/sqrt(2*.0041**2),62/sqrt(2*35**2))
+truth = ['dobro','dan','dobro','dan']
+candidates = {'dobro','dan'}
+print(sum(t in candidates for t in truth)/len(truth),
+      sum(t=='dobro' for t in truth)/len(truth),
+      len(candidates),
+      sum(len(candidates-{t}) for t in truth)/len(truth))
+```
+
+A70 and A71 responses are ready for independent audit; neither issue is declared closed. A60/A61/A67, PAL-08 through PAL-12, the three older publication packages, full newer discovery source recovery, and material reference acquisition remain open. A72's previously qualified historical/material findings are retained. No mapping, dataset, core claim, code or permission has been changed.
