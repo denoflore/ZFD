@@ -233,3 +233,69 @@ assert (min(N),max(N)) == (-.9,2.9)
 ```
 
 Independent audit accepted the earlier publication, scoped historical ambiguity control (A71), and access to Ferenčak Figure 171 (PAL-08). Individual specimen tracing, geometric matching and historical recognition remain unverified. Its R1-01 finding on nine synthetic fixtures establishes loss of mark context at the isolated-base input; a proposed attachment-aware remedy requires independent validation and held-out historical controls. No recognition code or mapping is modified. A60 cap sensitivity and A61/A67 source reconciliation, the three older publication packages, and material-reference acquisition remain open. A70 and R1-02 responses are ready for audit; neither residual issue is declared closed.
+
+
+## 7. Addendum: sample-size and chronology sensitivity of cattle references; R2-02 source qualification
+
+3 December 2026. Base revision `0115f8b72c8a555e24977ceeb9fe74c4ecebfe20`. Scoped synthesis of completed ZFD-DISC-20261203-1600ET, ZFD-VAL-20261203-1610ET and ZFD-AUDIT-20261203-1609ET. The earlier A70 subset counterexample and R1-02 signed-difference response were independently accepted; the underlying source inconsistencies remain unresolved. The latest discovery and validation reports are accessible in full; the two older discovery execution archives remain partial. No decipherment, physical assay or geographical attribution is admitted.
+
+### R2-01: finite observed range is sensitive to reference coverage
+
+Inputs: Hodgins (2009), [Arizona report](https://www.voynich.nu/papers/Carbon_GH_2009.pdf), PDF p.9 Table 2, four solvent-treated parchment δ13C values -22.6, -23.3, -23.0, -22.4‰ (fresh rendered table checked); [CIMA database](https://doi.org/10.48493/s9nf-1q80), [Cocozza et al. 2022](https://doi.org/10.1038/s41597-022-01462-8), Animal Data workbook dated 30 June 2025 ([exact workbook](https://pandoradata.earth/dataset/cbbc35e0-af60-4224-beea-181be10f7f71/resource/2a421382-9ec8-4e56-be46-c1c1e899fafd/download/cima-animals-30.06.2025.xlsx), SHA-256 c9d602ee5aea8142334d3b0af3ffee2ab8dd1eaebb7e3ca560b8a718a95cff54). Reused archived workbook; no fresh acquisition claimed. Validation code independently replayed in consolidation, with exact stdout match. Select unflagged cattle records, bone collagen component, negative IRMS carbon, atomic C:N 2.9–3.6, one sample per collagen record and nonzero contextual interval overlap with 1300–1500. Group by modern country and stripped site name. Rows are records, not guaranteed distinct animals or random samples. Of 434 records at 95 sites, 413 have unknown age, 9 juvenile, 5 neonatal, 7 adult; 31 sites have only one observation.
+
+For a hypothetical common bone-minus-parchment offset b, the four shifted measurements have extrema L=-23.3+b and H=-22.4+b. A site with extrema m,M covers them iff m≤L and M≥H. The common offset interval is [m+23.3,M+22.4]. The offsets below are sensitivity scenarios, not cattle-specific calibrations. At each site of n≥2 records, l values at or below L and h at or above H give exactly l*h successful unordered pairs out of n(n−1)/2 (L<H). Summing these finite pair proportions across 64 eligible sites gives the expected number of matches if drawing one uniformly selected pair per eligible site. This is a descriptive rarefaction control, not a population probability. Stability to removing any one record requires at least two low and two high records.
+
+| Offset ‰ | Nominal matches / 95 | Expected pair matches / 64 eligible | Stable after any single-record deletion | Inward / outward target range by 0.1‰ | Dates wholly in 1300–1500 / 15 | Overlap 1400–1450 / 78 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 4 | 0.637879 | 1 | 7 / 3 | 0 | 4 |
+| 0.58 | 5 | 0.576135 | 4 | 7 / 4 | 1 | 3 |
+| 1 | 7 | 1.967749 | 2 | 9 / 5 | 1 | 6 |
+
+The precision test perturbs target extrema only; it does not assign reference uncertainties or confidence intervals. Date bounds are contextual screening metadata, not individual radiocarbon ages. At b=0.58, Dudley Castle's 105 records give 110/5460 successful pairs (2.0147%), despite the full range passing. Two-record sites have only one pair and cannot survive loss of an endpoint. Larger observed samples have more opportunity to span both tails. Do not rank countries by these counts, pair proportions or expected counts.
+
+### Source qualification: Dalmatian and southern Italian comparators
+
+Dreshaj (2017), [Bribirska Glavica thesis, PDF p.70, section 6.1](https://dspace.uevora.pt/rdpc/bitstream/10174/24484/1/Mestrado-Arkeologia_e_Ambiente_Erasmus_Mundus_ARCHMAT-Merita_Dreshaj-Study_of_Paleodiet_from_the_context...%20.pdf#page=70), discusses unreliable mixed burial stratigraphy. Correct the use of its contextual date labels: CIMA IDs 758/759 (BRA05/BRA09) have carbon values -19.1/-19.4‰; their observed span of 0.3‰ cannot contain the 0.9‰ parchment span under a common additive shift. The original source's faunal chronology warning was independently checked in indexed institutional text, not a rendered PDF. These two records cannot exclude Dalmatia; individual animal dates, ages, natal origin and representative local distributions are unestablished. The raw compilation date labels are not altered.
+
+Cocozza et al. (2023), [Capitanata study](https://doi.org/10.1038/s41598-023-30706-9), Results/Faunal isotopic results, confirms that the study feeds into CIMA and discusses environmental and husbandry variation. Its published site means mix animal species. Montecorvino CIMA IDs 6163/6164 (-22.49/-20.30‰) allow b in [0.81,2.10]‰; at b=0.58 the lowest target is 0.23‰ outside the observed range. Original S1 specimen spreadsheet not independently acquired; treat these values as compilation rows, not a second independent measurement. Their broad 1000–1500 context and unknown ages prevent a matched fifteenth-century calf comparison. No regional assignment follows from either site.
+
+### R2-02: correct the earlier flock description and preserve the source mean discrepancy
+
+Doherty et al. (2022), [paired skin/bone study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8753148/), sections 2.1, 3.2 and Tables 1–2. The 25 displayed sheep carbon differences in section 6 average -0.804‰, consistent with the results prose (-0.8‰), not the sheep summary cell (-0.7‰). Under conventional rounding of each displayed difference to a tenth, the possible mean interval is [-0.854,-0.754]‰, which does not round to -0.7‰. This bound concerns the displayed difference column, not independently rounded skin and bone measurements or analytical error. Unrounded source data are needed to identify the correct value. The sample-selection counts 14+2+10 sum to 26, whereas the reported sheep total is 25. Flock 3 is a locally raised abattoir cohort of similar age, with additional husbandry unknown; section 6's wording suggesting a confirmed single flock should be read as a cohort designation only. The signed negative differences and their prior audit acceptance stand. Fresh PDF screenshots of the Doherty tables failed; original article text and prior image-verified extraction were checked. No universal cattle correction follows.
+
+### Reproduction
+
+Python 3, pandas/openpyxl and the exact workbook above; column names and screening match the validation replay. The arithmetic is conditional on the compiled records.
+
+```python
+import pandas as pd
+from math import comb
+x = pd.read_excel("cima-animals-30.06.2025.xlsx", sheet_name="Animal Data")
+c, site, country = "IRMS δ13C Collagen", "Site Name", "Modern Country"
+lo, hi = "Min. Year (95%)", "Max. Year (95%)"
+z = x[(x["Common Name"].str.strip().str.lower()=="cattle")
+      & x["Excluded Entry?"].isna()
+      & x["Analysed Component"].str.lower().str.startswith("bone collagen",na=False)
+      & x[c].lt(0) & x["Atomic C:N Ratio"].between(2.9,3.6)
+      & x["Nr. of Samples (Collagen δ13C & δ15N)"].eq(1)].copy()
+z[site] = z[site].str.strip()
+a = z[(z[lo]<1500)&(z[hi]>1300)]
+for cohort in (a, a[(a[lo]>=1300)&(a[hi]<=1500)],
+               z[(z[lo]<1450)&(z[hi]>1400)]):
+    groups = [g[c].to_numpy() for _,g in cohort.groupby([country,site])]
+    print(len(cohort),len(groups))
+    for b in (0,.58,1):
+        L,H,eps = -23.3+b,-22.4+b,1e-8
+        def nmatch(e):
+            return sum(t.min()<=L-e+eps and t.max()>=H+e-eps for t in groups)
+        tails = [(len(t),int(sum(t<=L+eps)),int(sum(t>=H-eps))) for t in groups]
+        print(b,nmatch(0),round(sum(l*h/comb(n,2) for n,l,h in tails if n>=2),6),
+              sum(l>=2 and h>=2 for n,l,h in tails),nmatch(-.1),nmatch(.1))
+from statistics import mean
+C = [-1.1,-1.7,-.8,-1.1,-1.4,-1.2,-1.2,-.8,-.7,-1.,-1.5,0.,-.9,-.1,-.6,-.2,-.4,-.5,-.3,-.4,-.5,-.7,-1.2,-1.4,-.4]
+assert round(mean(C),3)==-.804
+assert round(mean(C)+.05,3)==-.754
+assert 14+2+10==26
+```
+
+R2-01 nominal comparison was independently accepted within scope; the additional controls and R2-02 wording/mean response remain ready for audit. Obtain actual dated calfskin, matched age/tissue/preparation data, independent animal identities and secure stratigraphy. Separate animal supply from manuscript manufacture and writing location. No new date, recognition rule, dataset edit or core claim change. R1-01, PAL-09–12 and specimen tracing, A60/A61/A67, older publication packages and incomplete older discovery execution archives remain outstanding.
