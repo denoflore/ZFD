@@ -570,3 +570,29 @@ for dx, dy in [(0,0),(1,0),(-1,0),(0,1),(0,-1)]:
 Full executable matched.py and context_frame.py, the per-query output generation and actual stdout are preserved with the research reports. The position sweep uses the release's actual context observation/encoding and ranking methods without retraining; archives are not redistributed in this documentation change. Consolidation also reran the v0.3.1 unit suite (60/60 pass); its separate CLI restart replay exceeded the local command limit, so the earlier Validation restart result is not claimed as a fresh consolidation reproduction.
 
 On 36 archived real crops from Yale MS 408 f1r, f1v and f2r (image identifiers in section 10), both methods retrieved the original crop first after a right body shift. The candidate's geometry filter left a median of one eligible support and 34/36 singleton queries, versus a median 36 and zero singleton queries for v0.3.1. These are not comparable recognition success rates; no independent historical mark/function labels exist for this cohort. Preserve both frames and source pixels; jointly test frame perturbations, automatic segmentation, calibrated abstention and meaningful coverage on independently annotated, manuscript-disjoint historical examples and unsupported classes. R1-01 historical function/localization, R4-01/R5-01 generalization and integration remain open; bounded experimental response ready for audit, not closed. No canonical decoder, map, dataset, core scientific claim or deployment change.
+
+
+### Independent numerical recheck: an exact-zero distance threshold rejects identical known inputs inconsistently
+
+3 December 2026, Eastern. A subsequent independent replay of the same two archived implementations, frozen checkpoint, synthetic source and Validation's unmodified matched.py and context_frame.py (CPU PyTorch 2.10.0+cpu, OpenCV 4.13.0, NumPy 2.3.5) reproduced every forced-ranking count, both actual controlled-gate outcomes, the agreement counts and the swapped-diagonal control in section 14. The v0.3.1 unit suite again passed 60/60. However, byte-exact stdout is **not** a portable guarantee: several continuous distances differ slightly, and the shared numerical zero-distance diagnostic accepted 148/170 unshifted known coordinate-candidate queries on this replay, versus 132/170 in the Validation receipt. Its own actual strict controlled gate still accepted all 170 known queries and rejected all 170 withheld positions. All known forced ranks were correct and all nearest-versus-next margins exceeded 1e-12.
+
+| Exact known query's minimum numerical distance | Count in this replay |
+|---|---:|
+| 0 | 148 |
+| 7.450580596923828e-9 | 14 |
+| 1.4901161193847656e-8 | 8 |
+
+All 22 rejections by the shared diagnostic are explained by positive residual distances above its 1e-12 cutoff; this is not a newly measured semantic error. The candidate's legacy cosine term is evaluated from finite-precision normalized vectors. Even for identical known inputs its self-dot need not equal one exactly. The specific cause of the difference between executions is not isolated; do not attribute it to a particular hardware, library or compiler change. Reproduce the diagnostic from the matched.py output arrays (not the historical manuscript labels):
+
+```python
+import numpy as np
+q = np.load("candidate_0_0.npz")
+s = np.arange(0, 340, 2)
+m = q["mins"][s]
+assert q["correct"][s].all()
+assert (q["margin"][s] > 1e-12).all()
+assert np.array_equal(q["accepted"][s], m <= 1e-12)
+print(np.unique(m, return_counts=True))
+```
+
+This independent replay narrows the numerical qualification to the shared diagnostic. Preserve the source-exact witness gate and test robust numerical comparisons separately from calibrated historical acceptance, with a fixed precision policy and negative near-neighbour controls. No ranking algorithm, trained model, historical label or canonical decoder is modified. R5-01 remains response-ready for independent audit, not closed.
