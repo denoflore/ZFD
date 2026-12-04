@@ -435,3 +435,83 @@ def fractional_density(a):
 For 36 archived MS 408 crops (12 each of f1r, f1v, f2r; Yale IIIF image IDs [1006076](https://collections.library.yale.edu/iiif/2/1006076/full/2000,/0/default.jpg), [1006077](https://collections.library.yale.edu/iiif/2/1006077/full/2000,/0/default.jpg), [1006078](https://collections.library.yale.edu/iiif/2/1006078/full/2000,/0/default.jpg)), actual source and crop hashes matched. Shifting the supplied body anchor by one pixel changed selected mark masks in 29/36; median Jaccard similarity 0.9743, minimum 0.8308. The 2,216 candidate components include 1,340 at most two pixels; these are unlabelled proposals, not known marks or measured false positives. No exact combined aliases among these 630 real-crop pairs does not establish accurate historical recognition. No automatic localization or functional annotation was evaluated. Preserve original raw witnesses, compare known diplomatic forms and independently adjudicated mark attachments on disjoint historical pages/manuscripts, measure abstention and meaningful class separation. R1-01 synthetic scope accepted; historical attachment/function open. R4-01 density and localization-sensitivity responses are ready for independent audit, not closed. No prototype checkpoint, mapping, canonical rules or dataset modified.
 
 The Florentine comparator's treatment label was corrected by the latest Validation; its earlier internal description as acetone+ABA is not admitted here. It awaits the specific audit recheck. Native historical Latin adapter results and the retrospective agreement gate are retained separately for review, not asserted as Glagolitic or Voynich accuracy. Earlier source-package gaps, A70 source classification, A60/A61/A67, PAL historical specimen/recognition tests, original MS 408 species assay and matched material/ink comparisons remain outstanding.
+
+
+## 11. Florence's collagen-conversion result is close to f68, but does not isolate a solvent effect
+
+3 December 2026. Base revision `10a0dfa978ccbf1a48f3437a737e64ae2c975d62`. The completed ZFD-AUDIT-20261203-1845ET accepted the source-column correction and the bounded R3 joint/deletion controls in section 9; the underlying identity, chronological and provenance limitations remain open. Donahue, Olin and Harbottle (2002), [Radiocarbon 44, 45–52, Table 2 p.52](https://doi.org/10.1017/S0033822200064651), reports the following 1434 Florentine notarial document measurements. Validation and Audit independently checked the structured original table, including blank cells; fresh original PDF access failed in this consolidation, so the treatment-column identification relies on those checks. The [HTML reproduction](https://www.webexhibits.org/vinland/paper-donahue02.html) confirms the numeric values but flattens empty cells. The Arizona [Hodgins report, 17 February 2009, Tables 1–2, PDF p.9](https://www.voynich.nu/papers/Carbon_GH_2009.pdf) was freshly visually checked.
+
+| Material | Preparation | Radiocarbon years BP |
+|---|---|---:|
+| Florence sample 1, dated 1434 | ABA | 405 ± 25 |
+| Same document | Collagen conversion | 555 ± 52 |
+| MS 408 f68, AA84047 | Solvent extraction followed by ABA | 550 ± 35 |
+| MS 408 f68, AA84047 | No solvent extraction | 488 ± 35 |
+
+The f68 solvent-treated value minus Florence collagen-conversion value is -5 ± 62.68 BP; the two within-document contrasts are 150 and 62 BP, respectively, and their difference is 88 ± 76.02 BP. These are nominal propagated uncertainties assuming independent quoted measurement errors, not a calibrated model of treatment effects. Different preparation protocols, unknown animal death dates, storage/reuse and sample heterogeneity prevent causal inference, a revised calendar range or geographical attribution. The inscription date is not a measured skin-death date. Exact Florentine archival shelfmarks and laboratory details remain acquisition targets.
+
+## 12. Fractional density still aliases 348 position pairs; native mark coordinates separate those specific pairs
+
+The completed 18:45 Eastern independent audit accepted section 10's bounded 54/54 rectangle result and identified R5-01: moving one ink pixel through x=10..29 and y=17..33 in the same 42 x 86 crop (body box 10,40,22,36) produces 340 distinct source images but only 144 distinct keys using normalized context, mark vector and fractional density. Summing n(n-1)/2 over equality classes yields 348 pairs. This is consistent with section 10's explicit non-injectivity qualification.
+
+Completed ZFD-VAL-20261203-1910ET (19:20:32 Eastern) supplied an isolated runnable v0.3 candidate with native relative mark coordinates as an additional ranking view. Consolidation verified the entire supplied archive (SHA-256 `288f860fff22ba34378d290fb9bf4c948a91cadcd01ce691367d1e688931f13b`, 27 manifested files plus manifest and ZIP CRC) and executed its unmodified test_replay.py using the frozen checkpoint identified in section 10, CPU PyTorch 2.10.0+cpu, OpenCV 4.13.0, NumPy 2.3.5. All discrete outcomes match the saved output; the two continuous real-crop distance summaries differ only by less than 1.5e-8.
+
+| Controlled population | Original input unique / colliding pairs | With density | With native positional view |
+|---|---:|---:|---:|
+| Nine marked originals + control | 8 / 2 | 10 / 0 | 10 / 0 |
+| Rectangle sweep | 63 / 54 | 108 / 0 | 108 / 0 |
+| Single-pixel sweep | 144 / 348 | 144 / 348 | 340 / 0 |
+
+For the isolated candidate, distance is 0.5 times Jaccard dissimilarity of selected body-relative pixel sets plus 0.25 times mean absolute density difference plus 0.25 times legacy cosine distance. All 348 formerly density-aliased pairs have positive distance (minimum 0.5). All 458 controlled grayscale crops and selected masks reconstruct exactly and legacy vectors are unchanged in the matched batch. With alternating position indices as support, all 170 exact-known queries rank first and pass the strict exact controlled gate; all 170 withheld positions abstain. Labels are synthetic position identities, not independently determined graphemes.
+
+The adverse result matters: shifting the supplied body anchor right by one pixel on the 170 known-position queries produces 80 wrong forced rankings. Strict and alternative-anchor ensemble gates reject all 170: zero wrong accepted, but zero coverage. On 36 unlabelled historical crops 29 selected masks and all 36 relative coordinate sets change, median candidate distance 0.345448 and maximum 0.426992. Therefore this candidate does not establish automatic attachment, historical reading accuracy or calibrated unseen-class rejection. It is not the canonical decoder or a deployed learner. The executable candidate and exact witnesses are retained in the research archive, not publicly redistributed here. R5-01 bounded response independently replayed by consolidation, pending subsequent independent audit. R1-01 historical and integration obligations remain open. Distinguish this exact-coordinate/Jaccard candidate from any later density-plus-centroid implementation; no transfer of its anchor-error result to another model.
+
+## 13. Only two dated sheets have main-text ink measurements, and neither ink spot is co-located with a dated cut
+
+Completed ZFD-DISC-20261203-1900ET (19:05:11 Eastern) and ZFD-VAL-20261203-1910ET independently joined the physical-sheet register. Consolidation freshly inspected both rendered pages of [McCrone MA47613 Table I, PDF pp.7–8](https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf), Hodgins Table 1/2 and [Layfield and Davis, Singulion Structure and the Voynich Manuscript (2026), Figure 1 p.3 and Table 5 pp.11–12](https://doi.org/10.4000/16k0a) ([author-paper mirror](https://ic.unicamp.br/~stolfi/EXPORT/papers/by-tag/papers/voynich/general/projects/voynich/docs/2026-layfield-davis-2331.pdf)). Independent re-transcription and arithmetic:
+
+| Physical bifolium | McCrone Table I sample numbers | Dated leaf |
+|---|---|---|
+| 1/8 | 19,20 (quire mark and alphabet) | 8 |
+| 26/31 | 1–5,15 | 26 |
+| 42/47 | 6–8 | 47 |
+| 67/68 | none | 68 |
+| 69/70 | 17,18 | none |
+| 78/81 | 9–12 | none |
+| 85/86 | 13,14 | none |
+| 103/116 | 16 | none |
+
+20 sampling entries cover eight surface labels and seven physical sheets. Four dated sheets overlap three chemically sampled sheets; only two overlaps have main-text ink (samples 1 and 6). No McCrone Table I sample exists on either conjoint leaf 67/68. Sample 16 is text with no recorded photo; do not infer exact hand or glyph. One sheet need not be one independent animal. On f26, sample 1 is 10.2 cm from the right edge while dated material was cut along that edge, at 3.5–6.7 and 15.3–19.5 cm from top. On f47, text sample 6 is 8.4 cm from top, while the dated edge cut is 14–18.7 cm from top, at least 5.6 cm vertically apart on the common folio reference. These joins establish coverage, not co-located assays, workshop or chronology. Original spectrum scans and sample photos remain unresolved.
+
+Figure 1 shows the crossing between conjoint f78v/81r; paragraph 7 also reports a crossing on f76v/83r, not independently image-verified here. In a fixed-orientation five-sheet nested gathering, a conjoint interior opening is accessible as facing pages only when that sheet is innermost. Under that explicit assumption, 24/120 permutations expose 78/81; the current nested arrangement does not. If both reported crossings require their sheets to be exposed in one unchanged layout, no single nested packet allows both. Separate stacked sheets, temporarily altered nesting and sequential execution remain alternatives. The following independent enumeration permits ordered packets, each internally nested, without changing sheet orientation. These are counts of compatible layouts, not probabilities or proof of a historical order.
+
+```python
+from itertools import permutations, product
+from collections import Counter
+from math import hypot
+sheets = [(1,8),(26,31),(42,47),(67,68),(69,70),(78,81),(85,86),(103,116)]
+fol = [26]*5+[47]*3+[78]*4+[86]*2+[26,116,70,70,8,1]
+j = {i+1:next(s for s in sheets if f in s) for i,f in enumerate(fol)}
+dated = {s for s in sheets if set(s)&{8,26,47,68}}
+assert (len(j),len(set(j.values())),len(dated),len(dated&set(j.values()))) == (20,7,4,3)
+assert len(dated & {j[i] for i in (1,6)}) == 2
+assert (67,68) not in j.values()
+assert round(14-8.4,1)==5.6
+assert round(hypot(7.3-3.5,10.2-5.5),2)==6.04
+assert round(hypot(35,52),2)==62.68
+assert round(hypot(52,25,35,35),2)==76.02
+a,b=Counter(),Counter()
+# index 1 = 76/83; index 3 = 78/81; final item of packet = innermost
+for p in permutations(range(5)):
+    for cuts in product((0,1),repeat=4):
+        ends={p[i] for i,v in enumerate(cuts) if v}|{p[-1]}
+        k=sum(cuts)+1
+        a[k]+=1
+        b[k]+={1,3}<=ends
+assert [a[k] for k in range(1,6)]==[120,480,720,480,120]
+assert [b[k] for k in range(1,6)]==[0,48,216,288,120]
+assert sum(b.values())==672
+assert sum(p[-1]==3 for p in permutations(range(5)))==24
+```
+
+PROD-01/03: sheet/surface joins and conditional geometric counts reproduced; second crossing, localized glyph/hand assignment, original micrographs and actual manufacturing sequence remain unverified. Use physical bifolium partitions as prospective controls against adjacent-page leakage; do not reorder the canonical transcription on this evidence. No change to code, datasets, character assignments or core claims. The latest audit's numeric R3 and R4 dispositions apply only within their tested scope; new findings await downstream review.
