@@ -709,3 +709,94 @@ for a in combinations(p,4):
 ```
 
 The paired f68 preparation results also reproduce the earlier conditional isotope calculation: cleaned -22.4 per mille and fraction modern .9338 versus unextracted -21.4 and .9410. Under homogeneous-substrate, single-component mixing, a carbon-13-depleted added component cannot explain that direction of change even with ±0.1 per mille endpoint variation. This is not a measurement of the removed substance, and the distinct portions may not be homogeneous. No new calibrated age interval, contamination identity or inscription date is inferred. Preserve the source sentence, request existing original reduction/pretreatment records if legitimately accessible, and retain R3 material/chronology limitations. No fixed rules, model, dataset or canonical claim changes in this addendum.
+
+
+## 18. Neither exclusive calcium phase explains copper within the tested bounds; a total-calcium model remains possible
+
+3 December 2026. Base revision `935c3d5e51c25628a851169877932cf72a97bc14`. Discovery reports ZFD-DISC-20261203-2200ET and -2300ET were independently reproduced in the completed ZFD-VAL-20261203-2310ET report. Consolidation executed both exact embedded programs against the pinned archived numerical transcription (SHA-256 `c293f9f6d02deedaad19366fcc704cde90ba1212fa004b0a15be3d418b046495`); both recorded stdout streams matched. This supersedes the pending-validation statement in section 16 for the bounded calculations only; independent downstream audit and physical attribution remain open (R6-02/PROD-02).
+
+[McCrone MA47613, Table I, PDF pp. 7–8](https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf#page=7), freshly inspected as two rendered pages, identifies sulphate and carbonate in specimens 6 and 13 and sulphate in specimen 9. It does not quantify phases at individual EDS spots. Sample 16 has no recorded photograph. The detailed source scans remain unavailable to this pass; the numbers are archived transcriptions, not new assays or newly verified raw spectra. Boyatzis, Velivasaki and Malea (2016), [Heritage Science 4:13](https://doi.org/10.1186/s40494-016-0083-4), experimentally observed calcium sulphate formation/migration on goat parchment during accelerated ageing (80 C/80% RH); their [erratum](https://doi.org/10.1186/s40494-016-0107-0) corrects sulphate vibration labels. This is an independently published possible mechanism, not evidence for a specific Voynich age or source.
+
+Use the same six core spectra and four physical specimens as section 16; 16A is external. In addition to the Fe, Ca and Cu values/errors in section 16, the archived S values/errors (wt%) are 1B .58/.05, 6B 4.75/.12, 6C 4.58/.11, 9B 4.79/.13, 9C 1.62/.09, 13B 1.80/.07, 16A 3.11/.10. Define `a=32.06/40.078`, `g` as calcium mass percentage assigned to calcium sulphate, and a shared nonnegative residual sulphur/iron coefficient `q`. Under the restricted model `S=q*Fe+a*g`, `0<=g<=Ca`, each row gives an interval of compatible q from rectangular component bounds. Their intersection is empty at central values [0.341923,0.173653], narrow at z=1 [0.195164,0.196262], and wider at z=2 [0.062466,0.220779]. Minimum multiplier 0.993265727; a model with S proportional to Fe alone remains infeasible at 10. Normalized numerical witnesses with an anhydrous-sulphate oxygen budget were found at 1 and 2. Adding hypothetical K2SO4 as another possible sulphur carrier can accommodate the central values; that phase is not identified at 6C.
+
+At the largest compatible q, the smallest required sulphate-associated Ca at 6C divided by the largest allowed Ca is 0.999580574 at z=1 and 0.937875350 at z=2. Thus a measured non-sulphate Ca fraction exceeding about 6.2125% at the same spot, with compatible uncertainty, would contradict this restricted z=2 model. This is a necessary conditional bound, not an observed phase proportion.
+
+For joint Cu and S, assume `Cu=p*Fe+bg*g+bn*(Ca-g)` with nonnegative loadings. Elimination gives `Cu=A*Fe+B*Ca+T*S`, where `B=bn`, `T=(bg-bn)/a`, `A=p-q*T`. Relax phase capacity, normalization, and nonnegative p while retaining B>=0 and B+aT>=0. At fixed z, split signs of A and T; each sign branch is a linear feasibility problem using the interval extrema. An infeasible outer relaxation excludes the corresponding restricted model.
+
+| Copper loading proxy | Minimum relaxed multiplier | Relaxation feasible at z=2 |
+|---|---:|---|
+| Sulphate-associated Ca only | 2.407629306 | No |
+| Remaining Ca only | 2.100533506 | No |
+| Total Ca (equal phase loadings) | 1.925279910 | Yes |
+| Both phase loadings free | 1.485890440 | Yes |
+
+These minima are numerical lower bounds on the more constrained joint fit, not confidence levels. A normalized joint witness with the reported elemental sum constrained to 100, nonnegative g, g<=Ca and the minimum oxygen requirement exists at z=2 for all six core spectra and external 16A at q=.063, p=.0856233390766, bg=bn=.0591069707677. The both-free search also selected equal phase loadings, not separately identified contributions. A selected coefficient/phase witness does not establish the actual composition. The earlier fixed-coefficient omitted-specimen failures in section 16 remain adverse.
+
+Reduced reproducible outer-relaxation and sulphate-capacity calculation (Python 3, NumPy/SciPy; rows are Fe,S,Ca,Cu):
+
+```python
+import numpy as np
+from scipy.optimize import linprog
+V=np.array([[3.34,.58,3.78,.63],[2.14,4.75,10.26,.61],
+ [1.51,4.58,5.08,.36],[1.80,4.79,7.94,.64],
+ [1.89,1.62,5.47,.72],[3.41,1.80,5.79,.46]])
+U=np.array([[.13,.05,.11,.09],[.10,.12,.22,.09],
+ [.08,.11,.12,.07],[.10,.13,.19,.10],
+ [.10,.09,.15,.10],[.11,.07,.13,.07]])
+a=32.06/40.078
+def bounds(z):
+    return np.maximum(0,V-z*U), V+z*U
+def qrange(z):
+    l,h=bounds(z)
+    return max(np.maximum(0,(l[:,1]-a*h[:,2])/h[:,0])),min(h[:,1]/l[:,0])
+def outer(z,mode):
+    l,h=bounds(z)
+    for sa in (1,-1):
+        for st in (1,-1):
+            ub=[[0,-1,-a]]; rhs=[0]
+            for x,y in zip(l,h):
+                low=[x[0] if sa>0 else y[0],x[2],x[1] if st>0 else y[1]]
+                high=[y[0] if sa>0 else x[0],y[2],y[1] if st>0 else x[1]]
+                ub.extend([low,[-v for v in high]]); rhs.extend([y[3],-x[3]])
+            eq={'gypsum':[[0,1,0]],'other':[[0,1,a]],'total':[[0,0,1]],'both':None}[mode]
+            r=linprog([0,0,0],A_ub=ub,b_ub=rhs,A_eq=eq,
+                b_eq=[0] if eq else None,
+                bounds=[(0,None) if sa>0 else (None,0),(0,None),
+                        (0,None) if st>0 else (None,0)],method='highs')
+            if r.success: return True
+    return False
+for z in (0,1,2):
+    lo,hi=qrange(z)
+    print(z,lo,hi)
+    if z:
+        l,h=bounds(z)
+        print('6C necessary fraction',max(0,l[2,1]-hi*h[2,0])/(a*h[2,2]))
+for mode in ('gypsum','other','total','both'):
+    lo,hi=0.,8.
+    for _ in range(45):
+        m=(lo+hi)/2
+        if outer(m,mode): hi=m
+        else: lo=m
+    print(mode,hi,outer(2,mode))
+```
+
+The exact full normalized-witness programs and outputs are retained in the research archive. Require original spot-specific phase measurements, calibrated blanks, geometry, covariance and additional sulphur carriers before drawing chemical conclusions. No inferred recipe, supplier, date, region, or new independent sample count.
+
+## 19. A handwriting pilot does not recover five stable groups, but the proposed within-page boundary deserves a controlled test
+
+SCR-01. [Timm, Archetype: Voynich Palaeography, version 1, 1 March 2026](https://zenodo.org/records/18827108) is a selected annotation corpus (1,684 graphs, 203 images, eight section/hand labels, five allograph categories; project archive MD5 `9b19b4ebe0384bb78c440e64a23e90ff`, CC BY 4.0). These labels are not independent writer truth. [Davis (2020), Manuscript Studies 5(1), pp. 164–180, especially pp. 176–179 and note 16](https://doi.org/10.1353/mns.2020.0011) proposes a hand change after line 12 on f115r; the relevant article text was freshly checked in an accessible [copy](https://www.academia.edu/145376710/How_Many_Glyphs_and_How_Many_Scribes_Digital_Paleography_and_the_Voynich_Manuscript). The publisher DOI response was inaccessible in this pass. The exact image is Yale MS 408, image ID 1006274.
+
+The original label-excluded pilot and the completed independent Validation replay retain 1,441 selected crops (1,479 mapped minus 38 rejected, 205 unmatched in the original annotations; 176 retained views). No duplicate exact crop hashes were reported in the replay. The primary two-class and three-class cohorts are 166 and 120 views. The source code forms within-view, class-conditioned feature means, retaining two deterministic disjoint crop halves; four feature families are encoder, normalized DCT/HOG geometry, morphological skeleton geometry and six nuisance measurements. PCA dimensions 3/5; fit diagonal-covariance Gaussian mixtures for k=1..8 (reg_covar=.001, five initializations), k-means with 15 initializations and seed 20261203, compare BIC and silhouette and within-view split stability. Labels excluded from fitting do not make this investigator-blind or a held-out writer experiment. Read the actual source code and saved native logs: initial 16 BIC choices are 10 one, 2 two, 3 three, 1 four, 0 five. All initial silhouette choices are two among k>=2; after nuisance residualization, 10/12 shape variants prefer one and 2/12 two by BIC. This bounded pilot does not demonstrate a five-component partition under these representations. Nor does it establish a single author, disprove rare writers, or reject a more appropriate handwriting model. Whole-view aggregates and selected samples are not people; known-writer calibration is absent. Independent Validation executed the original extraction and fits; Consolidation inspected code/logs and separately reproduced the following local test from verified frozen features rather than rerunning all image extraction.
+
+Validation directly inspected the source f115r image (2584 x 3786, SHA-256 `6de34408de10afa401805534c691341824f0660e054d836f9be5e8620cb17668`) and reported annotation 851 (iin, originally HerbalB/H2, pixel bbox [1110,1037,1186,1082]) on line 14, beyond Davis's proposed boundary. This is a disagreement between an annotation and a published proposed boundary, not proof that either is wrong. Consolidation confirmed the published boundary in the article and reproduced the alternative comparison from the exact frozen data; fresh direct inspection of the native overlay was not available to this pass. Preserve both original labels and the location-based alternative.
+
+Restrict to 22 selected iin/k glyphs on f115r, retaining original class counts; exclude three sh with no above-boundary comparison. In the alternate split change only annotation 851, iin counts 10/4 to 9/5, k stays 4/4. For each class centre its feature matrix, calculate squared centroid distance divided by mean centred squared norm, and sum across the two classes; standardize nuisance coordinates by within-class SD. Enumerate every fixed-size label allocation per class and count joint scores >= observed (tolerance 1e-10). This is a conditional descriptive permutation tail, not a calibrated p-value for writers.
+
+| Feature | Original tail count / 70,070 | Line-defined tail count / 140,140 |
+|---|---:|---:|
+| Encoder | 29,822 (0.425603) | 30,880 (0.220351) |
+| Geometry | 7,208 (0.102869) | 3,468 (0.024747) |
+| Skeleton | 11,414 (0.162894) | 4,126 (0.029442) |
+| Nuisance | 1,998 (0.028514) | 3,346 (0.023876) |
+
+Denominators are choose(14,4)*choose(8,4) and choose(14,5)*choose(8,4). The independent local replay of the exact script, frozen features, witness list and label file regenerated the original JSON SHA-256 `35cd4c7d42b7fe5e71f206b6e62e7d19f81cd778716024d60e48b1de005f2dff`, Python 3.13.14, exit 0. Original feature archive SHA-256 `624c8772a1e79624d5ca150c405276fbe10b199c25c99af60011e62ef22846f2`; original script SHA-256 `7293c223fd6601f9e597ba9ca12a310d230686063673637941fdc95561e7c1b7`. The line split has stronger shape separation but nuisance separation of similar magnitude, and encoder separation remains weak. None of the four alternate descriptive tails meets .05/4; selection, spatial dependence and post-hoc comparison preclude interpreting that adjustment as a valid inferential test. One page cannot resolve writer identity. f57v is absent from this retained pilot, so its proposed differing hand remains untested. Test complete independently annotated lines and adjacent placebo boundaries, known same/different writers with matched tools/genre, rare-writer recovery, whole-leaf/bifolium-held-out evaluation and continuous-style alternatives. No language or writer-count claim, no private image/learner redistribution, no decoder, model or dataset change. SCR-01 remains open for independent audit.
