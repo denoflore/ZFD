@@ -515,3 +515,58 @@ assert sum(p[-1]==3 for p in permutations(range(5)))==24
 ```
 
 PROD-01/03: sheet/surface joins and conditional geometric counts reproduced; second crossing, localized glyph/hand assignment, original micrographs and actual manufacturing sequence remain unverified. Use physical bifolium partitions as prospective controls against adjacent-page leakage; do not reorder the canonical transcription on this evidence. No change to code, datasets, character assignments or core claims. The latest audit's numeric R3 and R4 dispositions apply only within their tested scope; new findings await downstream review.
+
+
+## 14. The two positional learners fail in complementary reference frames; agreement alone accepts unsupported positions
+
+3 December 2026. Base revision `29f2610a5fdf4218eacef1ecb16781a7e7707378`. The completed saved scientific-validation report ZFD-VAL-20261203-2010ET (20:14:39 Eastern) independently compared the isolated coordinate candidate in section 12 with Palaeography Lab v0.3.1 (density plus centroid). Consolidation retrieved and checked both exact source archives, including CRC and 295/295 and 27/27 manifest entries respectively; independently executed both of Validation's matched comparison programs and reproduced their four recorded outputs exactly after stripping outer whitespace. The separate final delivery of the Validation report requires user action; the complete saved research report was accessible. No approval was bypassed. Downstream independent audit of this new result remains pending.
+
+Input identities: v0.3.1 archive SHA-256 `f74f402bb4bf46e68892e73292e32dfc5d010aa455f57604c8c1e536104ecd61`; isolated coordinate candidate SHA-256 `288f860fff22ba34378d290fb9bf4c948a91cadcd01ce691367d1e688931f13b`; both contain the unchanged trained checkpoint `f9948d1851a07e38c1e38fc7ce4dc37827c07f5e746363c6234523389c45b060`. The original unmarked fixture in both releases has SHA-256 `6f89a735705dbaf66fd41f895468a42df46d3b946908ff467e4ab3c56d603b5d`. CPU PyTorch 2.10.0+cpu, OpenCV 4.13.0 and NumPy 2.3.5. These hashes identify retained research artifacts, not public download links. No weights, code or dataset in the canonical repository are changed.
+
+The test uses a fixed 42 by 86 grayscale context and body box (10,40,22,36). In row-major order, move a single black pixel through y=17..33 and x=10..29. Each of 170 even-index positions supplies one support exemplar; the other 170 positions are withheld from support. Compare the actual release's combined-vector half-squared chord distance and the candidate's native-coordinate/density/legacy distance defined in section 12. Forced nearest-support rankings use stable support order. Two separate controls hold the source image and one reference frame fixed: (i) shift only the body box by one pixel, holding the context box fixed; (ii) pad each source with three white pixels on every side, keep the body at (13,43,22,36), and shift only the context origin from (3,3) by one pixel, retaining its size. Do not interpret these synthetic position labels as historical reading labels.
+
+| Shift of reference frame | v0.3.1 wrong forced known-position rankings / 170 | Coordinate candidate wrong / 170 |
+|---|---:|---:|
+| None | 0 | 0 |
+| Body right | 0 | 80 |
+| Body left | 0 | 80 |
+| Body down | 0 | 160 |
+| Body up | 0 | 160 |
+| Context right | 101 | 0 |
+| Context left | 98 | 0 |
+| Context down | 151 | 0 |
+| Context up | 160 | 0 |
+
+The first four perturbations produce 0/680 versus 480/680 errors; the latter four 510/680 versus 0/680. These are repeated tests on the same 170 known-position fixtures, not independent trials or estimated historical accuracy. In this construction each method is robust to shifting the frame that leaves its critical positional reference fixed. Neither is generally superior. Swapping two ink pixels on opposite diagonals of the same 2 by 2 square gives different raw pixels but exact distance 0 in v0.3.1 and 0.5 in the coordinate candidate. A universal injectivity claim is false for the tested v0.3.1 feature map.
+
+### A two-model agreement gate accepts positions absent from support
+
+| Body shift | Correct known accepted /170 | Wrong known accepted /170 | Unsupported positions accepted /170 |
+|---|---:|---:|---:|
+| None | 170 | 0 | 61 |
+| Right | 90 | 0 | 96 |
+| Left | 90 | 0 | 70 |
+| Down | 10 | 0 | 61 |
+| Up | 10 | 0 | 61 |
+
+Agreement is equality of two forced top-ranked support indices, not an independent class label or calibrated probability. It cannot identify withheld positions reliably. The coordinate candidate's own strict controlled gate accepts 170/170 unshifted known and rejects 170/170 withheld; under each body shift it rejects all 170 known as well (zero coverage). Do not confuse this gate with a shared numerical zero-distance diagnostic: the latter accepted 132/170 unshifted candidate queries due to legacy floating-point self-distance residuals. Do not transfer candidate gate outcomes to v0.3.1.
+
+Reproduction of the agreement calculation given the two models' ranked index arrays for each shift:
+
+```python
+import numpy as np
+S = np.arange(0, 340, 2)
+U = np.arange(1, 340, 2)
+for dx, dy in [(0,0),(1,0),(-1,0),(0,1),(0,-1)]:
+    a = np.load(f"sol_{dx}_{dy}.npz")["pred"]
+    b = np.load(f"candidate_{dx}_{dy}.npz")["pred"]
+    agree = a == b
+    correct = a == np.arange(340)
+    print(dx, dy, sum(agree[S] & correct[S]),
+          sum(agree[S] & ~correct[S]), sum(~agree[S]),
+          sum(agree[U]), sum(~agree[U]))
+```
+
+Full executable matched.py and context_frame.py, the per-query output generation and actual stdout are preserved with the research reports. The position sweep uses the release's actual context observation/encoding and ranking methods without retraining; archives are not redistributed in this documentation change. Consolidation also reran the v0.3.1 unit suite (60/60 pass); its separate CLI restart replay exceeded the local command limit, so the earlier Validation restart result is not claimed as a fresh consolidation reproduction.
+
+On 36 archived real crops from Yale MS 408 f1r, f1v and f2r (image identifiers in section 10), both methods retrieved the original crop first after a right body shift. The candidate's geometry filter left a median of one eligible support and 34/36 singleton queries, versus a median 36 and zero singleton queries for v0.3.1. These are not comparable recognition success rates; no independent historical mark/function labels exist for this cohort. Preserve both frames and source pixels; jointly test frame perturbations, automatic segmentation, calibrated abstention and meaningful coverage on independently annotated, manuscript-disjoint historical examples and unsupported classes. R1-01 historical function/localization, R4-01/R5-01 generalization and integration remain open; bounded experimental response ready for audit, not closed. No canonical decoder, map, dataset, core scientific claim or deployment change.
