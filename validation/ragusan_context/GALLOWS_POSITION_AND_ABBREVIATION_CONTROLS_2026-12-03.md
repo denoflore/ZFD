@@ -596,3 +596,116 @@ print(np.unique(m, return_counts=True))
 ```
 
 This independent replay narrows the numerical qualification to the shared diagnostic. Preserve the source-exact witness gate and test robust numerical comparisons separately from calibrated historical acceptance, with a fixed precision policy and negative near-neighbour controls. No ranking algorithm, trained model, historical label or canonical decoder is modified. R5-01 remains response-ready for independent audit, not closed.
+
+
+## 15. Source-derived registration survives synthetic shifts, but only 4 of 36 manuscript crops are stable across both perturbation families
+
+3 December 2026. Base revision `55fef8d50a7fe831dd63a73a130e35472a767827`. The completed ZFD-AUDIT-20261203-2145ET and ZFD-VAL-20261203-2210ET reports supply separately executed controls. Consolidation independently reran the exact audit multi-component test, the exact Validation edge-uncertainty test, the ink interval and proxy tests and the dating arithmetic; all five recorded text outputs matched. Audit accepted the preceding publication within its bounded scope. The new results below remain response-ready for further independent review, not closure of historical recognition or material identification.
+
+R6-01 / R5-01 / R4-01 / R1-01: the experimental registration overlay applies to the exact-coordinate candidate, not a new release of v0.3.1. The candidate archive SHA-256 is `288f860fff22ba34378d290fb9bf4c948a91cadcd01ce691367d1e688931f13b`, the separate audit test archive `14e69735f435f13b105c46d92675d0f03b79fa745e72c947a6fd82039da6e281`; both manifests and the unchanged checkpoint in section 14 were checked. The v0.3.1 archive was separately integrity-checked, not newly retrained or merged. CPU PyTorch 2.10.0+cpu, OpenCV 4.13.0, NumPy 2.3.5, SciPy 1.17.0.
+
+The overlay obtains eight-connected components from a fixed source image. It selects components having strictly more than half their pixels in the proposed body box; exact half-area ties abstain. The selected group must be connected through bounding-box gaps no greater than max(1, floor(anchor height / 8)) in the Chebyshev metric, and have bounding-box intersection-over-union at least 0.5 with the proposed anchor. It derives canonical body/context boxes from the group, retaining the input context dimensions and refusing clipped groups. Group identity is not a linguistic label.
+
+On the same 340 distinct synthetic positions as section 14, each padded source yields the same group and canonical boxes in all 25 joint combinations of reference plus four one-pixel body shifts and reference plus four context shifts. The actual unchanged gate on canonical inputs correctly identifies all 170 supported positions and accepts none of 170 withheld positions. Exact input invariance extends these outcomes to 4,250 supported and 4,250 withheld repeated conditions; these are not independent trials. The prior right-shift failure (80/170 wrong forced ranks and 170/170 controlled refusals) was reproduced. A compact synthetic two-stroke body with a 2-pixel gap registers; a 10-pixel gap does not. No semantic meaning follows.
+
+On the same 36 archived MS 408 crops (Yale IIIF image IDs 1006076, 1006077, 1006078; source hashes checked), the single right-shift stability count rises from 3 to 9. These are OCR-proposed boundaries, not independently labelled body or attachment truth. Validation independently enlarged the uncertainty test: vary each body edge one pixel inward or outward separately (eight variants plus reference), cross with five context translations. Consolidation independently reproduced the following:
+
+| Uncertainty test | Successful candidate conditions | Crops stable across every condition |
+|---|---:|---:|
+| 25 body/context translation combinations | 360/900 | 4/36 |
+| 45 edge/context combinations | 655/1620 | 5/36 |
+| Both families, same canonical frame | not pooled | 4/36 |
+
+Across the union, 18 crops have no observed candidate, 7 have exactly one (3 of these have at least one refusal), and 11 have competing candidates. No stable multi-component real crop was established under all 25 translation conditions. Preserve alternative groups and unknown states; a singleton may be an artefact of rejection. Next test independently annotated manuscript-disjoint source pixels, uncertain body boundaries, attachment and function labels, with unknown classes and coverage/incorrect acceptance reported separately. No historical reading accuracy or deployed change is claimed. Executable source, source hashes, per-crop candidates and outputs are retained in the research archive; the private release is not redistributed here.
+
+## 16. Carbon fits copper better than calcium, but neither reliably predicts omitted specimens
+
+R6-02 / PROD-02: [McCrone MA47613, Table I, PDF pp. 7–8](https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf#page=7) freshly visually checked. Six archived numerical SEM-EDS spectra (1B, 6B, 6C, 9B, 9C, 13B) represent four physical text-labelled samples f26r, f47r, f78r, f86v. The external test is 16A, f116v (no photograph recorded in Table I; exact writing role unestablished). Do not combine with the earlier six-row production seed that substituted 16A for 13B as if it were independent material. McCrone reports calcium sulphate in specimens 6, 9, 13, and carbonate in 6 and 13; these identifications are not quantitative phase maps of each EDS spot. The original detailed EDS scans were not freshly accessible; computations use the previously checked archived transcription, not new laboratory measurements. Biolcati et al. (2023), [Book of Uí Mhaine, section 3.3](https://doi.org/10.3390/heritage6070284), found comparable Cu and Zn in inked and clear support measurements (150 and 81 XRF spots); this is an independent adverse specificity control, not a calibrated Voynich SEM-EDS background.
+
+For reported weight percentages y=Cu, predictors X and component errors e,u, test nonnegative coefficients q. For a common multiplier z, a row is compatible if the predicted interval [max(X-z u,0)q,(X+z u)q] intersects [max(y-z e,0),y+z e]. Use linear feasibility at fixed z and bisection for the least feasible z. These rectangular bounds do not specify confidence, independent error distributions or composition-normalization covariance. Fit on the training specimens only, using the solver's selected point at the minimum plus 1e-6; then freeze coefficients. For leave-one-physical-specimen-out, hold all spectra of that specimen together.
+
+| Predictors | Minimum core multiplier (6 spectra) | Selected fit passes held-out core specimens at z=2 | External 16A selected fit multiplier |
+|---|---:|---:|---:|
+| Fe | 2.698284 | 2/4 | 0.038652 |
+| Fe+Ca | 1.925280 | 1/4 | 0.904886 |
+| Fe+K | 2.698284 | 2/4 | 0.038652 |
+| Fe+S | 2.407629 | 1/4 | 0.566043 |
+| Fe+C | 1.655770 | 1/4 | 1.209817 |
+| Fe+Na | 2.499350 | 1/4 | 0.706595 |
+| Fe+O | 2.195908 | 1/4 | 0.514702 |
+
+The minima are unchanged when 16A is added to the fitting cohort. For Fe+Ca the selected-point holdout multipliers by sample 1/6/9/13 are 1.307916, 2.648538, 3.134554, 4.241211. Each held-out sample has *some* coefficients compatible with its training subset at z=2 that also fit it at 2; only sample 1 passes for *all* such coefficients. Choosing a coefficient after examining the test specimen is not prediction. External 16A is compatible over the entire six-core z=2 coefficient polygon for Fe+Ca (required multiplier range 0.773195–0.975282); Fe+C has a worst case of 2.778490. The better core fit of carbon is therefore not evidence of a carbon-bearing copper source, nor does it establish a common recipe. The single fifth specimen does not establish model specificity. The different observed elemental compositions remain real archived measurements, but do not uniquely imply different recipes.
+
+For independent numerical reproduction of the three principal models, the following are the selected reported weight percentages and component errors (each cell value/error) from the archived transcription:
+
+| Spectrum | Fe | Cu | Ca | C |
+|---|---|---|---|---|
+| 1B | 3.34/.13 | .63/.09 | 3.78/.11 | 43.36/1.00 |
+| 6B | 2.14/.10 | .61/.09 | 10.26/.22 | 49.84/.92 |
+| 6C | 1.51/.08 | .36/.07 | 5.08/.12 | 47.62/.87 |
+| 9B | 1.80/.10 | .64/.10 | 7.94/.19 | 37.08/1.12 |
+| 9C | 1.89/.10 | .72/.10 | 5.47/.15 | 46.59/1.08 |
+| 13B | 3.41/.11 | .46/.07 | 5.79/.13 | 38.67/.94 |
+| 16A | 3.43/.13 | .71/.10 | 8.75/.20 | 33.19/1.10 |
+
+```python
+import numpy as np
+from scipy.optimize import linprog
+v=np.array([[3.34,.63,3.78,43.36],[2.14,.61,10.26,49.84],
+ [1.51,.36,5.08,47.62],[1.80,.64,7.94,37.08],
+ [1.89,.72,5.47,46.59],[3.41,.46,5.79,38.67],[3.43,.71,8.75,33.19]])
+u=np.array([[.13,.09,.11,1.00],[.10,.09,.22,.92],
+ [.08,.07,.12,.87],[.10,.10,.19,1.12],[.10,.10,.15,1.08],
+ [.11,.07,.13,.94],[.13,.10,.20,1.10]])
+sid=np.array([1,6,6,9,9,13,16])
+core=np.arange(6)
+def fit(i,j,z):
+ X=v[np.ix_(i,j)]; U=u[np.ix_(i,j)]
+ y=v[i,1]; e=u[i,1]
+ return linprog(np.zeros(len(j)),A_ub=np.r_[np.maximum(X-z*U,0),-(X+z*U)],
+ b_ub=np.r_[y+z*e,-np.maximum(y-z*e,0)],bounds=[(0,None)]*len(j),method='highs')
+def minimum(i,j):
+ lo,hi=0.,10.
+ for _ in range(45):
+  mid=(lo+hi)/2
+  if fit(i,j,mid).success: hi=mid
+  else: lo=mid
+ return hi,fit(i,j,hi+1e-6).x
+def required(i,j,q):
+ X=v[np.ix_(i,j)]; U=u[np.ix_(i,j)]
+ return max(abs(v[i,1]-X@q)/(u[i,1]+U@q))
+for j in ([0],[0,2],[0,3]):
+ z,q=minimum(core,j)
+ print(round(z,6),round(required(np.array([6]),j,q),6))
+ for s in (1,6,9,13):
+  tr=core[sid[core]!=s]; te=core[sid[core]==s]
+  print(s,round(required(te,j,minimum(tr,j)[1]),6))
+```
+
+Full alternative-proxy and coefficient-polygon controls were independently reproduced from the seven archived rows. Numerical coefficient selection may be solver-dependent. Acquire original spot-specific EDS scans, phase and background controls, matching measurement geometry, uncertainty/covariance, and independently localized writing regions. Different inks, support, transfer, manufacture and ageing remain competing explanations. No regional or workshop assignment. R6-02 remains open as a physical question; the new sulphate-capacity discovery has not yet received its separate scientific validation and is not admitted here.
+
+## 17. The published radiocarbon mean includes all four solvent-treated leaves, despite an inconsistent exclusion sentence
+
+[Hodgins, 17 February 2009, p. 3 and Table 2 (PDF p. 9)](https://www.voynich.nu/papers/Carbon_GH_2009.pdf) freshly inspected as rendered pages. The prose says the solvent-treated leaf 68 measurement was omitted, but its own weighted mean is 516 ± 18 BP. Enumerating every possible four-row selection using the stated inverse-variance method gives:
+
+| Omitted row | Mean BP | Combined error BP |
+|---|---:|---:|
+| f68 without solvent extraction | 515.675169 | 17.734735 |
+| f68 with solvent extraction | 499.756564 | 17.734735 |
+| f47 | 511.053638 | 17.734735 |
+| f26 | 508.999625 | 17.734735 |
+| f8 | 514.500000 | 17.500000 |
+
+Only omitting the untreated f68 row reproduces the published rounded mean. This supports a wording error rather than an arithmetic error in the published result. It does not recover actual laboratory processing logs or prove a common event for the four skins.
+
+```python
+from itertools import combinations
+from math import sqrt
+p=[('f8',490,37),('f26',514,35),('f47',506,35),
+   ('f68 solvent',550,35),('f68 no solvent',488,35)]
+for a in combinations(p,4):
+ w=sum(1/s**2 for _,x,s in a)
+ print([n for n,x,s in a],sum(x/s**2 for _,x,s in a)/w,sqrt(1/w))
+```
+
+The paired f68 preparation results also reproduce the earlier conditional isotope calculation: cleaned -22.4 per mille and fraction modern .9338 versus unextracted -21.4 and .9410. Under homogeneous-substrate, single-component mixing, a carbon-13-depleted added component cannot explain that direction of change even with ±0.1 per mille endpoint variation. This is not a measurement of the removed substance, and the distinct portions may not be homogeneous. No new calibrated age interval, contamination identity or inscription date is inferred. Preserve the source sentence, request existing original reduction/pretreatment records if legitimately accessible, and retain R3 material/chronology limitations. No fixed rules, model, dataset or canonical claim changes in this addendum.
