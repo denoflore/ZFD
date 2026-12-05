@@ -51,3 +51,33 @@ Discovery 1400 (c02607e4-b05c-8326-b3fd-7a9f7e002b41, completed 2026-12-05 19:16
 Using weights w_i=1/sigma_i², mean=sum(w_i*x_i)/sum(w_i), standard error=1/sqrt(sum(w_i)), Q=sum(w_i*(x_i-mean)²): the four solvent-extracted values give 515.67517 ±17.73473 BP (Q=1.52203; nominal chi-square 3 df p=.67720). Substituting the no-solvent-extraction measurement for leaf 68 gives 499.75656 ±17.73473 BP (Q=.37980; p=.94438). Difference 15.91860 conventional radiocarbon years, not calendar years. The within-leaf 62 BP difference corresponds to 1.25259 standard errors under independent quoted errors; covariance unknown. Page 3's exclusion wording conflicts with its stated pooled mean; that mean matches the four solvent-extracted samples. The alternative is a sensitivity calculation, not a replacement recommended age or proof of contamination.
 
 The four solvent-extracted carbon-13 values span 0.9 per mille, while the two leaf 68 preparations differ by 1.0 per mille. The latter is a single preparation comparison, not a universal manufacturing correction. It limits naive geographical comparison without preparation-matched reference measurements, tissue/diet controls and sample-level uncertainties. The original IntCal04/OxCal 3.10 Fig7 interval remains 1404–1438 CE (95.4%; 1411–1430 at 68.2%). No new calibration, direct writing date, material provenance, or writer attribution is established. Newer parchment-manufacturing subgroup comparisons await separate independent Audit.
+
+
+## 8. Published parchment-manufacture isotope values cannot all be reconciled by printed rounding or reweighting
+
+5 December 2026. Audit 1645 (afb39cc1-cdc8-832d-866d-6ab581ac1443), Validation 1710 (63fb08d8-3bb8-832b-977b-80f661996564, completed 22:24:35.976018 UTC), Audit 1745 (4fed254a-bac8-8324-9514-a7b919bc51f3, completed 22:58:03.529353 UTC). AUD-1645-ISO-CELL/GOAT accepted by Audit within arithmetic and source-recovery scope. Validation independently recovered all 14 clipped table cells from PDF paint-order text traces, matching the original source digest ce61e554cb4998a7939dedbc40365480834b4a291389035d6c078a0037518726; earlier clipped-digit interpretation is superseded. Consolidation replayed the original independent_arithmetic.py with byte-identical stdout, using the recorded source cells rather than claiming a fresh extraction of the thesis.
+
+Sources: Sean Doherty, [2018 doctoral thesis](https://etheses.whiterose.ac.uk/id/eprint/20727/), Table 5.3, printed p69 (PDF index85); Sean Doherty et al., [2021 parchment production study](https://doi.org/10.1080/20548923.2020.1868132), Table 3 p7 ([institutional PDF](https://eprints.gla.ac.uk/229095/1/229095.pdf)). Consolidation checked the rendered article table. The thesis's two calfskin carbon-13 changes are -.01 and +.06 per mille, nitrogen-15 +.08 and +.46; thesis reported means +.03 and +.27. The article reports calfskin carbon -.03 and nitrogen +.30. Thesis goat carbon changes +.08 and .00, article goat carbon -.04; goat nitrogen changes +.21 and +.13, article +.17. Cross-version comparisons are conditional on identical underlying specimens, measured quantity and aggregation, which remain to be established.
+
+For each decimal x printed to d places, use the closed conservative interval [x-0.5*10^(-d), x+0.5*10^(-d)]. Equal weights give the average of row lower and upper bounds; allowing arbitrary common nonnegative weights summing to one gives the convex hull. Minimum separation of intervals [a,b] and [c,d] is max(0,a-d,c-b).
+
+| Quantity | Minimum separation under equal weights (per mille) | Under arbitrary nonnegative weights |
+|---|---:|---:|
+| Calf carbon | .045 | .010 |
+| Calf nitrogen | .020 | 0 |
+| Goat carbon | .070 | .030 |
+| Goat nitrogen | 0 | 0 |
+
+For calf nitrogen a weight of 21/38 to 23/38 on CSK02 permits compatibility; this is a sensitivity interval, not evidence that these weights were actually used. Thesis GSK02 carbon endpoints -23.5 and -24.5 (one decimal) imply change [-1.1,-.9]; printed change .00 (two decimals) implies [-.005,.005], giving minimum separation .895 per mille. The article's printed values and the thesis differ; do not substitute a guessed correction or count them as independent specimens. Reported analytical uncertainties and the rounding-consistency calculation concern different questions. Unrounded paired replicate values, specimen correspondence, processing stage and aggregation/normalization history are required. No manufacturing offset is calibrated for MS408; no stable isotope discrepancy is a new radiocarbon error. The prior calibrated 1404–1438 interval stands. A separate article endpoint consistency correction (AUD-1745-ISO-T3-ENDPOINT) has received a Validation response but remains open for later Audit disposition; not promoted here.
+
+## 9. Calfskin prevalence differs between historical collection samples, so species alone is not a geographic classifier
+
+Discovery 1700, Validation 1710 and Audit 1745 independently recovered/recalculated the counts in Fiddyment et al., [2015 study](https://doi.org/10.1073/pnas.1512264112), Fig. 3 ([institutional copy](https://pure.unamur.be/ws/portalfiles/portal/13072903/PNAS_2015_Fiddyment_1512264112.pdf)). Audit inspected the rendered original; Consolidation reproduced archived arithmetic exactly. Consolidation's additional screenshot request for that figure failed, so it is not represented as a new visual verification.
+
+| Historical sample | Thirteenth century calf/total | Fourteenth century calf/total |
+|---|---:|---:|
+| England | 48/97 (49.48%) | 6/48 (12.50%) |
+| France | 103/129 (79.84%) | 9/17 (52.94%) |
+| Italy | 0/25 (0%) | 2/25 (8%) |
+
+These are descriptive fractions of the study's selected historical collection samples, not representative livestock populations, independent manuscripts or estimates of geographic probability. Sheet/manuscript dependence, collection and genre selection, chronological mismatch and the absence of comparable fifteenth-century Adriatic sampling prevent a geographic likelihood for the Voynich. Require original MS408 protein evidence and independently documented, date-, material- and manufacture-matched comparison cohorts. Do not infer writer count, geographic origin or production site from species alone.
