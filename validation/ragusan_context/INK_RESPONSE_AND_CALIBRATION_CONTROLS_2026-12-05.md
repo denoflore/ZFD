@@ -159,3 +159,36 @@ For area fraction f, let I and P be the ink and parchment element-to-Fe ratios a
 The central Cu/Fe ratio falls by 11.27% and Ca/Fe rises by 88.89% at the calculated 20% row relative to the ink-only row. These reference XRF ratios do not provide a numerical correction, uncertainty estimate, or calibration for the McCrone SEM-EDS data. They identify mixed support response and measurement geometry as experimental controls worth measuring. No inference of manuscript ink composition, writer count, date or geographic provenance follows.
 
 Source-run receipts: Discovery 1700, 4 December, 3e182cdc-a324-832f-99a6-0c193e0bb04f (completed 22:05:20.534958 UTC); Validation 1710, e7c8e654-c428-8325-9ce2-956e6d08fa4b (completed 22:17:29.800425 UTC); Independent Audit 1745, f5c635cf-2c54-8332-b6ae-417c1177b96d, explicitly accepted the reference-mixture scope. Consolidation replayed the original mixing.py against its pinned inputs on 5 December; stdout matched both archived Discovery and Audit stdout byte-for-byte. SHA-256 of stdout: 3ae78fce09340c4e61c5b5ddf76df73efafc025d92340f7ce004b29c58715f91. The original table and formula above provide the reproducible reference problem. This is documentation of already independently accepted evidence, not a new physical assay or a replacement for the separate manuscript-specific controls.
+
+## 11. Larger light-element error allowances do not immediately defeat the four-direction certificate
+
+This supplements section 3 with the independently accepted R13-02/03 results from Discovery 1800, 4 December (bc39a072-5cdc-8326-9375-f6e2be0a0fb3, completed 23:04:54.260566 UTC), Validation 1810 (eb711933-4664-8330-9f78-6032535f22b5, completed 23:14:10.578939 UTC), and Audit 1845 (ef2deb46-6634-8329-b8c7-3197aa9ead04). Consolidation reproduced the archived validate_rank.py stdout and complete JSON byte-for-byte on 5 December. Source EDS transcription SHA-256 c293f9f6d02deedaad19366fcc704cde90ba1212fa004b0a15be3d418b046495.
+
+For each of 15 four-spectrum subsets and 35 four-element subsets of C,O,Na,S,K,Ca,Fe, form intervals [max(0,m-zσ),m+zσ] around the archived reported weight percentage m and reported error σ. The independently implemented exact determinant method enumerates the first three rows' endpoint combinations and takes the adverse endpoints of the fourth via its signed cofactors. All 525 extrema reproduce. Keep non-C/O multipliers at 2 and enlarge only the C/O allowance. On this same selected family (not a global rank feasibility test):
+
+| C/O multiplier | Sign-definite four-row minors |
+|---:|---:|
+|2|72|
+|3|53|
+|4|45|
+|5|25|
+|6|19|
+|8|2|
+|8.75|1|
+|9|0|
+
+The last retained minor at 8.75 uses spectra 6C/9B/9C/13B and elements C,K,Ca,Fe; its exact range is [396498397/25000000,276725855383/100000000] in fourth-power weight-percentage units. These multipliers act on archived rectangular errors, not measured probabilities or confidence levels. The already published correction of the specimen-1 deletion count (39, not 7) arises because the original code used startswith("1"), incorrectly deleting specimen 13 too. Comparing the numeric specimen part of the pinned identifiers corrects this without changing the 525 extrema. No three-component fit is established at multiplier 9. Section 3's separate complete-normalization projection can still exclude rank three without light elements under its distinct assumptions.
+
+An additional explicit negative control for that projection, originally in Audit 1845: take three raw endmembers (2,1,1,1),(1,3,1,1),(1,1,4,1), then a fourth row equal to their (1,2,3)-weighted mixture. The raw determinant is zero. Normalize each complete row by its four-channel sum; the determinant of the augmented rows [1, first three normalized coordinates] remains zero. Omit the fourth channel only from the mixture row's denominator: the augmented determinant becomes 17/1120. The same three raw endmembers can then produce four apparent directions. This is a constructed counterexample, not a measurement of omitted Voynich elements.
+
+## 12. One dated Glagolitic manuscript has three reported iron-gall ink groups
+
+Frühmann et al., [*Three Complementary Non-invasive Methods Applied to Historical Manuscripts*](https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc11-fruehmann-et-al.pdf), Manuscript Cultures 11 (2018), pp.97–108, particularly pp.98–99 and 103, report non-invasive analysis of 27 folios of the 1368 Novak Missal, Cod. Vind. slav. 8. The title here corrects the erroneous "Mediaeval Manuscripts" wording in the earlier 3 December note; the source link is unchanged. Validation 0910 and Independent Audit 0945 (d3ad114a-d988-832e-8420-21a419810e55, completed 14:52:39.035293 UTC on 5 December) inspected original rendered pages; Audit accepted the source scope.
+
+| Reported group in the sampled regions | Characteristic metals |
+|---|---|
+| Main text through sampled f104r | Fe, Cu, Zn |
+| Main text in sampled f174r–270r | Fe, Cu |
+| Some marginal additions, e.g. f6v P3 and f269v P2 | Fe |
+
+The study's Raman interpretation identifies iron-gall ink in the groups; carbon black is also reported in miniature borders. The nominal XRF footprint is 1 mm, Raman 35 or 50 µm, reflection FTIR 6 mm. For circular nominal spots the XRF/Raman area ratios are (1000/35)^2 ≈816.33 and (1000/50)^2 =400. These are geometry comparisons, not calibrated concentrations, penetration depths or sampled volumes. The source reports trace Fe in parchment at P1, another reason not to assume an elemental signal comes only from writing. This is a dated bridge comparator, not an identical assay or a sample population for Voynich provenance. The attributed named writer does not independently establish authorship of every folio or marginal addition; neither a chemical group count nor the presence of trace metals is a writer count. No canonical changes or geographical conclusion.
