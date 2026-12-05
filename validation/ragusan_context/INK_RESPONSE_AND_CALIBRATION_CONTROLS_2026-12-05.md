@@ -183,7 +183,7 @@ An additional explicit negative control for that projection, originally in Audit
 
 ## 12. One dated Glagolitic manuscript has three reported iron-gall ink groups
 
-Frühmann et al., [*Three Complementary Non-invasive Methods Applied to Historical Manuscripts*](https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc11-fruehmann-et-al.pdf), Manuscript Cultures 11 (2018), pp.97–108, particularly pp.98–99 and 103, report non-invasive analysis of 27 folios of the 1368 Novak Missal, Cod. Vind. slav. 8. The title here corrects the erroneous "Mediaeval Manuscripts" wording in the earlier 3 December note; the source link is unchanged. Validation 0910 and Independent Audit 0945 (d3ad114a-d988-832e-8420-21a419810e55, completed 14:52:39.035293 UTC on 5 December) inspected original rendered pages; Audit accepted the source scope.
+Frühmann et al., [*Three Complementary Non-invasive Methods Applied to Mediaeval Manuscripts*](https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc11-fruehmann-et-al.pdf), Manuscript Cultures 11 (2018), pp.97–108, particularly pp.98–99 and 103, report non-invasive analysis of 27 folios of the 1368 Novak Missal, Cod. Vind. slav. 8. The article opening page uses Mediaeval Manuscripts; the contents and running header use Historical Manuscripts. Both refer to the same article. This bibliographic correction (Audit 1045, 5 December 2026) does not change the reported measurements. Validation 0910 and Independent Audit 0945 (d3ad114a-d988-832e-8420-21a419810e55, completed 14:52:39.035293 UTC on 5 December) inspected original rendered pages; Audit accepted the source scope.
 
 | Reported group in the sampled regions | Characteristic metals |
 |---|---|
