@@ -126,3 +126,48 @@ assert overlap((0,0,1,1),(1,0,1,1))==0
 ```
 
 Preserve original coordinates and explicitly disallow independent-crop evidence or data leakage claims of independence; no invented replacement boxes. These source-bound negative controls were independently measured by Audit and Validation; A04/A05 corrections are response-ready, not formally closed. Audit must recheck the specific response, and independent blind boundary adjudication and disjoint source-group holdouts remain required. Additional equal-count mask and histogram-correction tests from Validation 0310 remain pending Audit review; the later Bribir experiment likewise awaits independent review. No raw images, private archives, checkpoints, training records or canonical changes are published here.
+
+
+## 5. Equal dark-pixel counts do not preserve the same selected pixels; the threshold and overlap corrections are accepted
+
+5 December 2026. The completed independent Audit 0345 (run `e5f6b9aa-cbec-8326-acdd-0a607c59ff83`, result created 09:00:35.512061 UTC, completed 09:00:36.073053 UTC) independently rechecked the original 1393 source pair in section 4, and expressly accepts GLAG-01-A04 (threshold-specific direction) and GLAG-01-A05 (overlap and dependence). This supersedes the prior pending dispositions for those two corrections, not the unresolved word-boundary, mark, historical-hand or source qualification. The recorded 2,744 comparisons and 56 count/extrema rows reproduce; original coordinate overlaps and adverse fixtures remain preserved.
+
+Validation 0310 (run `4085c3af-da30-832d-93f7-d265688b935c`, completed 08:17:28.742114 UTC) additionally selected the same number of darkest pixels in each registered region of the two digital representations. Audit independently reproduced all seven count/intersection rows on the original decoded images. In each region let k be the number of JP2 pixels below encoded luma threshold 100. Select the k lowest-luma coordinates of each image within that rectangle, retaining its original registered coordinate frame. The cutoffs are unique in all fourteen region-image pairs. With A and B the resulting equal-cardinality sets, the fraction of original selected positions lost is (k-|A intersect B|)/k, and Jaccard overlap is |A intersect B|/(2k-|A intersect B|). This compares digital pixel selections, not verified handwriting strokes or physical ink.
+
+| Region | k in each image | Shared positions | Original positions replaced |
+|---|---:|---:|---:|
+| b1 | 2020 | 1782 | 238 |
+| b2 | 6576 | 6001 | 575 |
+| b3 | 180 | 138 | 42 |
+| b4 | 2523 | 2227 | 296 |
+| b5 | 3909 | 3648 | 261 |
+| b6 | 3499 | 3236 | 263 |
+| b7 | 2454 | 2387 | 67 |
+
+```python
+pairs=[(2020,1782),(6576,6001),(180,138),(2523,2227),
+       (3909,3648),(3499,3236),(2454,2387)]
+assert max((k-s)/k for k,s in pairs)==42/180
+assert 2*(180-138)==84
+assert abs(138/(360-138)-0.6216216216216216)<1e-12
+```
+
+In b3, 23.3333% of the original selected positions are replaced (84 positions in the symmetric difference; Jaccard 0.621622). Strictly increasing global brightness transforms preserve this pixel ordering and cannot fix these rank-mask differences at fixed registration. This does not exclude spatially varying corrections, improved registration or improved acquisition. All seven regions derive from the same historical plate and are not independent historical samples.
+
+The original leave-group-out histogram-matching correction likewise remains rejected: Audit 0345 accepts the qualitative negative result within this fixed image comparison. Validation 0310 fitted 101 quantiles with duplicate knots averaged and monotone linear interpolation, using groups b1, b2, (b3,b4,b5), b6, b7 so overlapping regions were withheld together. The initial fit increased unweighted mean absolute encoded luminance error from 12.335253 to 14.146585 and worsened every region; identity-image controls passed. A07 separately identifies duplicate training-coordinate weighting in four folds, not training/test leakage. Corrected set-union fitting has been independently executed by Validation 0410 (run `55217b0f-99e8-8324-a679-77ba5de63c72`, completed 09:22:57.620626 UTC); the specific corrected metric and A07 acceptance remain pending further Audit. Neither correction is installed. No general conclusion about physical ink, degradation mechanism or restoration methods.
+
+## 6. The recovered 1309 Bribir facsimile confirms a cross-document visual-ranking failure
+
+Discovery 0300 (run `6f219376-aa4c-8323-8a0e-76c77d284f6d`, completed 08:18:11.456698 UTC), independent Audit 0345 and Validation 0410 both inspected and replayed the native Bribir experiment. This supplies the independent Validation of the forward ranking lists requested in Audit 0345. Publish only the source recovery and reproducible forward-ranking observations; exact-form label repair A06, new reverse-direction experiment and the new rectangle-only baseline remain response-ready or pending Audit, not admitted historical readings.
+
+The 15 October 1309 original parchment, approximately 20 x 11 cm, is described in Ivšić/Bratulić/Ladić 2017, *Acta Croatica I*, item 3 pp.13–15 ([institutional edition](https://dizbi.hazu.hr/d17b118n/main/r/oe/k1i/roek1iz726ar.pdf#page=52)). It is distinct from Novi–Ledenice GL I-1, an original or contemporary copy. Both fall within the primary 1250–1350 witness stratum subject to the stated physical-date qualification. Treat them as related-document controls; named notaries do not establish independent known-hand ground truth. The recovered image is Jagić's 1911 plate XXII no.57 (printed transcription p.247 item57), not a calibrated direct scan of the original parchment. [National Library catalogue](https://glagoljica.hr/?eizvori=i&id=577821), URN urn:nbn:hr:238:116812, shelfmark 1.975sv3 refers to the book, not the parchment. Catalogue marks the 1911 book public domain; this does not establish rights for other images. [IIIF image, 1616 x 2000](https://digitalna-iiif.nsk.hr/iiif/2/edb6zs2a%2Fpart%2Fr%2F9a%2Fjmc%2Fr9ajmcdv5b1r.jpg/full/full/0/default.jpg), SHA-256 `526fba814ed1d5d2f901d52c99f4499e13bcdea984285056e4d5795c08fa321d`; printed p.247 image SHA-256 `777b6d34630de3f6e37b8b9ebdd3fa7d796088ea89a81895286c92acd7bb4932`. Exact physical parchment shelfmark and independently adjudicated pixel-to-word boundaries remain missing. No image or private learner archive redistributed.
+
+Frozen native v3 experiment ZIP SHA-256 `1862bd49c8a1eb9ce843c6a3200524f0f320f46c63eb34921acf30073378b1e5`, script SHA-256 `85023bf21b1e8eed4ba62cd3b4bf4925efc5ddbf3bdc5e4ed5d39533b392a31a`, original result SHA-256 `5ede843d428f8ff8f60ec0f0faa4a37ff39cb36d9065bbd0a3fdda964ea33653`. Original fixed v0.3.1 checkpoint SHA-256 `f9948d1851a07e38c1e38fc7ce4dc37827c07f5e746363c6234523389c45b060`, Python 3.13.14, Torch 2.12.1 CPU, OpenCV 4.13.0, NumPy 2.5.0. Audit independently reproduced all 18 frozen rank lists and 12 local comparison lists (maximum discrepancy 1.11e-16 body, zero context); Validation separately reproduced all 30 lists, with exact reported distances, using the unchanged v1 gallery. Consolidation verified both immutable report and numeric-companion payloads and replayed the archived numerical summary, not the private native image/model execution.
+
+| Provisional region | Half-open XYWH | Nearest body at base | Nearest context at base |
+|---|---|---|---|
+| mL2, line 2, meju | 455,1174,78,38 | kneza, .11043076199405544 | kneza, .06536941659904102 |
+| uL2, line 2, Bribirami | 548,1159,178,52 | Fedriga, .008545888619276631 | Fedriga, .013033103149057444 |
+| mL3, line 3, vowel variant | 681,1214,100,45 | kneza, .06945310313682973 | kneza, .04530813098979288 |
+
+Both body/context modes share the encoder. Three horizontal shifts 0,-2,+2 and two modes per region, 18 dependent queries, all review-only. In all six tests of mL2 the expected provisional meju is not first; in all six uL2 tests the unsupported name ranks incorrectly and scores closer than mL2. Count mL3 separately rather than as a confirmed exact-form match. Audit additionally varied base context padding 0,3,5 and all nine rankings remained the same. The first discovery pad3 geometry guard failed before queries (153 context overlap pixels between uL2/mL3); pad1 at base had zero pairwise body and context overlap. This does not make regions or shifted calls independent. The two local stored prototypes and held-out mL3 retrieve a related visual form, not verified exact diplomatic reading; the editions distinguish meju and mêju and the structured-label correction A06 is pending formal Audit of Validation's response. No qualified historical admissions, automatic acceptance, retraining, writer count, actual linguistic reading or geographical conclusion. Hold the new Pazin witness and reverse comparison for their own independent reviews. Obtain independently adjudicated glyph/mark/word joins and shape-matched unrelated manuscript controls with unknown refusal and coverage; compare a separate geometric representation. No change to canonical map, model or dataset.
