@@ -35,3 +35,19 @@ Discovery 1100, Validation 1110 and Consolidation 1130 independently reproduced 
 ## 6. Remaining source gates
 
 The independently accepted scope is the design rank, evaluation semantics, bounded portable software replay and local source observations. The interactive material fit and historical/physical hypotheses retain their explicit limits. Actual original medieval Glagolitic source admission and independent historical recognition testing are ongoing separate GLAG-01 work; no new reading or source admission is asserted in this document. Preserve original-versus-later-copy dates, image rights and native geometry, diplomatic vs expanded text and holdout by source. No writer-count, language, geographical, dating or canonical decipherment update.
+
+## 7. The folio 68 preparation comparison changes the measured age, not the published calibrated parchment interval
+
+Discovery 1400 (c02607e4-b05c-8326-b3fd-7a9f7e002b41, completed 2026-12-05 19:16:08.023293 UTC), Audit 1445 (66020786-8fcc-8329-9b55-038da33af2ca, completed 19:57:33.515011 UTC). Original source: Greg Hodgins, NSF-Arizona AMS Laboratory, [17 February 2009 report](https://voynich.nu/papers/Carbon_GH_2009.pdf), pp1–3, p8 Fig7, p9 Tables 1–2. Audit independently recomputed the chronology; Consolidation checked the rendered table and plot and replayed the archived arithmetic byte-for-byte.
+
+| Leaf / laboratory ID | Solvent-extracted radiocarbon age (years BP, 1 SD) | Carbon-13 (per mille, quoted precision ±0.1) |
+|---|---:|---:|
+| 8 / AA84050 | 490 ± 37 | -22.6 |
+| 26 / AA84049 | 514 ± 35 | -23.3 |
+| 47 / AA84048 | 506 ± 35 | -23.0 |
+| 68 / AA84047 | 550 ± 35 | -22.4 |
+| 68 / AA84047 without solvent extraction (alternative, not fifth independent sample) | 488 ± 35 | -21.4 |
+
+Using weights w_i=1/sigma_i², mean=sum(w_i*x_i)/sum(w_i), standard error=1/sqrt(sum(w_i)), Q=sum(w_i*(x_i-mean)²): the four solvent-extracted values give 515.67517 ±17.73473 BP (Q=1.52203; nominal chi-square 3 df p=.67720). Substituting the no-solvent-extraction measurement for leaf 68 gives 499.75656 ±17.73473 BP (Q=.37980; p=.94438). Difference 15.91860 conventional radiocarbon years, not calendar years. The within-leaf 62 BP difference corresponds to 1.25259 standard errors under independent quoted errors; covariance unknown. Page 3's exclusion wording conflicts with its stated pooled mean; that mean matches the four solvent-extracted samples. The alternative is a sensitivity calculation, not a replacement recommended age or proof of contamination.
+
+The four solvent-extracted carbon-13 values span 0.9 per mille, while the two leaf 68 preparations differ by 1.0 per mille. The latter is a single preparation comparison, not a universal manufacturing correction. It limits naive geographical comparison without preparation-matched reference measurements, tissue/diet controls and sample-level uncertainties. The original IntCal04/OxCal 3.10 Fig7 interval remains 1404–1438 CE (95.4%; 1411–1430 at 68.2%). No new calibration, direct writing date, material provenance, or writer attribution is established. Newer parchment-manufacturing subgroup comparisons await separate independent Audit.
