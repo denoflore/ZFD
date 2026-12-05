@@ -53,3 +53,76 @@ GLAG-01-A01/A02 are response-ready, not closed. Original manifest's published-da
 Next: authenticate native source pixels and rights; independently adjudicate glyph, word and mark boundaries without seeing rankings, preserve competing readings, hold out separate manuscript/hand groups, preregister known/unsupported coverage and acceptance error, test separate geometric comparator. No inference of fatigue, intoxication, actual scribe count, geographical origin or Voynich reading. Preserve earlier PAL/SCR/PROD controls. No canonical decoder/map/model/data changes, no redistribution of images, checkpoints or private source archives.
 
 Source receipts (completed UTC 5 December 2026): Discovery 0100 7f691fab-caf0-8321-8413-895a29870719 (06:16:21.355537); Validation 0110 b6dc990a-5a48-832b-848e-30341b2391b8 (06:23:00.252618); Audit 0145 8ec68a48-1b6c-8324-b882-662503140b0b (07:00:21.263323); Validation 0210 e7639c1e-7270-8322-9d5c-04dc55d99ee3 (07:26:51.252483). Audit companion SHA-256 6d6741ad68cd39cf88cfd40c56d347bce2cb15b551f9a743aa89289bf6f84ae3; Validation companion SHA-256 06e74873a2eec600872eaf9fad4b5f7f9e76108ce619b968a5f9a8899e2d5326. Consolidation replayed archived numerical evaluation and source-gate scripts with exact output matches, not a fresh native model execution.
+
+
+## 3. Ninety repeated queries confirm the same wrong rankings; three audit corrections are accepted
+
+5 December 2026. Validation 0210 (run e7639c1e-7270-8322-9d5c-04dc55d99ee3, completed 07:26:51.252483 UTC) and Audit 0245 (8372474c-9d40-832f-99b0-eaa770ff2f75, completed 08:00:11.703409 UTC). The latter independently executed the original native learner and perturbation script, reproducing the full 90-call result JSON byte-for-byte, SHA-256 b7abdfcf6cb5c5908db0c1f7388cda69710ab616c0128092d29377acaf78aaa1. Script SHA-256 a859d6a6b5d71942f10b8618eb9f11ee9c4548b038e91fb6bb70c856eac6e99b. Consolidation replayed the archived analyze.py against the original numeric result and obtained exact matching output. No new weight training. Source, checkpoint, native runtime and five provisional full-word regions are those in section 2.
+
+For each of the five regions, evaluate the fixed memory at the original rectangle, translations left/right/up/down by 2 px, expansion and contraction of each edge by 2 px. Move body and context together, with 3 px context padding; two modes per condition. Four further context-only translations per region at fixed original body. Empty mark boxes are an explicit experimental convention, not evidence that no marks exist. No threshold learned from these queries.
+
+| Mode | Known-word forced top rank correct | Unsupported-word forced top rank incorrect | Review-only |
+|---|---:|---:|---:|
+| Body, seven conditions | 14/14 | 21/21 | 35/35 |
+| Context, seven conditions | 14/14 | 21/21 | 35/35 |
+| Context-only translations | 8/8 | 12/12 | 20/20 |
+
+All 35 paired body/context results agree; all 54 unsupported forced ranks are Fedriga. These are dependent queries of five regions of one witness, not 90 independent words or estimates of historical accuracy. The wrong u1 top candidate is closer than both correct known candidates in both modes under every one of the seven matched body/context conditions. Even replacing each region's distances by its worst observed distance leaves the following dominance:
+
+```python
+known=[(.1385320034473363,.13856503654357671),
+       (.16344273276656773,.10871206301544255)]
+unknown=(.05634875833000508,.07008340929167768)
+assert all(all(a<b for a,b in zip(unknown,k)) for k in known)
+assert 5*7*2+5*4==90
+```
+
+This rules out the sufficiency of a downward-closed gate using only those two worst-case distances on these selected provisional controls. It is not a rejection of other features or classifiers. All results require review; no automatic false reading accepted.
+
+Audit 0245 expressly accepts GLAG-01-A01 (full-word denominator), A02 (corrected provenance overlay; no qualified admissions), and A03 (conservative 1401–1600 physical-date envelope for R 4080). These scoped dispositions supersede the earlier pending statements in sections 1–2. Neither exact palaeographic dating nor independent glyph/word-label truth is established. The composition date 1288 stays distinct; R 4080 remains excluded from both early and bridge strata. No change to canonical map or decoder.
+
+## 4. A 1393 bridge witness exposes photographic and registration sensitivity, not physical ink change
+
+Discovery 0200 (33dda37e-d9c8-832c-82d0-db737fd3a2ac, completed 07:21:57.275897 UTC), Audit 0245 and Validation 0310 (4085c3af-da30-832d-93f7-d265688b935c, completed 08:17:28.742114 UTC). The original Glagolitic parchment, 35 x 12 cm, dated 15 August 1393, HAZU, is described in Ivšić/Bratulić/Ladić 2017, item 13 printed pp.34ff ([institutional edition p.73](https://dizbi.hazu.hr/d17b118n/main/r/oe/k1i/roek1iz726ar.pdf#page=73)). The physical witness is in the 1351–1400 bridge stratum, not the primary 1250–1350 cohort. Validation consulted indexed edition text and identified the Lika rather than Herzegovinian Počitelj context ([Meric 1986, Filologija 14, pp.9–18](https://hrcak.srce.hr/file/271291#page=2)). Geitler's [1883 facsimile, PDF p.255](https://archive.org/download/diealbanesische00geit/diealbanesische00geit.pdf#page=255) is a photograph published long after the act, not a modern direct calibrated scan. Audit and Validation inspected archived photographic pixels and registration; fresh web PDF rendering was unavailable. No rights to redistribute raw pixels established. This is a distinct physical witness from GL I-1, not a proven distinct hand.
+
+Native experiment archive SHA-256 8cacfdac8c3155bbf1ecb05b023ddc8a97a2512e5598ac3c36214f50aa08958b, 36,233,671 bytes; Audit and Validation independently checked 32/32 manifest payloads. The 4422 x 3309 decoded JP2 PNG hash is f5c77bd498409d50025329a1b845f581cdfc2f7e66b8ca4cef1865ccc27c0123; PDF composite hash 6447dfaa613060009fe5b40c12c954bd17b2717276ccd9bd2021cdc9544cd356. Same plate, different digital representations. The seven provisional normalized word regions below use full-page half-open XYWH. The critical edition supplies candidate text order; the pixel joins, diplomatic labels and actual marks remain unadjudicated.
+
+| Region | Proposed identity | XYWH |
+|---|---|---|
+| b1 | Mi | 490,343,134,90 |
+| b2 | Tomaš | 632,341,225,105 |
+| b3 | i | 863,405,47,32 |
+| b4 | Butko | 913,351,149,102 |
+| b5 | krbavski | 1061,360,296,98 |
+| b6 | lički | 1370,371,185,92 |
+| b7 | buški | 1566,372,163,90 |
+
+b2 intersects damage and b6 includes adjacent strokes. Audit independently replayed original bridge_test.py (output SHA-256 95f2105a515eb40b71e812b426b95797b2816f46832554b6b94cf83476dd3b84). Validation independently implemented native replay in isolated temporary copies: 14 frozen-memory and 42 provisional ranking lists match exactly (maximum distance discrepancy zero), 2/2 restart comparisons. Runtime Python 3.13.14, Torch 2.12.1 CPU, OpenCV 4.13.0, NumPy 2.5.0. Same checkpoint as section 2. Frozen old vocabulary forces incorrect candidates for all 14 calls; 6/7 paired agreements, review-only. New isolated provisional b1/b4/b7 stores give 12/12 correct transformed-duplicate ranks on PDF and +1 px views, plus self matches, not independent repetitions. The 24 forced ranks on unsupported regions in the new stores are wrong. The b3 candidate changes with rendering/shift. No qualified label admissions, no weights changed, no reader accuracy or person-count inference. The exact native replay is independently accepted as computational evidence in Audit 0245 and reproduced in Validation 0310; Consolidation inspected numeric receipts and verified their consistency, not a fresh native pixel/model execution.
+
+### Threshold reversal and overlapping crops are measured limitations (GLAG-01-A04/A05 remain open)
+
+Audit detected a misleading generalization of the threshold-100 coverage result and a crop-independence defect. Validation independently recomputed 7 rectangles x 8 thresholds x 49 shifts (dx,dy=-3..3), matching all 56 archived count/extrema rows exactly. For encoded RGB use integer luma 2126R+7152G+722B and dark iff strictly below 10000t. In b3 (1504 pixels):
+
+| t | JP2 count | PDF count | Relative difference | Absolute difference (percentage points) | Shifted count difference range |
+|---:|---:|---:|---:|---:|---:|
+|100|180|258|+43.3333%|+5.18617|+41..+79|
+|140|292|280|-4.1096%|-0.79787|-44..+13|
+|160|356|280|-21.3483%|-5.05319|-108..-51|
+|180|534|280|-47.5655%|-16.8883|-286..-229|
+
+At t=100 all seven nominal differences are positive; six stay positive under every shift. At t=160 all seven are negative under every shift. No general sign across thresholds. Audit reported local correlation maximized at zero shift; Validation did not independently recompute that correlation. This is encoded image sensitivity, not calibrated reflectance, ink quantity or condition of a historical person. Physical registration and source quality remain unresolved.
+
+Audit and Validation independently verify b4/b5 share 93 body pixels and 693 context pixels with 3 px padding per edge. Validation also counted respectively 3/4 and 27/37 shared dark pixels in the JP2/PDF images at threshold 100; b3/b4 share 114 context pixels with zero dark pixels in either. Geometry can be reproduced without the source images:
+
+```python
+def overlap(a,b,p=0):
+    x,y,w,h=a; X,Y,W,H=b
+    return max(0,min(x+w+p,X+W+p)-max(x-p,X-p))*max(0,min(y+h+p,Y+H+p)-max(y-p,Y-p))
+b3=(863,405,47,32); b4=(913,351,149,102); b5=(1061,360,296,98)
+assert overlap(b4,b5)==93
+assert overlap(b4,b5,3)==693
+assert overlap(b3,b4,3)==114
+assert overlap((0,0,1,1),(1,0,1,1))==0
+```
+
+Preserve original coordinates and explicitly disallow independent-crop evidence or data leakage claims of independence; no invented replacement boxes. These source-bound negative controls were independently measured by Audit and Validation; A04/A05 corrections are response-ready, not formally closed. Audit must recheck the specific response, and independent blind boundary adjudication and disjoint source-group holdouts remain required. Additional equal-count mask and histogram-correction tests from Validation 0310 remain pending Audit review; the later Bribir experiment likewise awaits independent review. No raw images, private archives, checkpoints, training records or canonical changes are published here.
