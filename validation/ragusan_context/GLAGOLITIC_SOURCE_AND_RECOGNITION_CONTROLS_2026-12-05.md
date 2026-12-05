@@ -425,3 +425,42 @@ Independent Audit 1445 expressly accepts A18-BYTE-ADMISSION, R03-REPLAY-UNICODE 
 A18-LABEL-PIN remains a separate open issue: changing a label while preserving source bytes passes the byte-only guard. Audit proposed an independent annotation registry and reproduced a valid annotation plus 15 deliberately corrupted fixtures rejected; Validation 1510 (9f6e3863-2220-8329-a4e6-e1abddecd230, completed 20:22:11.041688 UTC) independently reproduced these controls, then proposed a combined guard after finding separate guards could accept inconsistent source/annotation records. That new joint correction awaits Audit; do not promote it as accepted or as evidence of actual historical mislabelling. Require verified source and annotation joins, independently authenticated review receipts, disjoint physical manuscript families and genuinely adjudicated historical labels before training admission.
 
 No canonical map, decoder, dataset, model or writer-count claim changes follow. The source study for section 18 is [Kuhar and Medved 2021, pp461,469,477](https://hrcak.srce.hr/file/390579); the date erratum above responds to CONS-1430-DATE, with final Audit acknowledgement pending.
+
+
+## 23. Re-encoding the reference gallery improves three exposed rankings; matching query representations is not the demonstrated cause
+
+5 December 2026. Independent Audit 1545 (e874a03b-de28-8322-8e06-feec3b284054, completed 20:55:00.073137 UTC) independently executed all four R05 archived experiment scripts; complete result bodies matched apart from elapsed times. R05 archive SHA-256 82c22e05044f31d5d6e4f2f195728fc20ff80102ee246d62b92f5ec5b576bc24. Frozen context schema palaeolab.context.v3.0.0 (2308 dimensions). Historical sources: Čunčić (2004), [original study](https://hrcak.srce.hr/en/file/18585), Nin p186 fig2 and Vrbnik MR180 f31d p191 fig8, fifteenth-century comparators. Seven exposed Nin candidates plus five provisional Vrbnik pause candidates, not a prospective independent historical test.
+
+Correct first-ranked candidates (of 12) in the complete factorial comparison:
+
+| Reference gallery representation | Full query | Body/context query | Body/context/marks query |
+|---|---:|---:|---:|
+| Full | 8 | 8 | 8 |
+| Body/context | 11 | 11 | 11 |
+| Body/context/marks | 11 | 10 | 11 |
+
+PF04-MATCH-GALLERY: the body/context gallery gives the same correct IDs under every query policy (2/2 insertion, 1/1 ot, 8/9 pause). The full/full condition gives 2/2 insertion, 1/1 ot, 5/9 pause; marks/marks gives 1/2 insertion, 1/1 ot, 9/9 pause. Constant pause predicts 9/12 overall and 5/5 Vrbnik candidates. Re-encoding the reference gallery is sufficient for the measured gains in this experiment; matched query/gallery policies alone are not the established cause, nor does explicit mark information improve the pooled count. This is a correction to the causal interpretation, not a new model training or historical reading result. The stronger mark-channel intervention requires its own independent validation.
+
+## 24. Source-frame context removes crop-boundary inconsistencies but does not identify writing
+
+Audit 1545 independently reproduced the fixed-source-mask diagnostic on 32 regions (Discovery v0015); Validation 1610 (fe0a20b8-cce4-8320-8d47-06b571af3f86, completed 21:20:01.867271 UTC) and Audit 1645 (afb39cc1-cdc8-832d-866d-6ab581ac1443, completed 21:57:36.311168 UTC) independently reproduced its transfer to five further regions. First source: Badurina-Stipčević (2009), [original edition](https://hrcak.srce.hr/en/file/74062), pp70,71,73: First Vrbnik Breviary f258 (13th/14th century, exact primary-cohort membership uncertain), Vitus of Omišalj f421 (1396 bridge), editio princeps f177v (1491 print control with handwritten marginalia). Second source: Marinka Šimić, [Ljubljanski fragment glagoljskoga brevijara](https://hrcak.srce.hr/15070), Slovo 52–53 (2002–03, published 2004), pp5–26, p19 transcription and p23 photo, NUK R 18.370, late thirteenth/early fourteenth century by palaeography/language; reuse in a 1508 Senj printed book is not original production provenance. Publication reproductions, not original-resolution archival digitizations.
+
+Compare identical crop pixels classified in isolation versus the full source image, retaining exact source coordinates. Use the same fixed 35-pixel adaptive threshold kernel and source-edge policy; pad the crop by the stated halo, classify, and crop back to the original window. Count XOR differences with the full-page mask, not only differences of total ink counts.
+
+| Margin (pixels) | First 32 regions | Five Ljubljana regions |
+|---|---:|---:|
+| 0 | 974 | 567 |
+| 2 | 597 | 407 |
+| 4 | 331 | 211 |
+| 8 | 44 | 51 |
+| 16 | 0 | 0 |
+| 17 | 0 | 0 |
+| 24 | 0 | 0 |
+
+All 35 Ljubljana halo measurements independently reproduced; 16 pixels is empirical, 17 is the radius for this kernel under matched boundary handling. The 1,541 summed initial XOR decisions are dependent pixel observations, not independently labelled handwriting. Audit independently replayed the Ljubljana stored-vector rankings: body/context encoders each 1/3 provisional words, foreground-count and constant majority 2/3, pixel XOR 1/3. Validation additionally executed fresh encodes; Audit’s fresh word encode attempt failed shell quoting and should not be described as a fresh encoder replay. No cross-gallery/test crop overlap even with halo, but gallery-gallery and query-query overlaps exist and all five crops are on one page; not independent family holdout. Native source archives SHA-256 433164af08c802a398a2bfcff2c91b410cfa65bdb7092689f723ad598915378c and af1b051434a38e4f85ebb26940869bfee14028c8e938163beb0257076aeaa338. A13: accept the source-frame consistency correction within its tested computational scope; actual ink identity, historical word reading, faint strokes, role labels, and production integration remain unresolved.
+
+## 25. Organized false marks defeat a spatial diagnostic; joint lineage safeguards reject eleven tested inconsistencies
+
+Audit 1645 independently replayed Learner R06 (native archive SHA-256 a1523ebc152a7ebe1c5501d4cdffb3a3eb8d67e7f629c1da00f52e7e91014aec), matching three complete result objects apart from elapsed times and two restart checks. On the Nin ot3 source crop in section 20, both spatial diagnostic flags pass for the original and three simulated fading conditions (4/4), fail for 13 initial destructive controls (including randomized light and same-histogram scrambles), but pass for both deliberate false marks (localized rectangle and stripes), also retaining the ot candidate without the original mark. All 37 historical-region conditions (36 unique after overlap), including apparent unwritten regions, reached the permutation floor p=.005 with 199 permutations. Spatial coherence against shuffled pixels is not a probability of ink. A13-MARK-CHANNEL remains open; this diagnostic is not an acceptance gate. Require independent physical ink/non-ink/uncertain annotations, decoration, damage, structured texture, real faint marks and disjoint physical families. No historical or automatic admission conclusion.
+
+A18-JOINT-LINEAGE: Audit 1645 expressly accepted the combined source/annotation guard after Validation 1610 independently replayed the original correction. Consolidation reran the archived isolated test_joint_bound.py fixture: 2/2 valid or omitted-lineage positive cases retained, 5/5 contradictory split/family/parent/type cases and 6/6 original wrong-source/digest/cohort/receipt/byte cases rejected; immutable returned bytes and caller mutation checks pass. Bind source bytes and annotation receipt to independently pinned source identity, family, parent and split, rejecting contradictory provided lineage instead of accepting each guard separately. This supersedes section 22's pending disposition only for the isolated joint software fixture. A18-LABEL-PIN production integration, reviewer authenticity, derivative/source joins, true historical annotation and physical-family independence remain open. No code, checkpoints, private/restricted images, canonical decoder, character map or dataset changes; no new provenance or writer count.
