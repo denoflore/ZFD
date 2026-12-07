@@ -1148,3 +1148,57 @@ PF37-SPLIT-TRANSITIVE: even the corrected pairwise gate can miss a dependency th
 On the actual inventory, 181 nonempty typed-field visits (12 image,163 family,0 hand,0 sheet,6 text ancestry), 23 graph components (not manuscript count), versus 15,225 possible unordered pairs. These are distinct operation counts, not measured wall-time acceleration. All 12 Kraków photos are in one component, all 12 rotations refused; no actual independent historical positive. A conservative veto can overconnect provisional relations or miss absent relations; source authority, complete as-of inventory, rights, source revision and actual loader controls remain mandatory. This new component correction is an independently replayed experimental reference, pending assigned Audit acceptance and owner integration. R37 detached state was independently replayed by Validation (175 records, 222 demands, 90 role/time checks, prior exact), not live deployment or historical literacy. No new labels or weights.
 
 Source-run provenance (UTC completions 7 December 2026): Discovery v47 f585c042-f9b8-832b-97ca-f24983ec46cf 04:16:43.295199; Audit2345 2e06c0c5-533c-832e-b57e-50c6073ae269 04:58:04.558107; Validation0010 5b928842-21e4-832c-bb3c-89de1c41623b 05:21:15.088703. Audit archive SHA-256 37b48f437c60dc74f67b17bbba037f8b5e919290bd59a9dcef9663f53122bff5; Validation archive SHA-256 8bb38b0420ee98e88f6697fe38318e512ef7ecc766349c88e38be6bbb64bfb25. Discovery v48 received separately, awaiting assigned independent source qualification. No changes to canonical decoder, map, datasets, executable code, weights, restricted images, writer count or geographical claims.
+
+
+## 122. Twelve manuscript-based scholarly corrections are confirmed, but their exact pixel joins remain unknown (7 December 2026)
+
+Leszek Moszyński (1971), [Liturgia słowiańska i głagolskie zabytki w Polsce](https://hrcak.srce.hr/13990), Slovo 21, pp255–273, pp270–271 n67. Discovery v48 recovered the source. Audit0045 and Validation0110 independently inspected both original footnote pages, including the author's explicit statement that the Kraków manuscript rather than photographs underlies these corrections. Validation verified the native archive's 29 manifested members; original PDF SHA-256 78b60351c27275bb4c8a1179ed75a2fe12ef17ad642adda953783d949715c946. Consolidation verified both portable reports, source receipts and the original Discovery package; not a new inspection of the original manuscript or a third native page extraction.
+
+| Correction category | Edition locations (not modern image indices) |
+|---|---|
+| Visibility | I6, VI8–9, VIII6 |
+| Written marks | I7, III3, VI5 |
+| Letter sequences | I10, II2, III11, IV9 |
+| Expressly uncertain | V5 |
+| Modern printing fault | II10 |
+
+Twelve loci, thirteen nominal line slots. Preserve uncertainty, physical visibility, editorial expansion and print errors separately. Moszyński also reports thinner middle palimpsest parchment and inability to read the erased writing; no thickness measurement or undertext identification follows. Compare Čermák 2020 pp11–12, whose observation of a small readable portion need not contradict the earlier observer under different conditions. Vašica's original edition (Slavia XVIII, 1947–48, pp111–137, especially pp116–120) and exact joins to modern photograph indices remain unavailable; do not guess joins to Kuhar Table 7 (§119). No new diplomatic labels, rights clearance, independent reader accuracy or Voynich inference.
+
+## 123. Changing photographic measurement boundaries changes the preferred parchment pairing
+
+AUD-0045-V48-LUMA-TIE: Audit identified a floating-point tie defect; Validation0110 independently reproduced the correction and extended it. [BJ Rkp. 5567 I](https://jbc.bj.uj.edu.pl/dlibra/publication/167675), original photographs 4–7, same polygons as §120. Calculate integer luminance 299R+587G+114B (not calibrated reflectance), inclusive percentile membership. At square erosion width 43 px, two mathematically tied pixels in photograph 5 were excluded by the earlier floating calculation (253573→253575); the other three counts remain 252142,233595,229305. Corrected bright-quartile mean-RGB pair costs 29.953125676773,29.582752417791,30.841286786766, compared with earlier 29.953122974592,29.582632037313,30.841402396078; preference unchanged. Order: 4–5/6–7, 4–6/5–7, 4–7/5–6.
+
+Validation's fifteen comparisons use erosion widths 21,43,65 px and five metrics: median/p90 luminance, mean RGB among pixels at or above luminance q60/q75/q90. Sum absolute luminance differences or Euclidean RGB differences across both pairs. Lower cost wins; all three possible pairings retained.
+
+| Metric | Geometry-supported pairing wins (of 3 widths) | Competing pairing wins |
+|---|---:|---:|
+| Median luminance | 3 | 0 |
+| p90 luminance | 0 | 3 |
+| RGB q60 | 3 | 0 |
+| RGB q75 | 1 | 2 |
+| RGB q90 | 0 | 3 |
+| Total | 7 | 8 |
+
+The third pairing wins none. Consolidation recalculated all 15 argmins from the 45 archived costs. Native source measurement was independently executed upstream, not rerun here. These are repeated processing conditions on four photographs, not independent material trials or probabilities of identity. Preserve §116 optical contradiction and §120 geometry; no chemical, physical-face or provenance identification. Require calibrated reflectance, independently adjudicated recto/verso and prospective unrelated controls.
+
+## 124. Empty recurrent features change real manuscript predictions; separate processing remains the exact reference
+
+PF38-READER-FEATURE-PADDING / VAL-0110-R38-RECURRENT-BOUNDARY. External Rabus pretrained CRNN-CTC reader, revision b76c8f5658eb7614e1e1e6e6785c60b95d799a5c; weights SHA-256 ee2544d9f8e5de7bf9c153834bc02dd8d122315920851993f91fe7c8d152e613; 5,328,869 parameters, strict weights-only load, PyTorch 2.12.1 CPU. Eight exposed body regions from BJ Rkp. 5567 I photos 6 and 11 (four each). Audit0045 independently reproduced 40/40 existing prediction comparisons including fingerprints, with surrounding handwriting and padding changing 8/8 predictions, mirrors yielding text 8/8, blank controls empty 8/8. Not gold readings or independent family holdout.
+
+Validation0110 froze the original CNN features (146,199,204,248,171,230,231,257 steps), appended/prepended zero vectors to the unchanged tensors, ran three-layer bidirectional recurrence, trimmed to the original interval and applied the same 77-position raw CTC greedy receiver. Original logprob hashes matched 8/8. Changed rendered sequences (out of eight) for left/right/both: 1 step 3/6/7; 4 steps 5/8/8; 16 steps 5/8/8. Two-sided 16-step intervention changes 41 argmax frames; one changed frame lies 113 steps from nearest original boundary. Strip the added features before recurrence to restore 8/8 original logits exactly; downstream masking cannot undo hidden-state changes.
+
+Same eight feature sequences, five timings after warmup per method, same CPU two-thread process, recurrence and output only (CNN/I/O/loading excluded):
+
+| Processing | Changed rendered sequences | Changed argmax frames | Bit-exact logprobs | Max abs logprob difference | Median ms |
+|---|---:|---:|---:|---:|---:|
+| Separate | 0/8 | 0 | 8/8 | 0 | 109.6605 |
+| Dense padded, trim afterward | 7/8 | 26 | 0/8 | 23.29605865 | 192.8693 |
+| Packed valid lengths before recurrence | 0/8 | 0 | 0/8 | 0.00002312660 | 314.3269 |
+
+Consolidation verified source code and portable native execution receipts, recomputed medians, argmax totals and 2.86636 packed/separate ratio, not new native inference. Preserve separate inference as exact reference; packed remains a candidate, not bitwise equivalent, trained or deployed, and the CPU result does not establish GPU or end-to-end throughput. Require actual length-aware training/alias objective, matched gradients, restart and family-held-out readings with source rights and independent labels. No reading-accuracy claim.
+
+## 125. Binding training partition identity at entry prevents lazy replacement in the tested gate
+
+AUD-0045-R38-PARTITION-REBIND. Audit isolated the actual R38 failure and corrected it; Validation0110 independently replayed the exact replacement. Original admission_r38.py SHA-256 c384261d3fffef5c1d8fb8afa6de10dedc758dec82645c8e3cb09fc566398fff; corrected admission_r38_corrected.py SHA-256 56d6d3e5b1636ba98dd94f322a26b3ab0c54d6c6dfb92f0f15803f1f64f3b971. Consolidation reran test_mapping_capture.py and test_admission_r38_overlay.py from the pinned Audit archive, both exit zero. Construct an initially empty or family-dependent validation/holdout group, then substitute the later group's reference while the training iterator is being consumed. Original falsely accepts 4/4, corrected 0/4. Bind all three call-entry references before iteration and reject mapping replacement during capture. Four valid controls retained, 28 empty arrangements refused, 66 same-manuscript pairs and 12 rotating actual splits refused, eight-crop split refused; as-of future bridge/known bridge and interrupted/oversized input controls preserved. Original R38 detached state replay upstream retains 175 previous records, 206 current records, 256 demands, 155 role/time checks and zero qualified reading joins. This is bounded isolated gate evidence, not actual loader enforcement, concurrency safety, source authority, training admission or live integration. Keep AUD-2245-R36-SPLIT-EXECUTION and VAL-2310-R36-SPLIT-AUTHORITY open; owner integration and later independent Audit required.
+
+Source-run provenance (UTC completions 7 December 2026): Discovery v48 9328957c-49d0-8322-8c84-a3640b4436e8 05:13:46.746777; R38 0ff4c607-6b98-8327-acce-c68dba4b1291 05:35:02.228236; PF38 0534d45f-c0c4-832d-89a5-d8b778e13dfc 05:57:54.023324; Audit0045 b375fd69-6bf4-8325-ab67-12403ac05275 06:00:25.050473; Validation0110 1bf20685-643c-8323-becf-e483a73b585d 06:21:43.506604. Audit archive SHA-256 754afadc287eec6f56675b38d7a908660396c47a8c921d569cfd693cffce3505; Validation archive SHA-256 7b3e63ef06276d429b2029ab253a9352e00f6fb0af570f7e93df817ef06835e8. Discovery v49 received separately, not yet independently qualified. No canonical decoder, map, dataset, executable code, weights, restricted pixels, writer count or geographic claim changed.
