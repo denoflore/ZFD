@@ -2184,3 +2184,60 @@ Validation restored actual R73 graph with pinned R71/R72 parent and nested older
 At ten hops full returned projection already equals the exhausted result; at eleven even found-record count equals it. Current cap16 adequate for this graph, not a general bound or evidence of incorrect current historical answers. Bind partial/exhausted state, blocked reasons, source authority and required dependency closure to projections; test new beyond-cap dependencies with equal operation budget and actual withdrawal. This new issue remains open. No deployed integration, historical label, neural training, universal runtime/completeness or proven origin claim.
 
 Source completed runs, UTC 8 December 2026: CONS1130 7d9d1a46-5df0-832c-8abd-af307b633768 16:43:17.958834; Audit1145 1370e399-8ad0-832e-8c30-6a44f21f5cd1 16:56:07.838606; Discovery LIV28 f0190d5a-9bec-8322-9919-ad4a2bf01ee3 17:12:52.868058; VAL1210 315256d0-3ea0-832c-a933-09db6b6f674c 17:22:52.132886; Learner R73 d8810ccd-d6f4-832f-8ac3-3fb98223911a 16:38:18.836600 (upstream coordinator receipt). Six portable packets, 98 manifested payloads verified and six embedded reports byte-identical; PF73 is saved source material, terminal completion timestamp not independently confirmed. No changes to canonical map, decoder, datasets, labels, live weights or restricted source images.
+
+
+## 260. One candidate sheep specimen's skin and parchment isotope readings reverse exactly between publications
+
+8 December 2026. Discovery and independent Validation compared Doherty's [2018 doctoral thesis](https://etheses.whiterose.ac.uk/id/eprint/20727/), Tables 5.3 (pp.69–70) and 6.4 (p.85), with [Doherty et al. 2021](https://doi.org/10.1080/20548923.2020.1868132), Table 2 (p.5). Consolidation inspected the original rendered key rows and replayed the archived numerical implementations in ordinary and optimized Python.
+
+| Measurement (‰) | Thesis JSK21 | Article SH21 |
+|---|---:|---:|
+| Skin carbon | −25.3 | −24.8 |
+| Skin nitrogen | 8.9 | 8.5 |
+| Parchment carbon | −24.8 | −25.3 |
+| Parchment nitrogen | 8.5 | 8.9 |
+
+Both pairs reverse exactly. Nitrogen change switches from −0.4 to +0.4‰, carbon from +0.5 to −0.5‰. The earlier values recur in thesis Table 6.4. This candidate correspondence is not an authenticated laboratory crosswalk.
+
+Reproduce by transcribing the 51 specimens' four rounded values into integer tenths of per mille. For each pair take the smaller ordinary four-coordinate L1 distance or L1 distance after exchanging skin/parchment pairs. Restrict to matching species and preparation-method groups; use minimum-cost one-to-one assignment (SciPy linear_sum_assignment), not specimen ID or row order. All 51 proposed correspondences are recovered: 45 exact ordinary matches and one additional exact reversed match. Total minimum cost is 15 tenths versus 33 ordinary-only. Forbidding any chosen edge increases the optimum by at least 8; forbidding JSK21/SH21 increases it by 16. Reversed candidate pair cost 0, nearest competing pair 8, unreversed candidate 18. Uniqueness is conditional on this rounded constrained model, not physical specimen identity. Preserve other differences, including candidate second GSK0/GT02 parchment carbon −24.5 versus −23.5‰ and thesis JSK26 age 12 versus 120 months. The thesis describes Table A.1 on p.149 but underlying rows were not recovered. Obtain original worksheets, unrounded replicates, specimen crosswalk and calculation definitions.
+
+## 261. The later nitrogen count matches the earlier table, but the later percentage matches the newer table
+
+Recompute nitrogen changes as parchment minus skin from paired rounded measurements. The candidate reversal accounts arithmetically for the one-count increase in both categories.
+
+| Quantity | 2018 paired table | 2021 paired table | 2021 discussion |
+|---|---:|---:|---:|
+| Positive nitrogen differences | 45 | 46 | 45 |
+| Differences strictly >0.2‰ | 24 | 25 | 24 |
+| Above-threshold share of 51 | 47.06% | 49.02% | 49% |
+
+AUD-1245-PARCHMENT-DENOMINATOR: 24/51 = 47.06%; 24/45 = 53.33%; 24/49 = 48.98%, but a 49-specimen denominator is unestablished. The thesis discussion gives 47 and 29, while its separately printed difference columns give 40 positive, 19 above threshold and 12 equal to threshold. Distinguish those from differences recalculated from the paired columns. In the later table 12 rounded differences equal 0.2‰; original precision matters. Mixed-version arithmetic is a testable explanation, not proof of an editorial error or which measurements are correct. The conditional same-summary rounding conclusion in §257 remains valid. The candidate two calf specimens are both younger than one month; the later paper describes Vienna procurement, not proven birthplace. No geographic classification of MS 408 follows. Require original worksheets and independently sampled dated known-origin calf reference material. Audit response ready, subsequent acceptance pending.
+
+## 262. Medieval mirrored writing on binding paper supplies a historical control for separating original marks from transfer
+
+Vlašić-Anić (2020), [original investigation](https://doi.org/10.5507/bo.2020.023), pp.109–112, describes Croatian Glagolitic homiliary FgCap VlaThem, attributed early-to-mid thirteenth century: two parchment leaves cut from one bifolium, and two mirrored impressions on binding paper (1ab recto and 2cd verso). Consolidation and Validation inspected the original descriptions. Host book printed in Venice in 1542, Rijeka Capuchin library, Lett. R Fila VII Np.124. The attributed interval straddles the primary comparison window's earlier boundary; host printing date is not writing date.
+
+The author describes black initials with red outlines, doubled verticals and four V initials approximately 30 mm versus ordinary writing approximately 3 mm (1b15, 1c25, 2c26, 2d26). Proposed common illuminator with the Kukuljević fragment is an attribution hypothesis, not independent scribe-count evidence. No full registered archival images recovered, no established pigment chemistry, stroke order, diplomatic readings or common writer identity. Original/transfer pairs are dependent evidence; keep them in the same training/holdout family. Require rights-cleared masters, mirrored/unreflected registrations, unrelated leaves, independently located landmarks and same-motif different-production controls. No claim that MS 408 shares this writing system or transfer process.
+
+## 263. Finding every record does not certify investigative closure; the detached repair rejects the tested false certifications
+
+AUD-1245-R74-RESTORED-CLOSURE (Learner owner; Validation independently tested; subsequent Audit acceptance pending) extends VAL-1210-R73-PARTIAL-PROJECTION (§259). In the archived R74 graph with 174 records, 11 hops reached 156 with 60 blocked expansions; 12 reached all 174 but seven expansions remained blocked; 13 exhausted the tested required relationships. Erasing the saved blocked-expansion list can otherwise certify unfinished work. The isolated repair reconstructs required relationship closure including completed empty-result searches. Independent Validation and Consolidation executed the archived adverse harness against original and fixed implementations in normal and optimized Python: false closure certifications 7/12 before, 0/12 after, all three legitimate controls preserved. Archived parent chain included. Finite graph, detached implementation, not a universal completeness or termination guarantee, live integration or historical reading claim.
+
+## 264. Correct answers and complete relationship closure can coexist with false computational cost counters
+
+VAL-1310-R74-COST-AUTHORITY (Learner owner; Validation and Audit review). The corrected R74 archived investigation recorded 198 search calls, 174 record visits, budget 512. Altering saved counters without changing completed relationships or answers leaves closure acceptance unchanged. Consolidation independently restored the same parent chain and replayed Validation's exact extension in both Python modes.
+
+| Altered state | Searches | Visits | Completeness accepted |
+|---|---:|---:|---|
+| Original | 198 | 174 | Yes |
+| Search counter erased | 0 | 174 | Yes |
+| Visit counter erased | 198 | 0 | Yes |
+| Both erased | 0 | 0 | Yes |
+| Search erased, budget set to 1 | 0 | 174 | Yes |
+| Visit counter inflated | 198 | 999999 | Yes |
+
+Adversarial saved-state changes, not observed deployed corruption. Semantic closure remains supported within scope; it does not authenticate computational cost. Require separately pinned authorization/budget and durable monotonic operation receipts across restore/reuse, reset/stale/inflated-counter/budget substitution tests and actual resource measurements. No efficiency improvement claimed. Eleven prepared historical line/context exercises are not eleven independently adjudicated readings. No new labels, weights or live installation.
+
+Audit1245 accepted AUD-1145-LIV-PAIRED-EFFECT and the scoped FOJLIV source-authentication correction (§§254,258), plus the conditional rounded-count finding. New closure and cost issues remain open.
+
+Completed source runs, UTC 8 December 2026: CONS1230 3e676dc1-9d80-8323-b74a-184d97fc25aa 17:34:55.512709; Audit1245 ec1f1731-a8ec-8325-80c0-44ebfae4bd5d 17:55:43.654889; Discovery1300 39ffb02a-9d9c-832d-ac4c-1853eb8e2156 18:09:32.727584; Validation1310 99e00d68-87c8-8323-ac2d-eee7ef7d8d83 18:24:01.442125. No canonical map, decoder, data, rules, labels, model weights or restricted source pixels changed.
