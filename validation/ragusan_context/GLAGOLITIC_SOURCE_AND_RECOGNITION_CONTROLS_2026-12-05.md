@@ -2116,3 +2116,71 @@ Original portable reproduction used Python assert for its source digest and open
 Audit1045 independently accepts AUD-0945-R71-ACTIVE-SET-COMPLETENESS in detached four-fit scope and VAL-1010-R71-ACTIVE-AUTHORITY-PIN in actual detached R72 tested scope, including normal/optimized exact outputs: 6561 valid and 58975 invalid active/received combinations, zero oracle disagreements, 255 substituted and 256 stale receipts refused. Prior transitive correction carry-forward accepted within tested scope; R72 graph normal replay retrieved 149/149 records, 133 prior +16 new, 173 initial searches, zero repeat unchanged searches, 21 interventions. Finite hop cap raised from nine to twelve after observed 131/149 retrieval; no universal completeness, complexity bound or learning claim. Do not duplicate prior §§246–248 as a new scientific discovery. Durable independent authority, monotonic cuts, actual cumulative neural checkpoint and learning credit remain unresolved; no deployed integration, new weights or historical labels.
 
 Source runs (8 Dec 2026 UTC): Discovery FGLAB3 4abde13e-123c-8320-bfde-e078e68282cb completed 15:22:50.295993; FOJLIV b466e0b1-c830-832b-8250-7bb14a3f9253 completed 16:05:19.561890; Audit1045 6d4e3b7a-ccdc-8323-b5b9-87e73c7527d9 completed 15:58:11.366781; VAL1110 48997434-8d8c-8321-a9db-7029d0fa447f completed 16:15:54.307713; preceding CONS1030 764b0cdb-bff8-8321-929b-988851e8e9bb completed 15:37:55.718210. Five portable packages verified, 55 outer manifest payloads, embedded reports byte-identical. No core claims, decoder, data, labels, images, rules or model weights altered.
+
+
+## 254. Filling holes improved every paired silhouette score, but the typical improvement was below half a percentage point
+
+8 December 2026. AUD-1145-LIV-PAIRED-EFFECT (Validation and Consolidation): clarification to §250, not withdrawal of its arithmetic. Audit and Validation independently recovered the original 50 rows (native liv-independent.json SHA256 3281b67824246b579abc3173e977b493b07871d1ff487500601c82c8f67653a0); Consolidation independently checked that exact file digest and recalculated paired statistics directly using PowerShell on the native archive. For each of 25 threshold pairs per normalization, calculate 100 × (filled-reflection IoU minus ordinary-reflection IoU), then take the median. Contrast that with 100 × (median filled minus median ordinary). They are distinct estimands.
+
+| Normalization | Positive pairs | Difference of medians (pp) | Median paired gain (pp) | Paired range (pp) |
+|---|---:|---:|---:|---:|
+| Aspect preserved | 25/25 | 4.572649 | 0.399492 | 0.041109–12.467825 |
+| Square | 25/25 | 4.784477 | 0.485358 | 0.111065–17.336988 |
+
+For aspect-preserved masks, median paired gain at candidate thresholds 190/205/220/235/245 is respectively 12.4476/4.8930/.3995/.1051/.0841 pp; square 17.2677/5.1489/.4854/.1873/.1346 pp. The larger difference between marginal medians must not be described as the typical within-condition effect. All 50 are repeated conditions on one leaf; no independent-specimen count or significance claim. Some filled holes are segmentation artefacts. Preserve physical landmarks separately, and use matched unrelated leaves and predeclared held-out damage controls. Audit response ready, subsequent independent acceptance pending.
+
+## 255. The wrong Livno column can match both the number and the vertical positions of the expected writing lines
+
+Marinka Šimić, [Livanjski glagoljski fragment brevijara](https://hrcak.srce.hr/file/50095), Slovo 58 (2008), printed pp.146,174,182 (PDF indices 9,37,45), directly inspected in rendered form by Consolidation. The edition discusses superscript ot and locates Otpusti at line 28 of column 1c. Figure 2 depicts the 1c/d face including a decorative initial. This is a late-fourteenth-century bridge witness, not a pre-1350 specimen. Exact stroke-to-edition attachment remains unadjudicated. See §§250–251 for source and physical context.
+
+Discovery LIV28 reused embedded image xref139, 472×637, SHA256 a96731e89caf4261d5a612537ba3d7b7619525135ad06b89a53b2dd961b5134b. Arithmetic mean RGB intensity, vertical 80th percentile local background over 13×1, positive residual, average across x, Gaussian sigma1, peak spacing9 pixels, prominence1/2/3/4. Three intended x windows 165:300,150:295,180:295, y365:480, 12/12 return seven rows; wrong x320:460 4/4 and upward shift y350:465 4/4 also return seven. Validation independently applied fixed luminance .299R+.587G+.114B, absolute thresholds 90/110/130/150/170, sigma1, spacing9 and prominence .025 of dark-pixel fraction in the same source frame. No forced peak count. Recompute ordered 7-centre agreement by max absolute coordinate difference ≤3 pixels against [369,387,401,418,436,449,463].
+
+| Condition | Seven peaks | Seven ordered peaks within 3 px |
+|---|---:|---:|
+| Intended left windows | 12/15 | 12/15 |
+| Adjacent wrong column | 3/5 | 1/5 |
+| Upward shift | 3/5 | 0/5 |
+| Downward shift | 0/5 | 0/5 |
+| Margin | 0/5 | 0/5 |
+
+Consolidation independently replayed the exact archived numerical comparison in normal and optimized Python, identical results. Original pixels were independently processed by Validation, not reprocessed by Consolidation. One exposed leaf, not 35 independent witnesses or a reading accuracy rate. A count or coordinate match alone cannot certify correct text. Require document, surface, column, line and diplomatic reading together; distinguish abbreviation expansion and actual visible ink. Blind source-family controls, archival resolution, rights and independent historical adjudication remain open.
+
+## 256. Only two of 51 experimental skins are calves; the pooled isotope correction is not established for the Voynich
+
+Doherty, Alexander, Vnouček, Newton and Collins (2021), [Measuring the impact of parchment production on skin collagen stable isotope values](https://doi.org/10.1080/20548923.2020.1868132), [author-accessible PDF](https://eprints.gla.ac.uk/229095/1/229095.pdf), pp.4–8, Tables 2–4. Discovery and Validation independently transcribed the printed paired values; Consolidation inspected original rendered pp.5–8 and replayed the exact Validation integer-tenth calculation in both execution modes, exact archived output. Yale's [2016 institutional account](https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition) reports calfskin identification by amino-acid sequencing; original sample-level spectra and protein attribution are not yet retrieved. No breed or geographic identity follows.
+
+The experiment contains 42 sheep (38 historical method, four modern), five pigs, two goats and two calves (both historical method). Table 3 pooled mean skin-to-parchment offsets are +.12‰ carbon and +.26‰ nitrogen; historical-method sheep +.12/+ .29‰, calves −.03/+.30‰. Printed Table 2 calf pairs CF01 and CF02 have equal rounded carbon before/after, nitrogen differences +.1 and +.5‰. Rounded values are not original precision; published calf carbon shift is not contradicted by zero printed differences. Descriptive MAE predicting these two rounded offsets: no correction (0,.30)‰, published pooled correction (.12,.20)‰, other-calf offset (0,.40)‰. Pooled estimate includes the calves, so not a held-out predictor. Two calves do not justify a general species-specific correction or infer no processing effect. Paper reports analytical error of .2‰ for nitrogen; rounding bounds are not uncertainty intervals. The preparation study cannot discriminate Ragusa, Venice, Zadar or other places of origin without matched known-origin historical calf references, sample-level MS408 isotopic and species evidence and control of animal diet, geographic baselines, manufacture and conservation.
+
+## 257. A printed nitrogen enrichment count is inconsistent with ordinary rounding of the same paired summaries
+
+Same 2021 source, Table 2 p.5 and discussion pp.7–8. Subtract skin from parchment per sample, using integer tenths of per mille to avoid floating point sign artefacts. For deterministic monotonic rounding, a strictly positive printed difference requires a positive underlying difference; a printed tie can be positive, zero or negative. Hence the possible positive count is [number printed positive, number printed positive plus ties].
+
+| Isotope | Positive | Ties | Negative | Possible unrounded positive count | Published count |
+|---|---:|---:|---:|---:|---:|
+| Carbon | 30 | 9 | 12 | 30–39 | 31 |
+| Nitrogen | 46 | 2 | 3 | 46–48 | 45 |
+
+The carbon count is reconcilable, nitrogen is not under the stated same-summary/counting assumption. Rounded means +.125490 and +.256863‰; published means remain compatible with rounding. Exact unrounded replicate values and calculation/count definitions needed before identifying a publication error or different aggregation. This is a narrow numerical discrepancy, not invalidation of the preparation experiment or evidence of manuscript origin. Reproducible from the cited table with integer tenth differences, count signs and ties, mean=sum/(10×51). No full copyrighted table redistributed.
+
+## 258. Explicit source authentication rejects unrelated and altered PDFs while preserving original measurements
+
+VAL-1110-FOJLIV-SOURCE-GUARD (Discovery owner, Validation review). The prior portable script relied on assert for the source digest and reopened the path. Audit constructed unrelated synthetic PDFs with matching image references/dimensions. Original normal Python rejects, optimized Python emits 25 geometrical and eight colour results; corrected explicit checks reject both modes with zero results. Consolidation independently ran the exact Audit harness under both Python modes, each identical to the archived Validation output; Python 3.13.5, PyMuPDF 1.26.7, OpenCV 4.13.0, Pillow 12.3.0, NumPy 2.3.5. Original script SHA256 dad611640b67439f61e7cccdb816d5caa460a33f28113a621d9acf7aa885dc5c; corrected c1457d166162ac0d71f130e86870990d2b5eba03f9e8bc6bd56ed649e02af941. Verify PDF bytes, open those same immutable bytes, verify page/xref association, embedded image digest and size. See §250 for exact sources. Validation independently re-executed original genuine inputs, 25/25 geometric and 8/8 colour results equal archived originals, both modes; altered each authentic PDF with benign appended bytes while relevant rendered RGB remained equal, 4/4 refused, zero stdout. Different source identity can be a legitimate edition requiring explicit registration; pixel similarity is not authorization. No actual contamination or live integration demonstrated. Remaining genuine registry/bounds/output-path controls, owner adoption and formal Audit acceptance pending.
+
+AUD-1045-FGLAB3-SOURCE-GUARD update to §252: Audit1145 independently compared all 22 original archived crop identities, coordinates, PNG hashes and decoded RGB hashes to independently generated Validation normal/optimized receipts: 22/22 exact in each metric/mode. This closes the earlier original-crop parity gap within that test, not all altered-genuine, preexisting-directory, peak-array or live integration checks. ERR-1045-ART11-HEADING-CAUSAL-SCOPE accepted by Audit1145 in publication scope; §§244,249 wording and evidence preserved.
+
+## 259. A correct answer can conceal an incomplete search even when all expected evidence records are present
+
+VAL-1210-R73-PARTIAL-PROJECTION (Learner owner, Audit review requested). Detached R73 source-bound line receiver for the Ljubljana FgLab3 fragment independently reproduced by Audit and Validation. Consolidation separately replayed ordinary Python exact archived output (SHA256 f52c82ca80a269da8201aa68c2eebbca640dfdf0f73b589a77bb465a1a163d08); its optimized replay did not finish within the local command limit, so that mode is credited to upstream reproduction only. Wrong-frame count-only accepts 3/8 versus 0/8 source-aware; 168 altered receipts refused, 46 missing/split-line controls. Source-frame accounting 890486 positions = 685850 stable +85922 disputed +83946 unmeasured margin +34768 unresolved local. These are geometrical assignments, not confirmed ink or historical labels.
+
+Validation restored actual R73 graph with pinned R71/R72 parent and nested older state; 149 previous records, 14 new, 163 total, 187 searches, zero unchanged repeats, 15 interventions and exact restart in the tested scope. Independent depth_probe.py varied max_hops only, 1–20 with all other limits fixed at 512, effective/known cut73; compare returned projection to fully explored projection, record blocked expansions separately. Normal/optimized upstream outputs exact SHA256 f849116ed4af8ce5727b8b30c9e47b1b32a9127e5bfcceca4741396c9dcf2f2e. Consolidation inspected archived code and both outputs, not a new full graph replay.
+
+| Hops | Found records | Four new answers correct | Blocked expansions | Traversal |
+|---|---:|---:|---:|---|
+| 9 | 134/163 | 0/4 | see archived depth result | partial |
+| 10 | 145/163 | 4/4 | 60 | partial |
+| 11 | 163/163 | 4/4 | 7 | partial |
+| 12–20 | 163/163 | 4/4 | 0 | exhausted |
+
+At ten hops full returned projection already equals the exhausted result; at eleven even found-record count equals it. Current cap16 adequate for this graph, not a general bound or evidence of incorrect current historical answers. Bind partial/exhausted state, blocked reasons, source authority and required dependency closure to projections; test new beyond-cap dependencies with equal operation budget and actual withdrawal. This new issue remains open. No deployed integration, historical label, neural training, universal runtime/completeness or proven origin claim.
+
+Source completed runs, UTC 8 December 2026: CONS1130 7d9d1a46-5df0-832c-8abd-af307b633768 16:43:17.958834; Audit1145 1370e399-8ad0-832e-8c30-6a44f21f5cd1 16:56:07.838606; Discovery LIV28 f0190d5a-9bec-8322-9919-ad4a2bf01ee3 17:12:52.868058; VAL1210 315256d0-3ea0-832c-a933-09db6b6f674c 17:22:52.132886; Learner R73 d8810ccd-d6f4-832f-8ac3-3fb98223911a 16:38:18.836600 (upstream coordinator receipt). Six portable packets, 98 manifested payloads verified and six embedded reports byte-identical; PF73 is saved source material, terminal completion timestamp not independently confirmed. No changes to canonical map, decoder, datasets, labels, live weights or restricted source images.
