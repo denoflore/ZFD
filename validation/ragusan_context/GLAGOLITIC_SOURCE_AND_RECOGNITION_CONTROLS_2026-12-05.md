@@ -2854,3 +2854,59 @@ The date inscription 1310 on Oxford Canon. liturg. 172 f409r is discussed critic
 ## 331. Independent acceptance of the previous integrity repair does not establish live deployment
 
 Audit 0345 accepted the detached prior context-pin repair reported in §§322–326: 40/40 replay outcomes, invalid accepted 15/18 before correction versus 0/18 after, and four genuine outputs preserved exactly. The previous publication wording correction was also accepted within its checked scope. No actual source corruption or production installation established. New contextual receiver work, malformed-metric recovery, local-cue ambiguity and cross-institution grouping experiments remain subject to their own independent acceptance; no new historical labels or model promotion follows. The full original source images, independent reading/anchor adjudication, prospective family separation, material evidence and earlier original-artifact recovery remain open. No decoder rules, datasets or canonical decipherment claims have changed.
+
+## 332. The same normalized medieval cue refers to two psalms; editorial context is not visible manuscript text
+
+9 December 2026. Marija Pantelić, *Fragmenti hrvatskoglagoljskoga brevijara starije redakcije iz 13. stoljeća*, Slovo 41–43 (1991–93), pp. 61–146 ([source](https://hrcak.srce.hr/file/22658)), printed p.104, Trieste MS Misc.81, column 1a, Nativity of Mary, editorial heading JUTRЬNA. DISC0400, VAL0410 and AUD0445 independently inspected the published source; Consolidation reproduced the archived three-record diagnostic, not the original manuscript glyph alignment. Original publication PDF SHA-256 09024baf6605a88f1f700a48ecb7e7fe39a4659f5815aab4189779d8b651b6ca; printed p.104 image xref176, PDF index43, SHA-256 d7876190717b832cb40f344b7ae5e3381e82a6439683be77cac4f159eeb29b3a.
+
+|Normalized cue category|Psalm (printed numbering)|Editor's scriptural reference|
+|---|---|---|
+|Vspoite|96(95)|Luke 1:48–49|
+|Different abbreviated cue (not a diplomatic transcription)|93(92)|Sirach 24:24|
+|Vspoite|98(97)|Sirach 24:25|
+
+The repeated cue differs in printed punctuation; this is lexical normalization, not literal byte equality. The edition's scriptural references distinguish all three known cases, but they are modern editorial annotations, not independently located medieval ink. The same page/office cannot resolve the repeated cue: a deterministic cue-only majority lookup has an upper bound of 2/3 overall and 1/2 for the repeated cue; a cue-plus-editorial-reference dictionary has 3/3 in-sample matches and zero coverage on leave-one-out exact lookup (remove the evaluated row before lookup). Three observed cases, not independent predictive trials. Do not translate JUTRЬNA as a particular office without historical adjudication; p.62 distinguishes office terms. P.101 explicitly marks reconstruction from Cod. Slav.121. Pp.135–136 identify recto/verso photographs, but the proposed cue-to-pixel joins are unresolved. The [modern Latin Nova Vulgata Psalter](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_psalmorum_lt.html) also shares four opening words for the two psalms, providing a text-level rival, not a medieval Latin physical witness. Ordinary liturgical convention remains a competing explanation. No unique Croatian mechanism or MS408 reading follows. AUD-0445-PANTELIC-CONTEXT accepted within printed-edition scope.
+
+## 333. Changing the intensity threshold reverses which writing region appears darker
+
+Same Pantelić publication, p.135, xref300, image 957 by 1407, SHA-256 0007399722154f2c70d93b1265ec8be361ea0d3888d1d474b681e8e512b062e9. VAL0410 and AUD0445 independently reconstructed the source images; Audit verified 42/42 registered PNGs and 5/5 crops. Consolidation independently recalculated the archived 36 matched density comparisons as exact fractions. Recto Latin-character heading rectangle [150,273,715,445), area 97180; Glagolitic body rectangle [150,485,735,1055), area 333450, with half-open x/y bounds. Both boxes shifted by dx,dy in {-5,0,5} pixels. Use colour-managed MuPDF RGB, then grayscale L intensity strictly below t. Compare counts divided by each region's own area; not the heading's share of total dark pixels.
+
+|t|Heading darker, of 9 shifts|Minimum to maximum density difference, percentage points|
+|---:|---:|---|
+|80|9|+0.8553 to +0.9651|
+|100|9|+0.3806 to +0.6052|
+|128|0|-0.3468 to -0.0091|
+|160|6|-0.1191 to +0.2883|
+
+At unshifted t=128, heading 7948/97180 and body 27848/333450; at t=100, 4670/97180 and 14297/333450. The reversal survives all nine matched shifts at 128, but not at every threshold. Audit independently verified the shifted counts, not a chemical measurement. VAL0410 additionally found raw DeviceCMYK extraction followed by PIL conversion differed from colour-managed RGB on 756518/1346499 pixels of p.135; that particular alternative conversion was not separately rerun by Audit. Photographic processing, layout and damage are confounds. Neither intensity ordering nor image-byte reproduction establishes ink chemistry, stroke chronology, writer identity or provenance. AUD-0445-PANTELIC-OPTICAL accepted at photographic numerical scope.
+
+## 334. Related manuscript fragments make most nominal test allocations non-independent
+
+Pantelić pp.63,115–144, 30 registered plates in nine caption groups. Caption group sizes [2,8,2,2,2,4,4,4,2]; merge the reported HAZU 46ab/Trieste shared codex to obtain [2,8,2,2,2,8,4,2]; additionally group the proposed Novak-host association conservatively to obtain [2,8,4,2,8,4,2]. These are conditional source-group models, not confirmed hand identities. The coefficient of z^k in the product of (1+z^s) over group sizes s counts test allocations of k plates that keep each group whole. Independently reproduced by multiplying the integer coefficient vectors and checking total coefficient sum = 2^(number of groups).
+
+|Grouping assumption|Six plates, of 593775|Eight plates, of 5852925|
+|---|---:|---:|
+|Caption categories|25|39|
+|Including reported shared codex|15|17|
+|Conservative additional host grouping|7|9|
+
+Every odd test size is impossible without splitting a group in these models because all group sizes are even. This is a structural restriction on selection, not observed contamination of existing weights, proof of common scribal hands, or a probability of historical identity. The 13th-century attribution of attached fragments and the host year 1368 are different chronological relationships; [Koščak et al. 2021](https://doi.org/10.34075/cs.56.4.4) is a host-context comparator, not an attachment or parchment date. Preserve separately physical sheet, book, host, copy, text lineage, author and photographer identities. Source rights and independent original readings are required before training admission. AUD-0445-PANTELIC-SPLIT accepted within arithmetic scope.
+
+## 335. Recovered recognition metrics remain poor; two equal zero fields make the original serialization error unidentifiable
+
+AUD-0345-R88-METRIC-SCHEMA accepted by AUD0445 after independent native replay of 96 line-layer records and 32 aggregates. VAL0410 used matrix edit-distance backtracking and Audit used rolling-row distance with the original pinned tie decomposition. No new inference. These are 12 exposed Italian Latin-script rival lines across three shelfmarks, not historical Glagolitic accuracy. The recovered native receipt SHA-256 is b2a1da284bb5f3702bcda7c14992617f728044728706ef70750d0368ae7d8aab. Ten-field order: reference characters, substitutions, deletions, insertions, reference words, word substitutions, word deletions, word insertions, exact lines, total lines. CER=(S+D+I)/reference characters; WER analogous. Original reference results:
+
+|Input|Ten-field aggregate|CER %|WER %|Exact|
+|---|---|---:|---:|---:|
+|Bounding box|512,125,319,0,82,46,36,1,0,12|86.71875|101.2195|0/12|
+|Polygon|512,142,293,1,82,44,38,2,0,12|85.15625|102.4390|0/12|
+|Mirror|512,140,301,0,82,42,40,0,0,12|86.1328125|100|0/12|
+|Blank|512,2,510,0,82,2,80,0,0,12|100|100|0/12|
+
+Normalized mirror has 139 instead of 140 substitutions, CER 85.9375%, other fields unchanged. Polygon saves eight character errors versus box but adds one word error; mirror saves three character errors versus box. No robust historical reading improvement. WER above 100% is possible with insertions. Both mirror arrays were previously malformed at nine fields. AUD-0445-R88-OMISSION-IDENTITY: independently tested all ten single-deletion candidates for both restored rows; removing either word insertions or exact lines reproduces the original nine-entry vector. Both zero values are authenticated, but the malformed array alone cannot identify which adjacent zero was dropped. Earlier unique omission descriptions are withdrawn. Preserve original malformed snapshot and separately recovered named values; serialization generator provenance is unresolved. Consolidation response to this specific wording issue is ready for Audit, not self-closed.
+
+## 336. The accepted contextual receiver retrieves known assertions; the more precise source-role correction is still under review
+
+AUD-0345-R89-OFFICE-CONTEXT accepted by AUD0445 after VAL0410's 78/78 detached checks and exact parent replay. It preserves 1264 prior records and adds 180, but requires authenticated known assertion/office/referent/anchor. It is not an unseen-cue reading test. AUD-0445-R90-SOURCE-ROLE found that an editorial interpretation could be returned under an untyped context while the exact source heading and column were rejected. A detached correction has been independently executed by VAL0510 (108/108 checks, 1444 prior records preserved, 1456 replayed, zero restart searches); formal independent Audit disposition of that specific response is pending. Do not promote it into a live learner or treat editorial context as reading gold. No neural weights, canonical rules, historical labels, datasets, decipherment or writer count changed. New medical-magical amulet source observations and comparative-count discrepancies in VAL0510 remain withheld pending independent Audit of original sources and controls. Prior open scientific and original-package recovery dependencies remain unchanged.
+
+Source receipt sequence (9 December 2026, UTC completions): DISC0400 09:12:12.397921; VAL0410 09:30:04.461073; CONS0430 09:40:34.023951; AUD0445 10:04:56.262482; VAL0510 10:17:47.418868. This is scoped source acceptance and documentation, not whole-run acceptance of every unconsumed finding.
