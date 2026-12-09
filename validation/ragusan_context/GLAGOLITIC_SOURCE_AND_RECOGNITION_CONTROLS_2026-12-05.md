@@ -2447,3 +2447,67 @@ AUD-1745-R79-BUFFER-PROVENANCE and PF79-RECEIVER-CLAIM-BINDING. Audit found the 
 Audit1745 accepted the scoped §278–281 publication and the two §280 detached corrections (AUD-1645-PASMAN-OPTIMIZED-SOURCE-BINDING and AUD-1645-R78-SELF-REPINS); also accepted the separate R79 authenticated-byte buffer repair within snapshot scope. Not live authorization or claim-binding acceptance. Audit independently recalculated all 576 native Pašman numeric rows, not complete feature extraction. Exact interpretation: **No held-out feature matches remained in the writing-only regions under the 144 tested distinct-face conditions.** This does not establish that the handwriting itself cannot match; the shared seam versus repeated photographic exposure remains unresolved. Supersedes any broader wording in prior communications; underlying §278 numeric result unchanged. Prior canonical caveats and negative controls remain in force.
 
 Completed source runs, UTC 8 December 2026: Discovery NOVIART cb4a9d4f-6c44-8333-89cd-282b726f024d 22:09:36.499528; CONS1730 8a4ce262-a474-8320-864a-63a186e88ade 22:44:01.586876; Audit1745 b7298fcf-be20-8322-9692-7aeb1b9fa46c 22:59:29.125877; Validation1810 8ef31123-e250-8320-9da9-bc1524ca6c29 23:16:51.233312. Discovery PAZIN 7683cce7-95a0-832a-bcda-af86f285fe54 23:12:46.108412 received, not independently validated: withhold its damage-alignment and colour experiments. No canonical decoder, map, datasets, historical labels, live weights, restricted pixels or private checkpoints changed.
+
+
+## 287. The Pazin damage-location result depends on which alternative locations are permitted
+
+8 December 2026. Resolves the bounded PAZIN independent-measurement dependency in §286, not historical line adjudication. Anica Nazor, *Još glagoljskih Pazinskih fragmenata iz početka XIV. stoljeća*, Slovo 60 (2010), 575–608, [article](https://hrcak.srce.hr/file/98563), especially p588, transcription pp589–590, figures 7–8 pp601–602. Consolidation independently inspected the printed source and both photographs. Fragment D is described as a 26 × 25.5 cm leaf of 27 rows, reused on a Venetian 1645 printed book (reuse terminus, not a manuscript production date). The first three lines on both faces are faint; later damage is specified for a/c 18,19,24 and b/d 22–25. Scholarly early-fourteenth-century dating, not a dated colophon; related pieces must be grouped as one manuscript family. Published transcription includes lacunae and editorial supplementation, not independent image-line gold. Source PDF SHA256 8900b8e4a19bd15cea9b343d98a88b7114cb4a376135e7b40b8f6696132b3cd8, images xref87/91 754×807 and 752×798. Native source archive SHA256 78326445b3c5baad4ebd4c7f7637e080af4244bf7701d39b9b97884c5f6b7a83. Audit reproduced 108/108 crop hashes, 3888/3888 pixel fractions and 270/270 colour measurements; Validation independently reproduced all 3888 relevant fractions from the two original source images (144 grids ×27 bands). Neutral pale-pixel fraction uses minimum RGB above selected threshold and RGB range below tolerance; no chemical identification. AUC is the fraction of positive/negative pairs ordered correctly, ties count half. A unique match requires every rival's AUC strictly below the proposed pattern. Exact archived sensitivity SHA256 bd57dbfab09c7bbeafa1c91c81fa78ea2538cf0f4cf6f9d227d66740f4c078a5.
+
+AUD-1845-PAZIN-DAMAGE-STRATA: independent split of the published faint first three versus lower damaged rows. Unique proposed positions in 36 conditions per column:
+
+| Column | Combined, cyclic rivals | First three alone | Lower damage alone |
+|---|---:|---:|---:|
+| a |0|36|0|
+| b |0|0|0|
+| c |18|0|23|
+| d |36|36|0|
+
+VAL-1910-PAZIN-RIVAL-SCOPE: independently vary the alternative set and the AUC comparison population. For the lower damage labels, 144 grids × five conditions =720. All 27 rows indexed 1–27; cyclic shifts exclude original. Restricted alternatives avoid rows 1–3. Nonwrapping translations and reflected translations retain pattern geometry and are deduplicated; exclude original. Compare either all 27 or only rows 4–27.
+
+| Lower-damage rival set / AUC rows | a /36 | b /36 | c /36 | d /36 |
+|---|---:|---:|---:|---:|
+| Unrestricted cyclic / all |0|0|23|0|
+| Legal cyclic / all |0|0|23|35|
+| Legal cyclic / lower |0|0|23|35|
+| Legal translation/reflection / all |0|0|23|35|
+| Legal translation/reflection / lower |0|0|23|35|
+
+Legal cyclic alternatives a/c19, b/d20; legal translation/reflection a/c35, b/d20. Consolidation independently read the original authenticated native numerical archive SHA256 19ccde1121cbe1ae93731aa6914634d002a26e46ff55641cfad8c7289f881c9d, verified all five members, recalculated 144 original AUCs/rival counts and all 432 stratum plus 720 factorial conditions using doubled midranks instead of pair enumeration (Python 3.13.14). Agreement exact for these counts. For fixed rival cardinality and comparison population, compare doubled positive rank sums directly; AUC = (sum doubled midranks − m(m+1))/(2m(N−m)), m positive, N total. No fresh pixel extraction by Consolidation. In separate Validation unrestricted nonwrap/reflected combined-pattern comparison d drops from 36/36 cyclic to24/36. The apparently unique d assignment is conditional on permitted rivals, not the effect of removing top rows from the AUC itself. Rival restrictions are retrospective and informed by the same historical description; no proof that they are the true historical alternatives. Keep c and d and both hypothesis spaces, independently register lines against original high-resolution imagery and diplomatic readings. Distinct damage categories need not imply distinct damage dates.
+
+## 288. A simple dark-pixel measure does not recover the same damage-location signal
+
+Validation's paired negative control on the same 144 grids (288 conditions, lower 24 comparison rows, legal nonwrap/reflected alternatives): neutral-pale versus negative fraction of mean RGB below 80 (uint16 sum). Report mean AUC and number of uniquely favourable conditions.
+
+| Column | Neutral-pale mean AUC | Unique /36 | Low-dark mean AUC | Unique /36 |
+|---|---:|---:|---:|---:|
+| a |0.54167|0|0.42857|0|
+| b |0.72378|0|0.30833|0|
+| c |0.95238|23|0.43915|0|
+| d |0.93281|35|0.40000|0|
+
+Neutral-pale 58/144, low-dark 0/144. This is a specific exploratory comparator, not an optimized prospective baseline or physical ink measurement. Original photographs show damaged areas, writing and heterogeneous background; Nazor pp590–591 and figs 11–12 pp605–606 also describe/illustrate coatings on other fragments. Photographic colour does not identify a substance or determine the coated face independently of source description. Audit retains unresolved E caption joins and warns greener F c/d photo median is not sufficient to overturn the stated coating side. No geographical, chronological or chemical inference for MS408. These processing conditions repeat one leaf, not 144 independent manuscripts. Consolidation inspected the original historical source and complete Validation numerical receipts; did not independently repeat the low-dark pixel extraction.
+
+## 289. Separating emission coverage from token scores reverses the apparent reader-confidence ranking
+
+AUD-1845-R80-READER-DENOMINATOR and PF80-PAZIN-SCORE-SELECTOR. Original frozen reader output SHA256 d40f5b23ed167d6c0951f20ac909b3ccb402ef1be9ff37539f7bac4248b73ee6, pinned external CRNN-CTC model weights SHA256 ee2544d9f8e5de7bf9c153834bc02dd8d122315920851993f91fe7c8d152e613. Six modes ×16 candidate bands =96 archived outputs. Empty bands counted as zero in original zero-filled per-line mean, not emitted-token probability. Separate coverage, nonempty per-line mean and pooled emitted-token mean; latter weights by actual token count. Audit and Validation independently recalculated original emitted scores; Consolidation independently recomputed all 96 outputs' aggregate means from the authenticated original native archive, no new inference or weights.
+
+| Mode | Emitting bands /16 | Emitted tokens | Zero-filled line mean % | Nonempty line mean % | Pooled token mean % |
+|---|---:|---:|---:|---:|---:|
+| Direct |14|190|73.10|83.55|86.30|
+| Mirror |16|180|74.63|74.63|77.49|
+| Scrambled blocks |16|208|77.58|77.58|83.66|
+| Up |16|130|79.07|79.07|81.22|
+| Down |16|191|79.76|79.76|82.41|
+| Uniform |8|8|26.10|52.20|52.20|
+
+The arithmetic of the original zero-filled statistic is correct; its interpretation as token confidence is refuted. The direct condition leads on both conditional means, but individual altered bands may still score higher. Uniform controls emit a token in 8/16 cases. No independent transcription or CER/WER; nonblank altered conditions may retain meaningful writing. Validation and Consolidation independently executed exact PF80 threshold analysis (ordinary and optimized Python, portable projection SHA256 6bfc6a19eca1299109df486472fd633bdc93c8f99b8565e7a3c0e335ddf9019a, 87 thresholds). At cutoff 0.5484172105789185, 14/16 direct bands retained and all blank emissions refused, yet 62/64 nonblank altered conditions admitted (mirror16, scrambled15, up15, down16). At 0.9788249135017395 all altered conditions refused, but only1/16 direct retained. Retrospective controls do not calibrate a gate or establish semantic correctness. Separate emission coverage, model score, orientation, actual visible text and editorial expansions; require predeclared independently adjudicated physical-family holdout with rejection and error accounting. Keep prior observation as superseded interpretation, not erased evidence.
+
+## 290. Authenticating an archive is insufficient if the interpreter executes a neighbouring dependency
+
+AUD-1845-R80-IMPORT-PROVENANCE. R80 imported neighbouring extracted package files before verifying the pinned source archive. In isolated copies append benign marker writes to one of three package modules (__init__, evidence, discovery), compare genuine, missing extracted package and altered archive, both ordinary and optimized Python. Original script SHA256 2a1e03ac2c469be9e994543fc50c097ac6653b0c160a64c883eb86fc63a53304; corrected ce24b9b7f88b6e1d3c41c80bc40c179cdf0eb6c51be36b1c270c794fd35e1ef9. Capture and authenticate archive bytes, inventory and member hashes; compile exact verified module buffers in isolated package with empty search path instead of neighbouring copies or cached bytecode for those modules. Validation and Consolidation independently restored exact R80, R79 and R77 parent packages and original review inputs; 24 fresh subprocesses each (Python 3.13.5, -S -B and -S -OB). Consolidation's complete JSON matches the original Audit and Validation byte-for-byte. Original executes 6/6 substitutions despite genuine output; fixed 0/6, missing extracted package fixed 2/2, changed archive refused 2/2. All four genuine outputs byte-identical (15567 bytes SHA256 880502afecf4e0a814662e45f1fe3666cd144b00ad08d51d7c3f27085fbfabf8). Original 232 +10 =242 records, not parameters or historical labels. No actual contamination established. This qualifies the detached fixture and not arbitrary code security, trusted bootstrap/interpreter, durable external revocation/authorization, cache/preloaded alias controls, full ancestor restore or live integration. Later Audit acceptance and sole-owner integration remain pending.
+
+## 291. Earlier scoped repairs now have independent acceptance; new PDF-polarity and date leads remain withheld
+
+Audit1845 accepted §§284–285 within their tested scope, AUD-1745-NOVI-CONNECTIVITY and AUD-1745-R79-BUFFER-PROVENANCE/PF79-RECEIVER-CLAIM-BINDING, and the preceding scoped publication diff. No closure of prospective reading, topology collisions, per-object mirror results or production authority. Current Pazin strata and reader-denominator responses independently reproduced as above; new Audit acceptance of those responses and the import correction remains open. Discovery CUNCIC recovered new PDF extraction polarity and conflicting date leads; withheld pending independent validation, not used as new manuscript evidence. Preserve all prior canonical caveats and older missing source packages.
+
+Completed source runs UTC: Discovery PAZIN 7683cce7-95a0-832a-bcda-af86f285fe54 2026-12-08 23:12:46.108412; CONS1830 ff5e30e3-62d0-832b-8e70-b9cad0e93206 23:44:56.917051; Audit1845 1179ec91-5c64-832d-94d5-aa461bf4fcc6 2026-12-09 00:01:51.513613; Discovery CUNCIC b0385a0d-9ad4-8333-b796-775b605e263a 00:11:18.178909 (withheld); Validation1910 8ffaad6b-1820-8329-a823-524570e7ca61 00:21:46.480712. No canonical decoder, map, datasets, historical labels, live weights, private checkpoints or restricted source pixels changed.
