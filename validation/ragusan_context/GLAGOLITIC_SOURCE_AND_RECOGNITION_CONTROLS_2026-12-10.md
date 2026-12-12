@@ -1217,3 +1217,54 @@ For every axis, min(x+a)=min(x)+a and max(x+a)=max(x)+a; shifting a query and al
 AUD-1345-DISC1300-REPLAY-AUTHORITY-01 (§676): AUD1445 accepted the exact detached fix, SHA-256 `53e5747649bf06d2d3029827046bf5c906cf72a333dbccc65e925e610f2a5f3c`, after recovery of all 40 actual execution records. Fourteen of fourteen altered requests passed the prior implementation; zero of fourteen passed the corrected implementation; all eight genuine requests preserved. In two wrong-PDF cases the prior verifier exited nonzero but emitted 34 premature result lines per case; the corrected verifier emitted none. This is tested verifier acceptance, not proof of shared production installation. The separately reported isolated caller adoption and the newer R171 coordinated-substitution correction await their own independent dispositions; no learner prerequisite or canonical change follows.
 
 Completed source receipts (UTC, 2026-12-12): Discovery 1400 `a2c08d13-de68-8329-ba7a-6234b1d4de1f` completed 19:08:19.485835; Validation 1410 `bbfd8194-2434-8333-bf9f-3bdbaeccb63f` completed 19:26:52.914365; Independent Audit 1445 `6d410494-63f0-832c-a967-3e44a17b0188` completed 20:02:51.435322. Later completed Discovery 1500 and Validation 1510 inputs remain separately tracked; no new historical reading or provenance inference admitted by this consolidation.
+
+
+## 680. Raised letters and their abbreviation marks are separate historical objects (2026-12-12)
+
+DISC1500/VAL1510/AUD1545, refinements to §§28, 251 and 441 of the [preceding document](GLAGOLITIC_SOURCE_AND_RECOGNITION_CONTROLS_2026-12-05.md), not an additional independent manuscript family. Marinka Šimić (2010), *Fojnički glagoljski fragment brevijara*, Slovo 60, 687–724, [original edition](https://hrcak.srce.hr/file/98571). Consolidation independently inspected rendered pp.694, 707, 713 and 722 (PDF indices 7,20,26,35). Page 694 describes a raised consonant t beneath a curved titlo in the preposition/prefix ot, at a/4, a/5, a/19–20 and b/33, and raised s at a/10. The supralinear e at b/28 is interpreted by the author as a probable later correction, not an abbreviation. Keep the letter, overlying abbreviation sign, possible correction and nearby damage as separate candidate physical relations. Page 707 explicitly moves raised letters into the main line, separates abbreviation expansions from reconstruction of damaged text using BrVat19, and restores the missing Exodus 3:8 from BrVO 193a. Page 722 illustrates the damaged fragment, not a calibrated image or individually adjudicated mark mask. The mid-fourteenth-century/early-second-half dating, later 1582 host reuse and unavailable original at time of study retain the qualifications in §§28 and 441. No new label, original custody, writing location, or exclusive script identification is established. Exact image/body/mark joins and source rights remain open.
+
+## 681. A context-free expansion of one reported Wycliffite superscript class must miss at least 45 of 159 occurrences
+
+VAL1510/AUD1545: Joanna Grzybowska (2018), *The use of abbreviations by superscript letter in an early fifteenth-century manuscript of the Wycliffite Bible*, Linguistics Beyond And Within 4(1), 51–62, [DOI](https://doi.org/10.31743/lingbaw.5665), pp.56–57, Figure 1. [University repository indexed chart and discussion](https://repozytorium.kul.pl/server/api/core/bitstreams/7a63a56c-6e94-41a4-80e2-333ffa7771e4/content#page=7). The reported superscript t class in Matthew of Dresd.Od.83 expands as at (114), ut (15), ot (13) and iþ (17); its reported occurrence is word-final and restricted to particular lexical contexts. Consolidation independently checked indexed source text/chart values; direct full PDF retrieval failed, so the exact historical glyph images have not been independently adjudicated. If the input consists only of this single reported class and output is one constant expansion, the optimal observed frequency is max(114,15,13,17)/159 = 114/159 = 71.6981%; minimum errors = 45/159 = 28.3019%. This is an arithmetic lower bound on a deliberately restricted classifier over an exposed reported class, not an OCR error rate or proof that the physical instances are geometrically identical. Context-dependent expansion therefore has a competing non-Glagolitic historical example. It cannot identify the script or establish any Voynich value.
+
+## 682. Adding sulphur loses CMV-07 under every tested preparation pattern without excluding another inland specimen
+
+Extends §§669,674,678. DISC1500/VAL1510/AUD1545 (independent acceptance): [Zavodny et al., Open Quaternary 8:13 (2022), Table 1](https://doi.org/10.5334/oq.113) and [Doherty et al., Tables 2–3](https://doi.org/10.1080/20548923.2020.1868132). The latter reports two experimental calf nitrogen shifts +0.1 and +0.5 per mil, rounded carbon unchanged for both; these two values are hypothetical inputs here, not a fitted population distribution. Use the seven Dalmatian cattle and seven Lika noncattle from §669. In the order S,C,N, values in per mil:
+
+| Reference cattle / site | S | C | N |
+|---|---:|---:|---:|
+| CMV-03 / CMV |10.1|-18.8|5.8|
+| CMV-07 / CMV |8.2|-20.0|4.8|
+| KRI-03 / KRI |9.8|-20.4|4.0|
+| KRI-10 / KRI |9.5|-19.9|4.6|
+| KRI-18B / KRI |9.2|-20.0|5.0|
+| KRI-19 / KRI |9.6|-20.6|4.6|
+| PK-37 / PK |8.8|-20.0|5.3|
+
+| Inland comparison specimen | S | C | N |
+|---|---:|---:|---:|
+| LG-03 |10.1|-19.5|6.3|
+| TR-13 |8.5|-21.1|5.5|
+| TR-15 |9.0|-21.6|6.3|
+| TR-17 |9.4|-22.6|4.3|
+| VVA-01 |8.8|-20.9|4.7|
+| VVA-05 |9.2|-21.3|5.2|
+| VVA-07 |10.0|-20.6|5.7|
+
+Reproduction: convert all values to integer tenths; independently enumerate all vectors in {1,5}^7 for reference and comparison populations, adding each component to its corresponding nitrogen observation only. Fit inclusive coordinate-wise min/max bounds on selected axes C, CN or SCN. For each cattle query remove its entire recovery site from the fitting set; for each inland query use the whole shifted cattle set. Compute accepted identity sets, not only counts. Audit independently vectorized this calculation; Consolidation reimplemented it with explicit integer tuples, site exclusion and identity-set comparison from the archived table. 128 reference patterns and 128 inland patterns give 16,384 deterministic combinations.
+
+| Panel | Held-out cattle count : number of reference patterns | Inland accepted count : number of paired patterns |
+|---|---|---|
+| C | 4:128 | 2:16384 |
+| CN | 2:32, 3:64, 4:32 | 0:4096, 1:12288 |
+| SCN | 1:32, 2:64, 3:32 | 0:4096, 1:12288 |
+
+In all 128 reference patterns the CN identity set differs from SCN by exactly CMV-07, whose sulphur 8.2 is below the remaining-site minimum 8.8. All inland sulphur observations lie within [8.2,10.1], so adding S never changes an inland identity set in all 16,384 combinations. This is a finite exposed-data sensitivity result, not 16,384 independent experiments, an empirical error rate, or a general rejection of sulphur. Archaeological bone, species, diet, age, tissue, time, regional reference composition and processing remain confounded. No medieval calfskin classification, geographic ranking or new assay follows.
+
+## 683. Source-row substitution is refused in the detached receiver; changing a crop denominator reverses darkness density
+
+AUD-1445-R171-SOURCE-ROW-AUTHORITY-01 is specifically accepted by AUD1545 following independent VAL1510 replay. Original fabricated row/capture cases accepted 8/8, corrected 0/8; 17 genuine requests per execution mode; 587 prior records retained in 606. Original SHA256 db0fd6159dd22a81da02648afe195fac8297a8f1d50be21318700dfa9e71281b; fixed SHA256 0d35a47eb0483a311f64bdbcaebd07135bd43b03f30a4260ae8d45ff421767f3. R172 uses exact fixed code. Consolidation independently executed the original R172 detached reproduction against parent R171 archive SHA256 2e019c4282e0e27fa9ec81d0125faabcc2cc37fec33bf80f468038f0644fdf0a; R172 archive SHA256 2230c982e9be8800483367abb532ab3fc956d69710ed755c70db6a8545f1ccb6; parent graph SHA256 68338c5efe4af72e887248f07b47bd4ada158ab744b09b56da5f946c72e3acf5. All eight stored normal/optimized stdout/stderr files reproduced exactly. 606 graph records unchanged, 12 genuine frame comparisons and 180 controls per mode; three authority-file tamper refusals and 12 withdrawal/restoration comparisons per mode.
+
+This extends §677: at threshold 100 original 127/2028 = 6.2623%; cropped 112/1131 = 9.9027%; removal of the same 15 dark pixels without cropping 112/2028 = 5.5227%. Counts alone cannot be compared as densities if the frame changes. Retain source pin, coordinates, threshold and numerator/denominator. Same-frame removal and dimension-changing crop are different operations, not interchangeable evidence of historical letter identity. One source image and transformed views are not separate historical specimens. R172 is accepted within detached replay scope; production deployment, actual historical training, independent examiner custody and original lesson settlement remain separate. No canonical map, compiler, datasets or model weights changed.
+
+Completed supporting run receipts UTC 12 December 2026: DISC1500 eca143fa-6260-8322-a507-b6c4950cc399 20:06:52.558967; VAL1510 04ae4b2d-c884-832c-91c0-e98a5f7a14b0 20:21:44.767557; AUD1545 ef452233-98c8-8325-9a52-17fd7aea9446 20:56:22.062402; R172 6b799904-7764-8325-9c08-b7642545a487 20:32:36.365917. New DISC1600/VAL1610 photograph, passage-alignment, age/tissue sensitivity and frozen-verifier response remain separately tracked pending their specific independent disposition. No restricted images, source archives or checkpoints are redistributed.
