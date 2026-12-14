@@ -232,3 +232,19 @@ On 62 selected editorial occurrences use a fixed 33/29 folio-number split. Predi
 | Supplied case and person | 27/2/0 | 27/2/0 |
 
 On the six accepted exact-context positions the matched global baseline is 3 correct and 3 wrong. The three incremental correct observations arise from only two predecessor keys. Retrospective leave-folio-number-out exact context gives 22 correct, 3 wrong and 37 refusals, versus binary-length context 27 correct, zero wrong and 35 refusals. The same accepted exact-context positions give 12 correct and 13 wrong for global majority. Independent implementations reproduced the counts. The comparisons use one witness and exposed, author-selected editorial examples; folio numbers are not physical-sheet or independent-family registration. The apparent high performance of supplied grammatical labels cannot be credited as unknown-word reading. Natural short words must remain legitimate candidates without mandatory expansion. No Voynich language, abbreviation assignment or semantic claim follows.
+
+
+## 22. Selected abbreviation examples and ordinary running text require separate denominators
+
+Milan Mihaljević and Kristian Paskojević, [Novopronađeni Čulin fragment hrvatskoglagoljičnoga brevijara](https://doi.org/10.21857/94kl4ce4qm), Filologija 85 (2025), pp.59–117, particularly [printed p.105](https://hrcak.srce.hr/file/501673#page=47). Re-enter the entire printed running-text body on that page, excluding apparatus, numeral and section signs, lacuna dots and the fragmentary edge token. Join the explicit line-end hyphenation; retain the eleven editorial line locators, Unicode and apostrophes. This yields 51 eligible editorial word positions, 31 without parenthesized supplies and 20 with them. These are editorial categories, not independently registered physical marks.
+
+The nine selected contraction examples from Dürrigl and Fatović-Ferenčić ([2024, pp.26–31](https://hrcak.srce.hr/file/470862)) and Rabus ([2022, p.186](https://hrcak.srce.hr/en/file/391285)) contain contiguous interior supplied spans of lengths one and four. Given an expanded historical word, compare retaining full spelling with allowing one internal deletion of either length. Enumerate the common space of internal deletions of lengths one through four plus full spelling (603 positional candidates across 51 words before deduplication). For each permitted profile deduplicate written strings, retaining full spelling, and draw one uniformly selected string per position. The exact expected number of correct written forms is the sum of reciprocal candidate-set sizes for reachable targets. Neither target retained length nor editorial category enters the unconditional generation branches.
+
+| Profile | Expected correct, all 51 | Expected recovery |
+|---|---:|---:|
+| Full spelling | 31 | 60.7843% |
+| Full or deletion of length 1 or 4 | 11551/720 | 31.4570% |
+| Full or deletion of length 3 or 4 | 49727/2730 | 35.7157% |
+| Full for unmarked, length 1 or 4 profile for marked | 31 + 127/120 | 62.8595% |
+
+The last row receives the correct editorial classification and is a conditional diagnostic, not an operational classifier. On the twenty supplied-letter positions the length 1 or 4 profile reaches six and yields 127/120 expected successes; on the other 31 it retains all correct strings but dilutes them with competing outputs. Independent re-entry of the source page reproduced all 1,428 derived feature fields and exact rational calculations. The example-driven rules therefore need a selection mechanism that preserves ordinary words. This is a retrospective forward-generation sensitivity on one exposed printed page, not blind reverse reading, evidence of original physical abbreviation prevalence, or a manuscript-family-disjoint test. It does not exclude any language or establish an MS 408 reading.
