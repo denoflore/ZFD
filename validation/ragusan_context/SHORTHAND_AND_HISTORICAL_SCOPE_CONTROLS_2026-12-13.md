@@ -282,3 +282,21 @@ On the next printed page, 43 eligible word occurrences include eight explicit su
 | General contiguous vowel gap, then endpoint fallback | 70.4167% |
 
 The literal single-gap rule reaches only three targets before fallback; one of the eight targets requires two separated omissions, not a single contiguous gap. Independent source inspection and candidate-set replay reproduce the comparisons. The generic comparator was added retrospectively; the two pages belong to the same witness, and the expanded form and retained length are supplied information. The abbreviation-only denominator must not be taken as running-text accuracy, and equal draws do not establish equal generation costs. Neither endpoint retention nor single-gap omission is a universal writing rule. The result is a conditional forward-generation diagnostic, not blind reading, physical mark identification, independent-family transfer, language exclusion, or an MS 408 interpretation.
+
+
+## 25. Two separated omissions increase reach but reduce one-draw recovery; textual alternatives can also be deletion-compatible
+
+14 December 2026. Badurina-Stipčević, [Hrvatskoglagoljska Muka svetoga Andrije apostola](https://hrcak.srce.hr/file/98526#page=18), Slovo 60 (2010), pp.41–71, printed p.58, Vatican Illirico 6 (1379? in the edition). The running text supplies 59 editorial positions, 13 with explicit parenthesized letter supplies. Join the two printed line-wrap continuations and remove punctuation only for the comparison. These are selected editorial observations, not registered physical marks. Eleven distinct abbreviation pairs occur among the 13 positions.
+
+With the expanded word supplied but not the retained length, enumerate all distinct nonempty retained strings formed by removing at most one contiguous span or at most two separated spans, including unchanged spelling. Draw one candidate uniformly per occurrence in each branch; compute the mean of the hit indicator divided by pool size over the 13 explicitly expanded positions.
+
+| Mechanism | Reachable | Sum of distinct candidates | Expected recovery per draw |
+|---|---:|---:|---:|
+| At most one omitted span | 8/13 | 402 | 4.4666% |
+| At most two separated omitted spans | 13/13 | 2,378 | 2.7985% |
+
+Independent retained-position enumerations reproduce both candidate counts and expectations. Expanding the admissible mechanism improves coverage but dilutes a single candidate attempt. The expanded word is known, generation costs differ, and neither reach nor the conditional expectation estimates reverse-reading accuracy.
+
+As an adverse compatibility control, inspect the replacement apparatus on the same printed page (notes 168–197). Exclude pure additions, omissions, prepend-only and end-of-text notices; group identical replacements at one note while retaining distinct note occurrences. For 39 editorial base/variant groups, test both directions after removing editorial supply parentheses, preserving letters and group boundaries. Five of the 78 directions satisfy single-span deletion compatibility, including the cases at notes 171, 175, 192 (two variants) and 194 (reverse direction). Allowing alternative joins adds no compatible case in this selected sample. The apparatus reports textual alternatives, not independently adjudicated nonabbreviation marks. The selected replacements are not a population control, matched structural coverage is sparse, and the counts must not be interpreted as a false-positive rate. A deletion-compatible pair alone does not establish a shared lexical expansion or scribal intention.
+
+These independently checked results concern a single textual tradition and previously exposed examples. They do not establish generalization to independent families, a physical sign correspondence, language identity or a Voynich reading. Preserve the positive and adverse evidence together.
