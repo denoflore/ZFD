@@ -203,3 +203,32 @@ Learn 17 distinct literal (position, omitted sequence) rules from 46 eligible Sa
 The matched diagnostic groups possible outputs by retained length and all compatible alignment signatures (number of intervals, position class, omitted vowel count, optionally interval length), and averages inclusion probabilities over each group. All 172 budget-policy comparisons tie their stronger nulls; 17 of 21 groups are singletons, substantially limiting discrimination. The training-only structural comparator instead learns ten position/length/vowel-count signatures without target omission properties. The best observed literal policy gains 2.7324 percentage points over single-only, about 0.574 expected additional recoveries; holding allocation fixed and omitting one expanded type at a time gives contrasts from −2.1310 to +4.5833 points. A different paired per-position allocation at the same total budget gives 66.6667% single-only versus 65.059% union; these are different allocation estimands, not contradictory measurements.
 
 Independent reconstruction and replay checked 441 original fields, 1,288 finite probability controls and 172 curve rows. Exact literal rules narrow candidate search relative to the trained structural comparator, but candidate draws do not equalize rule-description, generation or computational costs. The best policy was selected retrospectively; the matched null is conditioned on target properties unavailable to a blind reader. No independent reading accuracy, physical abbreviation frequency, language identification, or MS 408 semantic interpretation follows.
+
+
+## 20. The editorial headword and running form are not interchangeable in abbreviation comparisons
+
+14 December 2026. Kristijan Kuhar and Marko Medved, [Novootkriveni glagoljski fragmenti iz 14.-15. st. u arhivu riječkih benediktinki](https://doi.org/10.31820/f.33.2.7462), Fluminensia 33(2) (2021), pp.461–480, [edition](https://hrcak.srce.hr/en/file/390579), pp.466, 468, 472–473. The illustrated rubric table has soft yer (U+044C) at the ends of the first two expanded headwords, not hard yer (U+044A). Keep these editorial headwords separate from running textual forms and alternative occurrences. The authors attribute the fragment to the late fourteenth or fifteenth century.
+
+Use the Samobor training rules and allocation method in section 19 on eight selected Rijeka abbreviation examples, with 19 total candidate attempts per branch and at most five per position. Compare single contiguous literal omissions supported by another expanded type against learned position/length/vowel-count signatures. Supply the expanded target, not its retained length. Expected recovery:
+
+| Target representation | Literal rules | Structural rules |
+|---|---:|---:|
+| Running forms | 37.5000% | 25.3051% |
+| Corrected editorial headwords | 25.0000% | 24.0327% |
+
+An erroneous hard-yer transcription had given 26.7316% for the headword structural branch and an apparent reversal of the contrast; that reversal is withdrawn. Independent source inspection and numerical replay support the corrected values only. The difference is a sensitivity to representation on eight selected examples, not a demonstration that grammar can be inferred or that these witnesses form independent textual families. Original photographic registration remains necessary. The illustrated ligature inventory on p.468 also cannot be equated automatically with specific running-text occurrences: the alternative reading associated with p.472 note 35 makes one such assignment ambiguous. No new physical label or MS 408 interpretation follows.
+
+## 21. Predicting a grammatical length class is not equivalent to predicting a word
+
+Marinka Šimić, [Zamjenice u Akademijinu brevijaru (IIIc 12)](https://hrcak.srce.hr/file/113284), Rasprave 37/1 (2011), pp.161–197, especially pp.164–165. The author distinguishes naturally short and long first- and second-person pronoun forms; these are grammatical alternatives, not established abbreviation expansions. The manuscript is attributed palaeographically to the late fourteenth or early fifteenth century; the lunar table suggests 1384 without proving that date. The selected examples are not a census.
+
+On 62 selected editorial occurrences use a fixed 33/29 folio-number split. Predict one unique training majority or abstain. Global uses all training occurrences; predecessor identity uses only occurrences with the same immediate retained preceding word (unknown predecessors abstain); supplied case and person are editorial-label diagnostics, not independently inferred features. Retain four exact form classes separately from the two length classes. No supplied target length, case or person enters the predecessor-only branch.
+
+| Predictor | Length: correct/wrong/refused (29) | Exact form: correct/wrong/refused (29) |
+|---|---:|---:|
+| Global | 14/15/0 | 10/19/0 |
+| Predecessor identity | 7/0/22 | 6/0/23 |
+| Supplied case | 27/2/0 | 16/13/0 |
+| Supplied case and person | 27/2/0 | 27/2/0 |
+
+On the six accepted exact-context positions the matched global baseline is 3 correct and 3 wrong. The three incremental correct observations arise from only two predecessor keys. Retrospective leave-folio-number-out exact context gives 22 correct, 3 wrong and 37 refusals, versus binary-length context 27 correct, zero wrong and 35 refusals. The same accepted exact-context positions give 12 correct and 13 wrong for global majority. Independent implementations reproduced the counts. The comparisons use one witness and exposed, author-selected editorial examples; folio numbers are not physical-sheet or independent-family registration. The apparent high performance of supplied grammatical labels cannot be credited as unknown-word reading. Natural short words must remain legitimate candidates without mandatory expansion. No Voynich language, abbreviation assignment or semantic claim follows.
