@@ -159,3 +159,30 @@ Extend section 5 on the same 176 actual single editorial positions and 152 mecha
 | Synthetic joins, contraction or pair, frequency | 3/8/141 | 3/4/145 |
 
 Exact full-form pair comparison on the synthetic joins remains 4 correct, zero wrong, 148 refused under unique scoring. All 7,872 decision rows across both floors were independently reproduced. No short full words were excluded; the improvement is in contraction eligibility alone. Some former refusals become wrong unique alternatives despite the improved aggregate. The comparison cannot establish a universal three-character rule or recover actual historical boundaries; marked short abbreviations must remain possible. The underlying source, four folios and exclusions are those in section 5. This is retrospective, not a new family-disjoint test, and does not establish semantic or language identification for MS 408.
+
+
+## 17. Remembering previously encountered abbreviation pairs explains the apparent reading gain
+
+14 December 2026. Marinka Šimić, [Novi glagoljski fragment brevijara iz Samobora](https://doi.org/10.31745/s.72.6), Slovo 72 (2022), printed pp.230,232 ([edition](https://hrcak.srce.hr/file/391290)). In the fourteenth-century Second Samobor Breviary Fragment, use editorial column A for the vocabulary and rules and column B for the retrospective test. Join printed line-end hyphenations, exclude reconstructed or nonalphabetic groups, lowercase, and retain the literal written and editorially expanded strings separately. The 133 distinct expanded training forms and 153 eligible test positions yield 20,349 possible word-position comparisons per branch. Exact spelling is always eligible. For shortening, compare direct observed written/expanded pairs, single contiguous literal omissions with their prefix/interior/suffix positions, those supported by another expanded type, and the latter excluding familiar pairs. Accept only a singleton candidate pool, otherwise abstain; no supplied expansion, target length or editorial abbreviation status is used as a predictor. Minimum retained length one in this table.
+
+| Comparison | Correct | Wrong | Refused |
+|---|---:|---:|---:|
+| Exact full spelling | 36 | 0 | 117 |
+| Learned literal omissions | 46 | 0 | 107 |
+| Direct pair memory | 47 | 0 | 106 |
+| Other-type-supported omission | 41 | 0 | 112 |
+| Other-type rules excluding familiar pairs | 36 | 0 | 117 |
+| Memory plus other-type rules | 47 | 0 | 106 |
+
+All ten incremental correct decisions from the learned-rule comparison were familiar pairs; none demonstrates novel-pair reconstruction. Independent source re-entry and replay reproduced the decision comparisons; one discrepancy concerned an excluded restored group. The improvement over exact spelling is real within this panel but does not exceed pair memory. Same-witness columns are dependent; the editorial groups and expansions are not physically registered marks, and the result is not a prospective family holdout or a reading of MS 408.
+
+## 18. Matching omitted vowel counts removes the measured cross-manuscript advantage in the selected Samobor sample
+
+14 December 2026. Transfer literal single-contiguous omission rules, supported by a different expanded type, from the selected HAZU IV d 55 medical quotations (Dürrigl and Fatović-Ferenčić, [2024](https://doi.org/10.31745/s.74.5), pp.28–29,37; ff.4r,6r,7v,10r, including exploratory quotations) to the 61 explicit editorial expansions of Samobor column A (Šimić 2022, p.230). Use NFC/casefold, alphabetic forms and minimum retained length two. Retain the entire denominator, including two invalid cases and other unreachable targets. Given each expanded target, enumerate distinct contiguous-deletion outputs and permit at most five uniform draws without replacement from the learned pool. Use the exhaustion-sensitive matched-null formula in section 12, preserving each output's possible alignment classes; refine the length/position signature by accent-folded vowel count or the exact omitted-character multiset as in section 14.
+
+| Rule set | Learned | Length/position null | Vowel-count null | Omitted-character null |
+|---|---:|---:|---:|---:|
+| Medical literal omissions | 36.0656% | 18.2377% | 36.5027% | 36.0656% |
+| Excluding a, e, n rules | 13.1148% | 9.7222% | 17.3224% | 13.1148% |
+
+Independent replay reproduces the original 366 branch comparisons and stronger conditional nulls. These nulls use the actual target's omission properties for analytical matching, not information available to an unknown-word reader. The previously observed contrast against the weaker null is not additional predictive power over the stronger controls. This is a bounded forward-generation experiment, not reverse reading, a vocabulary-wide or independent-family transfer test, or a language exclusion. No changes to the proposed map or semantic claims follow.
