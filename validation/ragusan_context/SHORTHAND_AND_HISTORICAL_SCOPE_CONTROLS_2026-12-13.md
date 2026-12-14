@@ -186,3 +186,20 @@ All ten incremental correct decisions from the learned-rule comparison were fami
 | Excluding a, e, n rules | 13.1148% | 9.7222% | 17.3224% | 13.1148% |
 
 Independent replay reproduces the original 366 branch comparisons and stronger conditional nulls. These nulls use the actual target's omission properties for analytical matching, not information available to an unknown-word reader. The previously observed contrast against the weaker null is not additional predictive power over the stronger controls. This is a bounded forward-generation experiment, not reverse reading, a vocabulary-wide or independent-family transfer test, or a language exclusion. No changes to the proposed map or semantic claims follow.
+
+## 19. Combining attested omission intervals changes reachability more than equal-budget recovery
+
+14 December 2026. A retrospective historical forward-generation comparison uses the Samobor column A editorial text (Šimić, [2022, p.230](https://hrcak.srce.hr/file/391290)) and Fojnica column a (Šimić, [2010, pp.707–711](https://hrcak.srce.hr/file/98571)). The editions indicate fourteenth-century attribution, and both discuss textual affinities to BrVat19. Fojnica's damaged and reconstructed passages are excluded; the editor notes that some abbreviation marks are not visible. The original Fojnica fragment had not been located when the edition was prepared. These are editorial forms, not independently registered physical marks or independent textual families.
+
+Learn 17 distinct literal (position, omitted sequence) rules from 46 eligible Samobor single-omission occurrences. Normalize NFC/casefold, preserve diacritics, require support from a different expanded type. Given each of 21 explicitly expanded eligible Fojnica positions (19 distinct expanded types), enumerate one contiguous omission or two separated omissions with at least one retained character between them. Deduplicate outputs. For each policy cap attempts at five per position; allocate one draw per nonexhausted position per round, uniformly allocate the final partial round, and sample without replacement within the specified priority tier. Do not supply the retained length. At 42 total candidate draws, exact rational expectations are:
+
+| Policy | Literal rules | Target-conditioned matched null | Training-only structural rules |
+|---|---:|---:|---:|
+| Single omission | 66.6667% | 66.6667% | 33.1380% |
+| Uniform union | 67.7096% | 67.7096% | 25.6925% |
+| Single first | 69.3991% | 69.3991% | 33.1380% |
+| Double first | 67.5283% | 67.5283% | 17.1133% |
+
+The matched diagnostic groups possible outputs by retained length and all compatible alignment signatures (number of intervals, position class, omitted vowel count, optionally interval length), and averages inclusion probabilities over each group. All 172 budget-policy comparisons tie their stronger nulls; 17 of 21 groups are singletons, substantially limiting discrimination. The training-only structural comparator instead learns ten position/length/vowel-count signatures without target omission properties. The best observed literal policy gains 2.7324 percentage points over single-only, about 0.574 expected additional recoveries; holding allocation fixed and omitting one expanded type at a time gives contrasts from −2.1310 to +4.5833 points. A different paired per-position allocation at the same total budget gives 66.6667% single-only versus 65.059% union; these are different allocation estimands, not contradictory measurements.
+
+Independent reconstruction and replay checked 441 original fields, 1,288 finite probability controls and 172 curve rows. Exact literal rules narrow candidate search relative to the trained structural comparator, but candidate draws do not equalize rule-description, generation or computational costs. The best policy was selected retrospectively; the matched null is conditioned on target properties unavailable to a blind reader. No independent reading accuracy, physical abbreviation frequency, language identification, or MS 408 semantic interpretation follows.
