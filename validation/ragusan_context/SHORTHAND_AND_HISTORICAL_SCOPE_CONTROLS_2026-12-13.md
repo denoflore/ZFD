@@ -372,3 +372,33 @@ For the additional deterministic matching sensitivity, use the full page-held-ou
 A matched control restricts evaluation to global abstentions with an available neighbour and at least two marked positions sharing the same held-out witness, exact erased centre and erased neighbour length. For each eligible target, evaluate every other neighbour assignment within its stratum, excluding self and weighting each target equally. The preceding-word comparison has 1,145 eligible positions in 310 strata and 7,482 alternative assignments; actual context gives 53 correct, 18 incorrect and 1,074 abstained, compared with expected 53.451549, 17.548451 and 1,074 under the matched assignments. The following-word comparison has 1,108 positions in 304 strata and 6,520 alternatives; actual gives 25, 24 and 1,059, compared with expected 23.542577, 25.457423 and 1,059. Independent source retrieval and calculations reproduce both controls.
 
 The preceding-word rule alone has higher accepted precision but much lower correct recovery than the global rule. Backoff adds 58 correct and 20 incorrect with preceding context, and 30 correct and 27 incorrect with following context. The preceding context does not outperform the matched alternative expectation on its eligible subset, and the following context gives only a small descriptive difference. The null preserves the centre and neighbour-length stratum, including repeated neighbour strings and genuine repeated collocations; it is not a test against all possible grammatical information. These exposed, dependent transcription occurrences do not support a population significance claim. Equal maximum output count is not equal search cost. No physical mark recognition, lexical expansion, semantic interpretation, independent-family generalization or MS 408 reading is established.
+
+
+## 32. Shorter contextual keys increase coverage without consistently improving error-weighted recovery
+
+14 December 2026. Use the same pinned public CREMMA transcription release, 20 pages, whole-witness holdout and artificial combining-mark erasure as sections 30–31. Replace each erased neighbour with its first or last two Unicode codepoints (shorter strings remain intact). Keep the centre key, donor vocabulary, within-line restriction, singleton acceptance and global-first backoff unchanged. Independently retrieved source pages and separate calculations reproduce the following counts.
+
+| Contextual backoff (4,960 altered positions) | Correct | Incorrect | Abstained | Correct minus twice incorrect |
+|---|---:|---:|---:|---:|
+| Global only | 257 | 456 | 4,247 | −655 |
+| Preceding last two | 411 | 539 | 4,010 | −667 |
+| Preceding first two | 361 | 528 | 4,071 | −695 |
+| Following last two | 392 | 569 | 3,999 | −746 |
+| Following first two | 351 | 523 | 4,086 | −695 |
+
+On the same matched alternative assignments as section 31 (matching full erased neighbour length, not merely the truncated key), the observed and expected correct counts respectively are 132 and 127.460174 for preceding endings, 88 and 88.994478 for preceding beginnings, 103 and 97.504806 for following endings, and 72 and 69.306755 for following beginnings. All four backoffs add both correct and incorrect decisions and have lower utility than the global baseline at the illustrative two-to-one error penalty. The utility ordering depends on that penalty. The matched comparisons are descriptive, with dependent observations and retained genuine collocations, not an independent population significance test. These short character keys are not established morphological or grammatical categories. The results concern artificial graphematic restoration, not physical abbreviation recognition, lexical expansion, independent-family transfer or an MS 408 reading.
+
+
+## 33. Two separated omission sites occur in a historical prayer, but broader generation dilutes a matched search budget
+
+14 December 2026. Franjo Šanjek and Josip Tandarić, [Juraj iz Slavonije (oko 1355/60–1416.)](https://hrcak.srce.hr/file/145624#page=14), Croatica Christiana periodica 8(13), 1984, pp.1–23, printed pp.13–14, specifically section 3a, Tours MS 95, f.76r. The edition reports that technical constraints require separating the Glagolitic text from its Latin-script transcription and rearranging the presentation. On the printed second prayer, join the one line-wrap continuation, retain all 38 word occurrences and identify 11 explicit parenthesized supplies, three with two separate supplied spans. The other 27 positions are not independently established as physically unabbreviated.
+
+For this conditional forward-generation comparison only, casefold the expanded and retained strings and retain alphabetic characters. Supply the expanded word but not the retained length. Enumerate distinct nonidentity outputs with both endpoints retained, permitting one internal omission run, up to two runs, or arbitrary internal omissions. At each occurrence allocate the minimum of the cap and all three pool sizes, and compute the exact probability of including the editorial retained string in a uniform sample without replacement. At cap 16 each arm makes 107 total distinct candidate attempts over the 11 explicit supplies.
+
+| Mechanism | Targets reachable | Expected recovery at matched 107 attempts |
+|---|---:|---:|
+| One omission run | 8/11 | 66.488414% |
+| Up to two runs | 11/11 | 65.688487% |
+| Arbitrary internal omissions | 11/11 | 64.654096% |
+
+The source page has been independently inspected, and separate position-combination enumerations reproduce all 24 branch/cap comparisons (caps 1, 2, 4, 8, 16, 32, 64, 128). The added expressivity is historically necessary for these editorial examples, but does not improve the expected hit rate at the stated matched budget. The sample is one previously inspected religious witness; equal emitted attempts are not equal computation. This is neither reverse-reading accuracy nor physical mark identification, a claim about the language of MS 408, or independent manuscript-family validation.
